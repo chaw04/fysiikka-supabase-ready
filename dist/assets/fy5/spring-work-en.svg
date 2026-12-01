@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 252" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Reading spring work from a graph</title>
+  <desc id="desc">Extension x is horizontal and spring force F vertical. The line F = −kx slopes down from the origin. A shaded triangle lies below the horizontal axis between zero and the selected extension.</desc>
+  <rect width="480" height="252" rx="12" fill="#f3f5ee" />
+  <path d="M90,77 H370 V211 Z" fill="#c3dcd3" />
+  <line x1="90" y1="211" x2="370" y2="211" stroke="#8ea197" fill="none" stroke-width="1.25" stroke-dasharray="4 5" />
+  <line x1="370" y1="77" x2="370" y2="211" stroke="#8ea197" fill="none" stroke-width="1.25" stroke-dasharray="4 5" />
+  <line x1="90" y1="235" x2="90" y2="21" stroke="#3c564e" fill="none" stroke-width="2" />
+  <path d="M86,27 l4,-6 4,6" stroke="#3c564e" fill="none" stroke-width="2" />
+  <line x1="26" y1="77" x2="448" y2="77" stroke="#3c564e" fill="none" stroke-width="2" />
+  <path d="M442,73 l6,4 -6,4" stroke="#3c564e" fill="none" stroke-width="2" />
+  <path d="M32,49.24 L391,221.05" fill="none" stroke="#245c4c" stroke-width="3.5" />
+  <circle cx="370" cy="211" r="5.5" fill="#245c4c" stroke="#f3f5ee" stroke-width="2" />
+  <text x="68" y="29" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">F</text>
+  <text x="448" y="61" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">x</text>
+  <text x="76" y="101" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">0</text>
+  <text x="370" y="61" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">x</text>
+  <text x="76" y="217" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">−kx</text>
+  <text x="200" y="185" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">F = −kx</text>
+  <text x="293" y="113" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">W &lt; 0</text>
+</svg>

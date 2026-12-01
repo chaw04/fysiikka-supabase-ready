@@ -1,0 +1,56 @@
+[
+  {
+    "id": "fy5-spring-phase",
+    "lesson": "fy5-spring",
+    "pages": "4",
+    "asset": "spring-phase.svg",
+    "assetEn": "spring-phase-en.svg",
+    "title": {
+      "fi": "Sama paikka, eri vaihe",
+      "en": "Same position, different phase"
+    },
+    "alt": {
+      "fi": "Poikkeama ajan funktiona. Hetkillä 0, T/2 ja T vaunu on keskellä. Nopeusnuolet osoittavat oikealle, vasemmalle ja oikealle. Hetkillä T/4 ja 3T/4 vaunu on ääriasennoissa +A ja −A ja sen nopeus on nolla.",
+      "en": "Displacement against time. At 0, T/2 and T the cart is at the centre. Its velocity arrows point right, left and right. At T/4 and 3T/4 the cart is at the turning points +A and −A with zero velocity."
+    },
+    "caption": {
+      "fi": "Vaunu liikkuu vaakasuoralla radalla. Oikea on positiivinen suunta. Lue paikka käyrän korkeudesta ja nopeuden suunta käyrän noususta tai laskusta. Ääriasemassa käyrän tangentti on vaakasuora, joten vaunu on hetken levossa. Jousi vetää sitä silloin voimakkaimmin kohti keskikohtaa.",
+      "en": "The cart moves horizontally with right as positive. Read its position from the height of the curve and its direction from whether the curve rises or falls. At a turning point the tangent is horizontal, so the cart is momentarily at rest. The spring then pulls it most strongly towards the centre."
+    },
+    "check": {
+      "fi": "Anturi havaitsee vaunun kulkevan keskikohdan läpi kolme kertaa. Millä näistä hetkillä vaunu on samassa vaiheessa? Milloin se on ensimmäiseen ohitukseen verrattuna vastakkaisessa vaiheessa?",
+      "en": "A sensor detects the cart passing the centre three times. Which passes are in the same phase? Which pass is in the opposite phase to the first?"
+    },
+    "answer": {
+      "fi": "Hetkillä 0 ja T vaunun paikka ja liikesuunta ovat samat. Se on tehnyt yhden kokonaisen värähdyksen. Hetkellä T/2 vaunu kulkee samasta kohdasta yhtä nopeasti vasemmalle. Vaihe-ero ensimmäiseen ohitukseen on puoli jaksoa eli π radiaania.",
+      "en": "At 0 and T the cart has the same position and direction. It has completed one oscillation. At T/2 it passes the same point at the same speed heading left. The phase difference from the first pass is half a cycle, or π radians."
+    }
+  },
+  {
+    "id": "fy5-spring-work",
+    "lesson": "fy5-oscillation-energy",
+    "pages": "7",
+    "asset": "spring-work.svg",
+    "assetEn": "spring-work-en.svg",
+    "title": {
+      "fi": "Jousivoiman työ kuvaajasta",
+      "en": "Reading spring work from a graph"
+    },
+    "alt": {
+      "fi": "Vaaka-akselilla on venymä x ja pystyakselilla jousivoima F. Suora F = −kx laskee origosta. Nollan ja valitun venymän väliin on varjostettu kolmio vaaka-akselin alapuolelle.",
+      "en": "Extension x is horizontal and spring force F vertical. The line F = −kx slopes down from the origin. A shaded triangle lies below the horizontal axis between zero and the selected extension."
+    },
+    "caption": {
+      "fi": "Vedä lineaarista jousta hitaasti oikealle lepopituudesta alkaen. Jousivoima osoittaa vasemmalle ja tekee negatiivisen työn W = −½kx². Kuvaajassa tämä on kolmion etumerkillinen pinta-ala. Kun kitka on häviävän pieni eikä liike-energia muutu, vetäjän työ on +½kx². Tämän verran jousen potentiaalienergia kasvaa.",
+      "en": "Stretch a linear spring slowly to the right from its natural length. The spring force points left and does negative work, W = −½kx². On the graph this is the signed area of the triangle. With negligible friction and no change in kinetic energy, the person pulling does +½kx² of work. The spring gains that much potential energy."
+    },
+    "check": {
+      "fi": "Venytät jousta ensin 0:sta 5,0 cm:iin ja sitten 0:sta 10,0 cm:iin. Kuinka moninkertaisen työn teet jälkimmäisellä kerralla? Perustele kuvaajan avulla.",
+      "en": "You stretch the spring first from 0 to 5.0 cm, then from 0 to 10.0 cm. By what factor does your work increase on the second stretch? Explain using the graph."
+    },
+    "answer": {
+      "fi": "Kolmion kanta kaksinkertaistuu, koska venymä kaksinkertaistuu. Myös korkeus kaksinkertaistuu, sillä jousivoiman suuruus kasvaa suoraan verrannollisesti venymään. Pinta-ala nelinkertaistuu. Vetäjän positiivinen työ ja jouseen varastoitunut energia nelinkertaistuvat. Jousivoiman tekemän työn itseisarvo nelinkertaistuu, ja työ pysyy negatiivisena.",
+      "en": "The base doubles because extension doubles. The height also doubles because spring force magnitude is proportional to extension. The triangle’s area quadruples. Your positive work and the energy stored in the spring both quadruple. The work done by the spring stays negative and becomes four times as large in magnitude."
+    }
+  }
+]

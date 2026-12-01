@@ -1,0 +1,893 @@
+[
+  {
+    "id": "focus-heat-ledger",
+    "book": 3,
+    "concepts": [
+      "calorimetry",
+      "heat-transfer",
+      "thermodynamics"
+    ],
+    "lessonIds": [
+      "capacity",
+      "calorimetry",
+      "first-law",
+      "transfer"
+    ],
+    "title": {
+      "fi": "Lämpötehtävä alkaa energiataseesta",
+      "en": "Start a heat problem with an energy balance"
+    },
+    "lead": {
+      "fi": "Seuraa energiaa koko valitussa systeemissä. Lämpötila, lämpömäärä ja sisäenergia eivät tarkoita samaa asiaa.",
+      "en": "Track energy across the whole chosen system. Temperature, heat transfer and internal energy are different quantities."
+    },
+    "body": {
+      "fi": "Lämpötila kertoo systeemin termisestä tilasta, kun taas lämpö kuvaa lämpötilaeron vuoksi siirtyvää energiaa. Kappaleessa ei siksi ole tiettyä lämpömäärää samassa mielessä kuin sillä on sisäenergiaa. Valitse ensin tarkasteltava systeemi ja nimeä, mistä energia tulee sekä mihin sitä poistuu. Eristetyssä sekoituksessa lämpimän kappaleen luovuttama energia siirtyy kylmempään kappaleeseen ja mahdolliseen astiaan.\n\nYhteinen loppulämpötila saavutetaan vasta termisessä tasapainossa. Jokaiselle aineelle kirjoitetaan oma massa, ominaislämpökapasiteetti ja lämpötilan muutos. Myös astian lämpökapasiteetti kuuluu taseeseen, ellei sen vaikutusta saa perustellusti sivuuttaa. Jos jokin aine sulaa tai höyrystyy, vastaava energia käsitellään erillisenä terminä, ei lämpötilan nousuna.\n\nSähkölämmittimen antama energia ei yleensä kokonaan lämmitä tutkittavaa näytettä. Osa lämmittää välineistöä tai siirtyy ympäristöön. Kuvaajasta määritetty lämpenemisteho kuvaa vain tarkasteltavan massan sisäenergian kasvua, jos muita muutoksia ei tapahdu. Kokeen vertailussa pidä lämmitetty massa ja tavoiteltu lämpötilan muutos samoina: lyhyempi lämmitysaika ei yksin todista parempaa energiatehokkuutta. Lopputuloksen pitää myös olla fysikaalisesti mahdollinen; ilman muuta energialähdettä sekoituksen tasapainolämpötila ei ylitä alkutilan korkeinta lämpötilaa.",
+      "en": "Temperature describes thermal state, whereas heat is energy transferred because of a temperature difference. An object therefore does not contain a particular amount of heat in the same sense that it has internal energy. First choose the system and identify where energy enters and leaves. In an insulated mixture, energy lost by the warmer object goes to the cooler object and possibly the container.\n\nA shared final temperature is reached only at thermal equilibrium. Give each material its own mass, specific heat capacity and temperature change. Include the container's heat capacity unless the model justifies neglecting it. Melting or vaporisation requires a separate energy term rather than an additional temperature rise.\n\nElectrical input does not normally all warm the sample: some warms the apparatus or escapes to the surroundings. A temperature-graph slope represents the sample's heating power only when its mass and heat capacity are known and other changes are excluded. In an efficiency comparison, keep heated mass and target temperature rise the same. A shorter heating time alone does not demonstrate better efficiency. Finally, test physical plausibility: without another energy source, a mixture cannot equilibrate above its highest initial temperature."
+    },
+    "steps": [
+      {
+        "fi": "Rajaa systeemi ja luettele kaikki osallistuvat massat.",
+        "en": "Define the system and list every participating mass."
+      },
+      {
+        "fi": "Kirjoita sähköenergia, lämpeneminen, olomuodon muutokset ja häviöt samaan taseeseen.",
+        "en": "Put electrical input, warming, phase changes and losses in one balance."
+      },
+      {
+        "fi": "Tarkista lämpötilan järkevyys ja käytä vertailussa samaa hyödyllistä energiamäärää.",
+        "en": "Check the temperature and compare devices using the same useful energy output."
+      }
+    ],
+    "pitfall": {
+      "fi": "Nimellisteho ei automaattisesti ole näytteeseen siirtyvä nettoteho.",
+      "en": "Rated electrical power is not automatically the net power reaching the sample."
+    },
+    "equations": [
+      "Q=cm\\Delta T",
+      "E_{\\mathrm{in}}=\\Delta U+E_{\\mathrm{out}}",
+      "P_{\\mathrm{sample}}=mc\\frac{dT}{dt}"
+    ]
+  },
+  {
+    "id": "focus-melting-interval",
+    "book": 3,
+    "concepts": [
+      "phase-changes",
+      "calorimetry",
+      "measurement"
+    ],
+    "lessonIds": [
+      "phase",
+      "phase-diagram",
+      "calorimetry",
+      "experiments"
+    ],
+    "title": {
+      "fi": "Olomuodon muutos ja lämpökäyrän tasanne",
+      "en": "Phase changes and heating-curve plateaus"
+    },
+    "lead": {
+      "fi": "Erota aineen lämpeneminen olomuodon muutokseen tarvittavasta energiasta ja valitse mittausväli sen mukaisesti.",
+      "en": "Separate warming from phase-change energy, then choose the measurement interval to match."
+    },
+    "body": {
+      "fi": "Puhtaan aineen tasapainoinen sulaminen tapahtuu vakiopaineessa vakiossa lämpötilassa. Aineeseen siirtyy tällöin energiaa, vaikka lämpömittarin lukema ei nouse. Energia muuttaa aineen rakennetta ja olomuotoa. Ennen sulamista kiinteä aine lämpenee ja sulamisen jälkeen neste lämpenee, joten näitä kolmea vaihetta ei saa yhdistää yhdeksi ominaislämpökapasiteetin laskuksi.\n\nKokeellisessa käyrässä tasanne voi olla kalteva tai epätarkka. Syynä voivat olla seos, lämpötilaerot näytteen sisällä, anturin viive tai lämpöhäviöt. Tarkista ensin, kuvaako vaaka-akseli aikaa vai siirtynyttä energiaa. Vakiossa nettotehossa sulamiseen siirtynyt energia on nettoteho kertaa sulamisvälin kesto. Jos käytät koko lämmitysaikaa, mukaan tulee myös muita energiatermejä.\n\nOminainen sulamislämpö saadaan jakamalla vain olomuodon muutokseen siirtynyt energia todella sulaneella massalla. Jos osa näytteestä jää kiinteäksi, koko näytemassan käyttö antaa virheellisen tuloksen. Jää–vesi-sekoituksessa ratkaise ensin, riittääkö käytettävissä oleva energia sulattamaan kaiken jään; loppulämpötilaa ei voi olettaa positiiviseksi ennen tätä tarkistusta. Mittausmenetelmän tulee erottaa tuntemattomat suureet: jos lämmittimen tehoa ei tunneta, mittaa se tai käytä esimerkiksi tunnetun vesimäärän luovuttamaa energiaa.",
+      "en": "A pure substance melting in equilibrium at constant pressure stays at its melting temperature. Energy still enters even though the thermometer reading does not rise: it changes the material's structure and phase. Before melting, the solid warms; afterwards, the liquid warms. These stages require different energy terms rather than one specific-heat calculation.\n\nA measured plateau may slope or be indistinct because of a mixture, temperature gradients, sensor lag or environmental losses. Establish whether the horizontal axis is time or supplied energy. With constant net power, energy absorbed in melting equals that power multiplied by the melting duration. Using the entire heating time includes other energy transfers.\n\nSpecific latent heat uses the energy absorbed in the phase change and the mass that actually changes phase. If some material remains solid, using the whole sample mass gives an incorrect result. For an ice–water mixture, first determine whether available energy melts all the ice; do not assume a positive final temperature before checking. The experimental method must also isolate unknown quantities: measure an unknown heater power, or use a separately known input such as energy released by a weighed amount of hot water."
+    },
+    "steps": [
+      {
+        "fi": "Rajaa lämpeneminen, sulaminen ja nesteen lämpeneminen erillisiksi vaiheiksi.",
+        "en": "Separate solid warming, melting and liquid warming."
+      },
+      {
+        "fi": "Määritä sulamiseen todella siirtynyt energia ja muuttunut massa.",
+        "en": "Determine the energy and mass actually involved in melting."
+      },
+      {
+        "fi": "Arvioi tasanteen rajauksen ja lämpöhäviöiden vaikutus tulokseen.",
+        "en": "Assess interval-selection uncertainty and heat losses."
+      }
+    ],
+    "pitfall": {
+      "fi": "Vakio lämpötila ei tarkoita nollaa energiansiirtoa.",
+      "en": "Constant temperature does not mean zero energy transfer."
+    },
+    "equations": [
+      "Q=sm",
+      "s=\\frac{P_{\\mathrm{net}}\\Delta t}{m}",
+      "Q_{\\mathrm{total}}=mc_s\\Delta T_s+sm+mc_l\\Delta T_l"
+    ]
+  },
+  {
+    "id": "focus-gas-path",
+    "book": 3,
+    "concepts": [
+      "gases",
+      "thermodynamics",
+      "pressure"
+    ],
+    "lessonIds": [
+      "ideal-gas",
+      "gas-processes",
+      "gas-work",
+      "first-law"
+    ],
+    "title": {
+      "fi": "Kaasun tila ja prosessin reitti",
+      "en": "A gas state and the path between states"
+    },
+    "lead": {
+      "fi": "Tilanyhtälö yhdistää tilanmuuttujat. Työ ja lämmönsiirto riippuvat myös siitä, miten tilasta toiseen siirrytään.",
+      "en": "The equation of state connects state variables. Work and heat also depend on how the change occurs."
+    },
+    "body": {
+      "fi": "Ideaalikaasun tilanyhtälö käyttää absoluuttista painetta ja kelvinlämpötilaa. Ylipaine kertoo vain eron ympäristön paineeseen, joten siihen on tarvittaessa lisättävä ilmanpaine. Kahden tilan suhdeyhtälössä kaasun ainemäärän on pysyttävä samana. Venttiilin avaaminen tai kaasun liukeneminen voi rikkoa tämän ehdon, vaikka astian tilavuus ei muutu.\n\nNimeä prosessin ehto ennen yhtälön supistamista. Isotermisessä muutoksessa lämpötila pysyy vakiona. Adiabaattisessa muutoksessa lämpöä ei siirry, mutta lämpötila voi muuttua kaasuun tehdyn työn vuoksi. Nopea puristus voi olla likimain adiabaattinen, minkä jälkeen suljettu kaasu jäähtyy vakiotilavuudessa. Ympäristön huonelämpötilaa ei saa käyttää puristuksen välittömän lopputilan lämpötilana ilman perustetta.\n\nTasapainotilojen kautta etenevässä hitaassa muutoksessa kaasun tekemä työ on paine–tilavuus-kuvaajan suunnattu pinta-ala. Laajenemisessa tämä työ on positiivinen ja puristuksessa negatiivinen. Kaasuun tehty työ käyttää vastakkaista merkkiä. Sisäenergia on tilasuure, mutta työ ei ole: samoihin alku- ja lopputiloihin voidaan päästä eri reittejä, joilla työn ja lämmön määrät eroavat. Tarkista siksi jokaisen vaiheen energiatase erikseen ja kerro, mitä merkkisopimusta käytät.",
+      "en": "The ideal-gas equation uses absolute pressure and temperature in kelvin. Gauge pressure gives only the difference from ambient pressure, so atmospheric pressure may need to be added. Comparing two states through a closed-gas ratio requires a constant amount of gas. Opening a valve or dissolving gas can violate that condition even if container volume remains fixed.\n\nName the process constraint before simplifying. An isothermal change keeps temperature constant. An adiabatic change transfers no heat, but its temperature can change because work is done. Rapid compression may be approximately adiabatic, followed by cooling at constant volume. Ambient room temperature cannot automatically represent the immediate post-compression state.\n\nFor a quasi-static change, work done by the gas is the signed area beneath its pressure–volume path. It is positive during expansion and negative during compression; work done on the gas has the opposite sign. Internal energy is a state quantity, but work is not. Different paths can connect the same endpoints with different amounts of work and heat. Write a separate balance for each stage, state the sign convention, and only then combine the stages into a complete process."
+    },
+    "steps": [
+      {
+        "fi": "Tarkista absoluuttinen paine, kelvinlämpötila ja ainemäärän säilyminen.",
+        "en": "Check absolute pressure, kelvin temperature and conservation of gas amount."
+      },
+      {
+        "fi": "Nimeä jokaisen prosessivaiheen vakiona pysyvä suure tai lämmönsiirron ehto.",
+        "en": "Identify the constraint in each process stage."
+      },
+      {
+        "fi": "Määritä työn merkki ja kirjoita ensimmäinen pääsääntö johdonmukaisesti.",
+        "en": "Determine the work sign and apply the first law consistently."
+      }
+    ],
+    "pitfall": {
+      "fi": "Adiabaattinen ei tarkoita isotermistä, eikä ylipaine ole absoluuttinen paine.",
+      "en": "Adiabatic does not mean isothermal, and gauge pressure is not absolute pressure."
+    },
+    "equations": [
+      "pV=nRT",
+      "W_{\\mathrm{by}}=\\int_{V_i}^{V_f}p\\,dV",
+      "\\Delta U=Q-W_{\\mathrm{by}}"
+    ]
+  },
+  {
+    "id": "focus-cop-versus-efficiency",
+    "book": 3,
+    "concepts": [
+      "thermodynamics",
+      "heat-transfer",
+      "electric-power"
+    ],
+    "lessonIds": [
+      "heat-pump",
+      "engines",
+      "second-law"
+    ],
+    "title": {
+      "fi": "Lämpökerroin ei ole hyötysuhde",
+      "en": "Coefficient of performance is not efficiency"
+    },
+    "lead": {
+      "fi": "Lämpöpumppu siirtää lämpöä ympäristöstä. Sen lämpötuotto voi siksi ylittää käytetyn sähköenergian.",
+      "en": "A heat pump transports environmental heat, so its delivered heat can exceed its electrical input."
+    },
+    "body": {
+      "fi": "Lämmityksessä hyödyllinen energia on lämpimään tilaan siirretty lämpö. Jäähdytyksessä hyödyllinen vaikutus on kylmästä tilasta poistettu lämpö. Sama laite voi siis saada eri lämpökertoimen sen mukaan, kumpaa vaikutusta tarkastellaan. Lämpöpumpun luovuttama energia sisältää sekä kylmästä ympäristöstä kerätyn energian että laitteeseen tehdyn työn, joten yli yhden oleva lämpökerroin ei riko energian säilymistä.\n\nKylmäaineen täytyy ottaa lämpöä vastaan ympäristöään kylmempänä ja luovuttaa sitä lämmitettävää tilaa kuumempana. Kompressori ylläpitää näitä olosuhteita tekemällä työtä. Täydellisessä kierrossa työaine palaa alkutilaansa, joten sen sisäenergian kokonaismuutos on nolla. Tämä ei tarkoita, että kierrossa siirtyvän lämmön tai tehdyn työn määrä olisi nolla.\n\nLämpövoimakoneessa taas osa kuumasta lähteestä saadusta lämmöstä muutetaan työksi ja osa luovutetaan kylmään nieluun. Sen hyötysuhde on eri suhde kuin lämpöpumpun lämpökerroin. Carnot-rajoissa käytetään lämpövarastojen absoluuttisia lämpötiloja, eivätkä ideaalirajat ole todellisen laitteen luvattu suorituskyky. Vertaa laitteita saman tarkastelujakson energioilla tai keskenään vastaavilla keskitehoilla; hetkellistä ottotehoa ei saa yhdistää koko päivän lämpömäärään.",
+      "en": "For heating, useful output is heat delivered to the warm space. For refrigeration, it is heat removed from the cold space. The same device therefore has different coefficients depending on the purpose. Delivered heat contains both energy collected from the cold environment and work supplied to the machine, so a coefficient greater than one does not violate conservation of energy.\n\nThe working fluid must be colder than its surroundings to absorb heat and hotter than the heated space to release it. The compressor maintains these conditions by doing work. Over a complete cycle the fluid returns to its initial state, so its net internal-energy change is zero. Neither the transferred heat nor work must therefore be zero.\n\nA heat engine instead converts part of received heat into work and rejects the rest to a cold sink. Its efficiency is a different ratio from heat-pump performance. Carnot limits use absolute reservoir temperatures and do not promise the performance of a real machine. Compare energies over the same interval, or corresponding average powers; do not divide a day's delivered heat by an instantaneous input power."
+    },
+    "steps": [
+      {
+        "fi": "Määritä, lämmitetäänkö vai jäähdytetäänkö.",
+        "en": "Identify whether the useful effect is heating or cooling."
+      },
+      {
+        "fi": "Piirrä kylmän ja kuuman puolen lämpövirrat sekä syötetty työ.",
+        "en": "Draw cold-side heat, hot-side heat and supplied work."
+      },
+      {
+        "fi": "Valitse oikea suhde ja käytä Carnot-vertailussa kelvinejä.",
+        "en": "Choose the appropriate ratio and use kelvin temperatures for Carnot comparisons."
+      }
+    ],
+    "pitfall": {
+      "fi": "Suuri lämpökerroin ei tarkoita yli sadan prosentin energianmuuntohyötysuhdetta.",
+      "en": "A large coefficient is not an energy-conversion efficiency above one hundred per cent."
+    },
+    "equations": [
+      "Q_h=Q_c+W",
+      "\\mathrm{COP}_{h}=\\frac{Q_h}{W}",
+      "\\mathrm{COP}_{c}=\\frac{Q_c}{W}",
+      "\\eta_{\\mathrm{Carnot}}=1-\\frac{T_c}{T_h}"
+    ],
+    "figure": "pump"
+  },
+  {
+    "id": "focus-pressure-buoyancy",
+    "book": 3,
+    "concepts": [
+      "pressure",
+      "density",
+      "gases"
+    ],
+    "lessonIds": [
+      "pressure",
+      "ideal-gas",
+      "gas-processes"
+    ],
+    "title": {
+      "fi": "Paine, kaasutilavuus ja noste yhdessä",
+      "en": "Connect pressure, gas volume and buoyancy"
+    },
+    "lead": {
+      "fi": "Ympäristön paine muuttaa joustavan kaasutilan kokoa, mutta noste määräytyy syrjäytetyn väliaineen määrästä.",
+      "en": "Ambient pressure changes a flexible gas volume, while buoyancy depends on displaced fluid."
+    },
+    "body": {
+      "fi": "Nesteen paine kasvaa syvyyden mukana. Kaasutilan paineeseen vaikuttaa lisäksi sen rajapinta: jäykkä pullo, joustava pallo ja saippuakalvo eivät aseta samaa ehtoa. Lukion yksinkertaisessa mallissa joustavan kaasutilan sisäinen paine voidaan usein asettaa ympäröivän nesteen paineeksi. Kerro kuitenkin, jos kalvon jännityksen tai pintajännityksen aiheuttama lisäpaine sivuutetaan.\n\nNoste on syrjäytetyn nesteen tai kaasun paino. Se ei suoraan määräydy kappaleen omasta massasta, mutta kelluvan kappaleen tasapaino yhdistää nosteen ja painon. Kaasukuplan pienentyminen voi pienentää koko kappaleen syrjäyttämää tilavuutta ja siten nostetta. Uimarakon sisäinen tilavuus ei kuitenkaan yksin ole kalan koko ulkoinen tilavuus.\n\nYhdistä kaasulaki hydrostaattiseen paineeseen käyttäen absoluuttista painetta. Nopeassa sukelluksessa kaasun lämpötila voi muuttua ensin työn vuoksi ja palautua ympäristön lämpötilaan vasta myöhemmin. Nämä ovat eri tiloja. Kelluva jää syrjäyttää oman painonsa verran vettä jo ennen sulamista; maalta tulevan jään sulamisvesi on eri tilanne. Tarkista lopuksi, vastaavatko voimien suunta ja tilavuuden muutos fysikaalista odotusta: kasvanut ulkoinen paine yleensä puristaa suljettua joustavaa kaasutilaa pienemmäksi.",
+      "en": "Liquid pressure increases with depth, but gas pressure also depends on its boundary. A rigid bottle, flexible balloon and soap film impose different constraints. In a simple school model, pressure inside a flexible gas space can often be equated to the surrounding liquid pressure. State when membrane tension or surface-tension overpressure is neglected.\n\nBuoyancy equals the weight of displaced liquid or gas. It is not directly set by the object's own mass, although floating equilibrium connects buoyancy with weight. Shrinking a gas cavity can reduce the whole object's displaced volume and therefore buoyancy. The internal swim-bladder volume, however, is not the fish's entire external volume.\n\nCombine the gas law with hydrostatic pressure using absolute pressure. During a rapid dive the gas may first change temperature through compression work and only later equilibrate thermally with the surroundings. These are distinct states. Floating ice already displaces its own weight of water before melting; meltwater arriving from land ice is a different situation. Finally, check physical consistency: an increase of external pressure normally compresses a closed flexible gas volume rather than expanding it."
+    },
+    "steps": [
+      {
+        "fi": "Määritä rajapinnan mekaaninen ehto ja ympäristön absoluuttinen paine.",
+        "en": "Identify the boundary constraint and absolute ambient pressure."
+      },
+      {
+        "fi": "Ratkaise kaasun tilavuus oikealle lämpötilalle ja prosessille.",
+        "en": "Find gas volume for the appropriate temperature and process."
+      },
+      {
+        "fi": "Laske noste koko syrjäytetystä tilavuudesta ja vertaa painoon.",
+        "en": "Calculate buoyancy from the full displaced volume and compare with weight."
+      }
+    ],
+    "pitfall": {
+      "fi": "Hydrostaattinen paineen lisäys ei yksin ole kaasulain paine.",
+      "en": "The hydrostatic pressure increase alone is not the pressure required by the gas law."
+    },
+    "equations": [
+      "p=p_0+\\rho gh",
+      "pV=nRT",
+      "F_b=\\rho_{\\mathrm{fluid}}gV_{\\mathrm{displaced}}"
+    ]
+  },
+  {
+    "id": "focus-thermal-response",
+    "book": 3,
+    "concepts": [
+      "thermal-expansion",
+      "heat-transfer",
+      "calorimetry"
+    ],
+    "lessonIds": [
+      "expansion",
+      "radiation",
+      "transfer",
+      "capacity"
+    ],
+    "title": {
+      "fi": "Lämpötilan muutos, laajeneminen ja nettolämpövirta",
+      "en": "Temperature change, expansion and net heat flow"
+    },
+    "lead": {
+      "fi": "Sama lämpötilan muutos voi muuttaa tilavuutta ja energiansiirtoa eri tavoilla. Määrittele aina laskettava suure.",
+      "en": "One temperature change can affect volume and energy transfer differently. Define the requested quantity."
+    },
+    "body": {
+      "fi": "Lämpölaajenemisen perusmalli kertoo pienen pituuden tai tilavuuden muutoksen suhteessa alkuperäiseen kokoon. Pituuden, pinta-alan ja tilavuuden kertoimet eivät ole keskenään samoja. Kuumentuva reikä laajenee samalla tavoin kuin samaa ainetta oleva kuvitteellinen täyte, jos kappale saa laajeta vapaasti ja lämpötila muuttuu tasaisesti. Rajoitettu laajeneminen voi sen sijaan synnyttää jännityksiä.\n\nKun energia lämmittää suurta vesimassaa, lämpötilan muutos on laskettava koko osallistuvasta massasta ennen tilavuuden muutosta. Veden tiheyden riippuvuus lämpötilasta ei ole kaikkialla lineaarinen, joten annettu kerroin tai taulukko määrää käytettävän mallin. Pienen alueen kerrointa ei pidä ulottaa mielivaltaisen laajaan lämpötilaväliin.\n\nLämmönsiirrossa kappale sekä luovuttaa että vastaanottaa energiaa. Säteilyssä nettoteho riippuu myös ympäristön lämpötilasta, ja neljännen potenssin laissa käytetään kelvinejä. Johtumisessa lämpö kulkee korkeamman lämpötilan puolelta matalamman puolelle. Nesteen tai kaasun virtaus voi kuljettaa energiaa tämän lisäksi. Kuumaan veteen upotettaessa pinnan paikallinen lämmönsiirto ja veden myöhempi virtaus ovat siis eri tarkastelutasoja. Nimeä mekanismi ja sen rajapinta sen sijaan, että yhdistäisit kaikki siirtymistavat yhdeksi sanaksi.",
+      "en": "The basic thermal-expansion model relates a small change in length or volume to the original size. Linear, area and volume expansion coefficients are not interchangeable. A heated hole expands like an imagined plug of the same material when the object can expand freely and temperature changes uniformly. Constrained expansion can instead create stress.\n\nWhen energy warms a large water mass, calculate the temperature change of the full participating mass before finding its volume change. Water's density is not linear over every temperature interval; use the coefficient or table supplied for the model. Do not extend a local coefficient across an arbitrarily wide range.\n\nFor heat transfer, an object both loses and receives energy. Net radiation therefore also depends on environmental temperature, and the fourth-power law uses kelvins. Conduction transfers energy from higher to lower temperature, while fluid motion can carry energy as well. Local transfer across skin immersed in hot water and subsequent movement through the water are different levels of description. Name the mechanism and boundary being examined rather than treating every transfer process as the same phenomenon."
+    },
+    "steps": [
+      {
+        "fi": "Valitse laajenemisen oikea kerroin ja alkutilavuus tai alkupituus.",
+        "en": "Choose the appropriate expansion coefficient and initial size."
+      },
+      {
+        "fi": "Laske lämpötilan muutos osallistuvan massan energiataseesta.",
+        "en": "Find temperature change from the participating mass and energy balance."
+      },
+      {
+        "fi": "Erota lähetetty lämpöteho ja ympäristö huomioiva nettoteho.",
+        "en": "Distinguish emitted thermal power from net power including the environment."
+      }
+    ],
+    "pitfall": {
+      "fi": "Neliökilometrin muunnos neliömetreiksi tuo tekijän miljoona, ei tuhatta.",
+      "en": "Converting square kilometres to square metres introduces a factor of one million, not one thousand."
+    },
+    "equations": [
+      "\\Delta l=\\alpha l_0\\Delta T",
+      "\\Delta V\\approx\\gamma V_0\\Delta T",
+      "P_{\\mathrm{net}}=\\varepsilon\\sigma A(T^4-T_{\\mathrm{env}}^4)"
+    ]
+  },
+  {
+    "id": "focus-motion-axes",
+    "book": 4,
+    "concepts": [
+      "kinematics",
+      "data-analysis"
+    ],
+    "lessonIds": [
+      "fy4-motion-graphs",
+      "fy4-experiments"
+    ],
+    "title": {
+      "fi": "Akselit määräävät kuvaajan fysikaalisen merkityksen",
+      "en": "The axes determine a graph’s physical meaning"
+    },
+    "lead": {
+      "fi": "Lue kulmakerroin ja pinta-ala niiden yksiköistä. Käännettyjen akselien kulmakerroin ei enää ole sama suure.",
+      "en": "Read slope and area through their units. Reversing the axes changes the meaning of a slope."
+    },
+    "body": {
+      "fi": "Paikan kuvaajasta ajan funktiona saadaan hetkellinen nopeus tangentin kulmakertoimena. Nopeuden kuvaajasta saadaan kiihtyvyys kulmakertoimena ja siirtymä suunnattuna pinta-alana. Vauhti on nopeuden suuruus, joten vauhtikäyrän pinta-ala antaa kuljetun matkan eikä suunnattua siirtymää. Nämä erot ovat tärkeitä erityisesti silloin, kun liikkeen suunta vaihtuu.\n\nJos aika on pystyakselilla ja paikka vaaka-akselilla, kulmakerroin on dt/dx. Nopeus on sen käänteisluku sellaisella välillä, jolla liike voidaan kuvata yksikäsitteisesti. Pisteen koordinaattien suhde x/t ei yleensä anna hetkellistä nopeutta, eikä kiihtyvyyttä saa päätellä pelkästään siitä, että käyrä nousee tai laskee. Positiivinen mutta pienenevä nopeus tarkoittaa liikettä positiiviseen suuntaan ja negatiivista kiihtyvyyttä.\n\nMittauspisteisiin tehtävän sovituksen tulee vastata yhtä fysikaalista vaihetta. Älä pakota alkukiihdytystä ja myöhempää hidastumista samaksi suoraksi. Kahden juoksijan ohitus tapahtuu paikkojen ollessa samat, ei välttämättä vauhtikäyrien leikkauskohdassa. Laske tarvittaessa suhteellisen nopeuden pinta-ala ja huomioi alkuetäisyys. Merkitse kuvaajaan akselien suureet, yksiköt sekä näkyvät mittauspisteet, jotta tulkinta voidaan tarkistaa.",
+      "en": "A position-versus-time graph gives instantaneous velocity through its tangent slope. A velocity-versus-time graph gives acceleration from slope and displacement from signed area. Speed is velocity magnitude, so the area under a speed curve gives distance travelled rather than signed displacement. This distinction matters particularly when motion reverses.\n\nIf time is vertical and position horizontal, slope means dt/dx. Velocity is its reciprocal over an interval where the motion is single-valued. A point's coordinate ratio x/t generally does not give instantaneous velocity. Nor can acceleration be inferred simply because a curve rises or falls: positive but decreasing velocity means positive-direction motion with negative acceleration.\n\nA fit should represent one physical stage. Do not force initial acceleration and later deceleration onto the same straight line. Two runners overtake when their positions coincide, not necessarily when their speed curves intersect. If needed, integrate relative velocity and include the initial separation. Label axis quantities and units and show the individual measured points so the interpretation can be checked. Decide what is physically required before selecting a fitting function or calculator command."
+    },
+    "steps": [
+      {
+        "fi": "Kirjoita kulmakertoimen ja pinta-alan yksiköt akselien avulla.",
+        "en": "Derive slope and area units from the axes."
+      },
+      {
+        "fi": "Valitse yksi fysikaalinen liikemalli ja sitä vastaava sovitusväli.",
+        "en": "Choose one physical motion model and its appropriate fitting interval."
+      },
+      {
+        "fi": "Erota hetkellinen nopeus, keskinopeus, matka ja siirtymä.",
+        "en": "Distinguish instantaneous velocity, average velocity, distance and displacement."
+      }
+    ],
+    "pitfall": {
+      "fi": "Vauhtikäyrien leikkaus tarkoittaa samaa hetkellistä vauhtia, ei automaattisesti ohitusta.",
+      "en": "Crossing speed curves mean equal instantaneous speeds, not automatically overtaking."
+    },
+    "equations": [
+      "v=\\frac{dx}{dt}",
+      "a=\\frac{dv}{dt}",
+      "\\Delta x=\\int v(t)\\,dt",
+      "\\Delta(x_1-x_2)=\\int(v_1-v_2)\\,dt"
+    ],
+    "figure": "graphs"
+  },
+  {
+    "id": "focus-free-body-system",
+    "book": 4,
+    "concepts": [
+      "newton",
+      "kinematics",
+      "density"
+    ],
+    "lessonIds": [
+      "fy4-force-diagrams",
+      "fy4-newton2",
+      "fy4-buoyancy"
+    ],
+    "title": {
+      "fi": "Voimakuvio kuvaa valittua kappaletta",
+      "en": "A free-body diagram describes one chosen object"
+    },
+    "lead": {
+      "fi": "Nimeä jokaisen voiman aiheuttaja. Liikkeen suunta ei ole erillinen voima, eikä vastavoima yleensä kuulu samaan kuvioon.",
+      "en": "Identify the source of every force. Motion direction is not a separate force, and a reaction force usually belongs on another object."
+    },
+    "body": {
+      "fi": "Valitse ensin kappale tai systeemi, jonka liikettä tarkastelet. Piirrä vain siihen kohdistuvat ulkoiset voimat ja nimeä niiden aiheuttajat. Paino, tukivoima, köyden jännitys, kitka ja noste edustavat eri vuorovaikutuksia. Kun kosketus päättyy, siihen liittyvä kosketusvoima katoaa, vaikka kappale jatkaa liikettään. Esimerkiksi heiton jälkeen käsi ei enää työnnä palloa.\n\nNewtonin kolmannen lain voimaparin jäsenet kohdistuvat eri kappaleisiin. Kappaleen paino ja alustan tukivoima eivät siten ole toistensa vastavoimia, vaikka niiden suuruudet joissakin tilanteissa ovat samat. Newtonin toinen laki yhdistää juuri valittuun kappaleeseen kohdistuvien voimien summan sen kiihtyvyyteen. Resultantin suunta voi poiketa nopeuden suunnasta, ja hetkellisesti levossa oleva kappale voi kiihtyä.\n\nValitse koordinaatisto laskun kannalta järkevästi. Kaltevalla tasolla pinnan suuntainen ja sitä vastaan kohtisuora akseli helpottavat komponenttien käsittelyä. Piirrä alkuperäinen voima ja sen laskennalliset komponentit selvästi eri tavoin, jotta et laske samaa vuorovaikutusta kahdesti. Tarkista lopuksi, onko oletettu kosketus mahdollinen: tavallinen alusta voi työntää kappaletta, mutta se ei voi vetää sitä ilman erillistä kiinnitystä.",
+      "en": "First choose the object or system whose motion you are analysing. Draw only external forces acting on it and identify their sources. Weight, normal force, tension, friction and buoyancy represent different interactions. When contact ends, its contact force disappears even though motion continues. After a throw, for example, the hand no longer pushes the ball.\n\nThe two members of a Newton's-third-law pair act on different objects. An object's weight and normal force are therefore not each other's reaction forces, even when they happen to have equal magnitudes. Newton's second law connects the sum of forces on the selected object with its acceleration. The resultant may point differently from velocity, and an object momentarily at rest can accelerate.\n\nChoose useful axes. Directions parallel and perpendicular to an incline often simplify components. Distinguish original forces from their mathematical components so that no interaction is counted twice. Finally, check that the assumed contact can exist: an ordinary surface can push an object, but cannot pull it without a separate attachment. The force diagram should express this physical model before numerical substitution begins."
+    },
+    "steps": [
+      {
+        "fi": "Rajaa kappale ja luettele sen vuorovaikutuskumppanit.",
+        "en": "Choose the object and list its interaction partners."
+      },
+      {
+        "fi": "Piirrä todelliset voimat ja valitse koordinaatisto.",
+        "en": "Draw real forces and choose coordinate axes."
+      },
+      {
+        "fi": "Kirjoita komponenttiyhtälöt ja tarkista kosketus- sekä jännitysehdot.",
+        "en": "Write component equations and check contact and tension conditions."
+      }
+    ],
+    "pitfall": {
+      "fi": "Nopeuden nolla-arvo ei yksin tarkoita voimatasapainoa.",
+      "en": "Zero velocity alone does not imply force equilibrium."
+    },
+    "equations": [
+      "\\sum\\vec F=m\\vec a",
+      "\\vec F_{A\\to B}=-\\vec F_{B\\to A}"
+    ]
+  },
+  {
+    "id": "focus-static-friction-limit",
+    "book": 4,
+    "concepts": [
+      "friction",
+      "newton",
+      "mechanical-energy"
+    ],
+    "lessonIds": [
+      "fy4-friction",
+      "fy4-inclines",
+      "fy4-newton2"
+    ],
+    "title": {
+      "fi": "Lepokitka on mukautuva voima, jolla on yläraja",
+      "en": "Static friction adjusts, but has an upper limit"
+    },
+    "lead": {
+      "fi": "Ratkaise tarvittava lepokitka tasapainosta. Maksimikitkan yhtäsuuruus kuuluu vasta liukumisen rajalle.",
+      "en": "Find the required static friction from equilibrium. The maximum-friction equality applies only at impending slip."
+    },
+    "body": {
+      "fi": "Lepokitka estää kosketuspintojen suhteellista liukumista niin kauan kuin tarvittava voima ei ylitä sen enimmäisarvoa. Paikallaan olevan kappaleen kitkavoima ei siis automaattisesti ole kitkakerroin kertaa tukivoima. Ratkaise ensin, kuinka suuren kitkavoiman tasapaino vaatii. Vertaa vasta sitten tätä arvoa maksimiin ja päättele, onko oletettu lepotila mahdollinen.\n\nLiukumisen rajalla lepokitkan suuruus saavuttaa maksimin, joten yhtäsuuruutta voidaan käyttää esimerkiksi pienimmän ripustetun massan tai suurimman kaltevuuskulman määrittämiseen. Rajatilanne kuuluu vielä lepotilan sallittuun rajaan. Jo liukuvan kappaleen perusmallissa käytetään liukukitkakerrointa. Kitkan suunta vastustaa pintojen suhteellista liukumista tai sen pyrkimystä, ei välttämättä kappaleen koko liikkeen suuntaa.\n\nTukivoima ei yleisesti ole sama kuin paino. Kalteva pinta, vino vetovoima tai pystysuuntainen kiihtyvyys muuttaa sitä. Myös vierivän kappaleen kosketuskitka voi olla lepokitkaa, vaikka kappale liikkuu maahan nähden. Moottoroidun pyörän eteenpäin suuntautuva kitka on hyvä esimerkki tästä. Voimakuvio ja liikemalli ratkaisevat suunnan; ulkoa muistettu sääntö ei korvaa niitä. Jos laskettu tarvittava kitka ylittää rajan, vaihda mallia sen sijaan, että hyväksyisit mahdottoman tuloksen.",
+      "en": "Static friction prevents relative sliding while the required force remains below its maximum. For an object at rest, friction is therefore not automatically the coefficient multiplied by normal force. First solve for the friction needed by equilibrium, then compare it with the maximum and decide whether the assumed rest state is possible.\n\nAt impending slip, static friction reaches its maximum. Equality can then determine a limiting hanging mass or maximum incline angle. The threshold is still the boundary of the allowed equilibrium range. A sliding object instead uses the kinetic-friction model. Friction opposes relative sliding, or its tendency, at the contact; it need not oppose the object's overall motion.\n\nNormal force is not generally equal to weight. An incline, angled pull or vertical acceleration changes it. Friction on a rolling object may be static even though the object moves relative to the ground. Forward traction on a driven wheel illustrates this. The force diagram and motion model determine the direction, not a memorised slogan. If the required friction exceeds its allowed range, change the model rather than accepting an impossible result."
+    },
+    "steps": [
+      {
+        "fi": "Ratkaise tukivoima oikeasta voimakuviosta.",
+        "en": "Find normal force from the appropriate free-body diagram."
+      },
+      {
+        "fi": "Laske tasapainon tai liikkeen vaatima lepokitka.",
+        "en": "Calculate the static friction required by equilibrium or motion."
+      },
+      {
+        "fi": "Vertaa maksimiin ja käytä yhtäsuuruutta vain rajatilanteessa.",
+        "en": "Compare with the maximum and use equality only at the threshold."
+      }
+    ],
+    "pitfall": {
+      "fi": "Vierivä liike ei yksin tarkoita liukukitkaa, eikä kitka aina osoita taaksepäin.",
+      "en": "Rolling does not itself imply kinetic friction, and friction does not always point backwards."
+    },
+    "equations": [
+      "|F_s|\\le\\mu_sN",
+      "|F_s|_{\\max}=\\mu_sN",
+      "F_k\\approx\\mu_kN"
+    ]
+  },
+  {
+    "id": "focus-work-energy-momentum",
+    "book": 4,
+    "concepts": [
+      "mechanical-energy",
+      "momentum",
+      "work-power"
+    ],
+    "lessonIds": [
+      "fy4-work",
+      "fy4-power",
+      "fy4-energy",
+      "fy4-impulse",
+      "fy4-conservation",
+      "fy4-collisions"
+    ],
+    "title": {
+      "fi": "Työ, energia ja liikemäärä tarvitsevat eri ehdot",
+      "en": "Work, energy and momentum need different conditions"
+    },
+    "lead": {
+      "fi": "Valitse systeemi ennen säilymislakia. Energiatase voi sisältää häviöitä, vaikka liikemäärä säilyisi.",
+      "en": "Choose the system before choosing a conservation law. Momentum can be conserved while mechanical energy decreases."
+    },
+    "body": {
+      "fi": "Systeemin liikemäärän muutos määräytyy siihen kohdistuvasta ulkoisesta impulssista. Lyhyessä törmäyksessä joitakin ulkoisia voimia voidaan sivuuttaa, jos niiden impulssi on pieni verrattuna törmäysvoimien vaikutukseen. Tämä on perusteltava valitulle aikavälille. Liikemäärä on vektorisuure, joten vastakkaisiin suuntiin liikkuvien kappaleiden merkit on pidettävä mukana.\n\nMekaaninen energia voi samalla muuttua sisäenergiaksi, ääneksi ja muodonmuutokseksi. Täysin epäkimmoisassa törmäyksessä kappaleet jatkavat yhdessä, mutta liike-energia ei yleensä säily. Yksittäiseen kappaleeseen tehty kokonaisvoimien työ antaa sen liike-energian muutoksen. Vaihtelevan voiman työ saadaan voima–paikka-kuvaajan pinta-alasta, ei viimeisen voiman arvon ja koko matkan tulona.\n\nTeho kertoo energiansiirron nopeuden. Nostavan moottorin työ voi kasvattaa sekä potentiaalienergiaa että liike-energiaa, joten pelkkä painon nostaminen ei aina kuvaa koko tehontarvetta. Vastusvoiman kappaleeseen tekemä työ on yleensä negatiivinen, mutta hävinneen mekaanisen energian määrä ilmoitetaan positiivisena. Menon ja paluun vertailussa vastakkaiset korkeuden muutokset voivat antaa erotukseen tekijän kaksi. Tarkista siis merkit, vertailun nimittäjä ja samanlaisiksi oletetut häviöt ennen prosenttien laskemista.",
+      "en": "A system's momentum change is determined by external impulse. During a brief collision, some external forces can be neglected when their impulse is small compared with the collision interaction. Justify that approximation over the chosen interval. Momentum is a vector, so keep direction signs when objects move oppositely.\n\nMechanical energy can simultaneously become internal energy, sound or deformation. In a perfectly inelastic collision the objects continue together, but kinetic energy generally is not conserved. For an individual object, work by the resultant force equals the change in kinetic energy. A varying force's work is area under a force–position graph, not final force multiplied by total distance.\n\nPower describes the rate of energy transfer. A lifting motor may increase both potential and kinetic energy, so raising weight alone does not always describe the full requirement. Work by a resisting force is normally negative, while the amount of dissipated mechanical energy is positive. Comparing opposite journeys can introduce a factor of two from opposite height changes. Check signs, the comparison denominator and assumed equal losses before calculating percentages."
+    },
+    "steps": [
+      {
+        "fi": "Rajaa systeemi ja tarkasteltava aikaväli.",
+        "en": "Choose the system and time interval."
+      },
+      {
+        "fi": "Perustele ulkoisen impulssin tai energiahäviöiden laiminlyönti erikseen.",
+        "en": "Justify neglecting external impulse or energy losses separately."
+      },
+      {
+        "fi": "Käytä muuttuvan voiman integraalia ja tarkista työn sekä energiamuutoksen merkit.",
+        "en": "Use integration for varying force and check work and energy-change signs."
+      }
+    ],
+    "pitfall": {
+      "fi": "Liikemäärän säilyminen ei todista törmäystä kimmoisaksi.",
+      "en": "Momentum conservation does not prove that a collision is elastic."
+    },
+    "equations": [
+      "\\Delta\\vec p=\\int\\vec F_{\\mathrm{ext}}\\,dt",
+      "W=\\int\\vec F\\cdot d\\vec s",
+      "\\Delta E_k=W_{\\mathrm{net}}",
+      "P=\\frac{dE}{dt}"
+    ]
+  },
+  {
+    "id": "focus-terminal-versus-apex",
+    "book": 4,
+    "concepts": [
+      "friction",
+      "kinematics",
+      "newton",
+      "mechanical-energy"
+    ],
+    "lessonIds": [
+      "fy4-drag",
+      "fy4-newton2",
+      "fy4-motion-graphs"
+    ],
+    "title": {
+      "fi": "Rajanopeus ja heiton lakipiste ovat eri tilanteita",
+      "en": "Terminal speed and a throw’s apex are different states"
+    },
+    "lead": {
+      "fi": "Rajanopeudessa kiihtyvyys on nolla, lakipisteessä nopeus on hetkellisesti nolla. Näitä ehtoja ei vaihdeta keskenään.",
+      "en": "At terminal speed acceleration is zero; at the apex velocity is momentarily zero. These conditions are not interchangeable."
+    },
+    "body": {
+      "fi": "Vapaa putoaminen on malli, jossa kappaleeseen vaikuttaa vain painovoima. Ilmassa liikkuva kappale voi aluksi noudattaa tätä likimäärin ja myöhemmin poiketa siitä vastusvoiman kasvaessa. Vastusvoiman nopeusriippuvuus on mallin oletus, jonka soveltuvuutta tarkastellaan mittaustiedosta. Eri kappaleiden muoto, pinta-ala ja massa voivat muuttaa havaittua liikettä.\n\nYlöspäin heitetyn kappaleen lakipisteessä pystysuora nopeus käy nollassa, mutta painovoima vaikuttaa edelleen alaspäin. Kiihtyvyys ei siksi yleensä ole nolla. Putoavan kappaleen rajanopeudessa taas vastusvoima ja paino voivat tasapainottaa toisensa: nopeus on vakio ja kiihtyvyys nolla. Tämä ei merkitse, ettei yksittäisiä voimia olisi olemassa.\n\nKuvaajassa lakipiste vastaa sopivan nopeuskomponentin nollakohtaa, kun taas rajanopeutta kuvaa vaakasuora nopeuskäyrän osa tai sitä lähestyvä kehitys. Käytä vakion kiihtyvyyden yhtälöitä vain niillä väleillä, joilla oletus on perusteltu. Rajanopeudessa painovoiman tekemä työ ei enää kasvata liike-energiaa, vaan energia siirtyy esimerkiksi väliaineen ja kappaleen sisäenergiaksi. Voimatasapaino ja energiansiirto ovat siis yhtä aikaa mahdollisia, kun kappale liikkuu vakionopeudella. Nimeä tarkasti, onko kysymys nopeudesta, kiihtyvyydestä vai energiasta.",
+      "en": "Free fall is the model in which gravity is the only force. An object moving through air may approximate it initially, then depart from it as drag grows. The assumed speed dependence of drag is a model to assess against data. Shape, area and mass can all change the observed motion.\n\nAt the apex of an upward throw, vertical velocity becomes momentarily zero while gravity still acts downwards. Acceleration is therefore generally nonzero. At terminal falling speed, drag and weight can balance: velocity is constant and acceleration zero. That does not mean individual forces have disappeared.\n\nOn a graph, the apex corresponds to a zero crossing of the relevant velocity component, whereas terminal speed appears as a horizontal section or a limiting trend. Use constant-acceleration equations only where that assumption is justified. At terminal speed, work by gravity no longer increases kinetic energy; energy instead becomes internal energy of the object and surrounding medium. Force equilibrium and ongoing energy transfer are therefore compatible during constant-speed motion. Identify precisely whether the question concerns velocity, acceleration or energy before selecting a relation."
+    },
+    "steps": [
+      {
+        "fi": "Tunnista kuvaajasta lakipiste, kiihtyvä vaihe ja mahdollinen rajanopeus.",
+        "en": "Identify the apex, accelerating stage and possible terminal speed."
+      },
+      {
+        "fi": "Piirrä kuhunkin vaiheeseen soveltuvat todelliset voimat.",
+        "en": "Draw the real forces relevant to each stage."
+      },
+      {
+        "fi": "Tarkista vakion kiihtyvyyden oletus ja selitä energiansiirto erikseen.",
+        "en": "Check the constant-acceleration assumption and explain energy transfer separately."
+      }
+    ],
+    "pitfall": {
+      "fi": "Kappale voi olla hetkellisesti levossa ja silti kiihtyä.",
+      "en": "An object can be momentarily at rest and still accelerate."
+    },
+    "equations": [
+      "mg-F_d=ma",
+      "F_d(v_t)=mg",
+      "P_g=mgv_t"
+    ]
+  },
+  {
+    "id": "focus-mechanics-data-model",
+    "book": 4,
+    "concepts": [
+      "data-analysis",
+      "measurement",
+      "experimental-method",
+      "kinematics"
+    ],
+    "lessonIds": [
+      "fy4-experiments",
+      "fy4-motion-graphs"
+    ],
+    "title": {
+      "fi": "Sovitus on fysikaalinen malli, ei pelkkä käyrä",
+      "en": "A fit is a physical model, not merely a curve"
+    },
+    "lead": {
+      "fi": "Näytä mittauspisteet ja perustele sovitusväli. Malli voi vaihtua, vaikka sama kappale jatkaa liikettään.",
+      "en": "Show measured points and justify the fitting interval. The model may change while the same object keeps moving."
+    },
+    "body": {
+      "fi": "Mekaniikan kokeessa valitse ensin mitattava ilmiö ja ennustettava yhteys. Paikan mittaaminen ajan funktiona, nopeuden mittaaminen tai voiman mittaaminen antavat eri lähtöaineiston. Kirjaa riippumaton muuttuja, mitattava vaste ja vakioitavat olosuhteet. Toistot auttavat arvioimaan satunnaista vaihtelua, mutta ne eivät poista esimerkiksi anturin kalibrointivirhettä tai väärää mittakaavaa.\n\nKuvaajassa mittauspisteet ja sovitettu malli ovat eri asioita. Esitä pisteet näkyvinä, merkitse akselien suureet ja yksiköt sekä sovita vain samaa liikemallia kuvaava aikaväli. Suora, paraabeli ja eksponenttifunktio eivät ole keskenään vaihdettavia vaihtoehtoja vain siksi, että jokin ohjelma tarjoaa niitä. Älä myöskään lisää keksittyä origopistettä tai pakota sovitetta origon kautta ilman fysikaalista ja mittausteknistä perustetta.\n\nDerivointi korostaa mittauskohinaa: paikkadatasta laskettu kiihtyvyys voi vaihdella voimakkaasti, vaikka varsinainen liike olisi yksinkertainen. Sovituksen tai keskiarvoistuksen vaikutus on siksi selitettävä. Tarkastele myös jäännöksiä ja poikkeavia pisteitä ennen niiden poistamista. Lopputuloksen merkitsevien numeroiden tulee vastata mittausmenetelmää, ei laskimen näytön pituutta. Johtopäätös palaa alkuperäiseen fysiikan kysymykseen ja kertoo myös, missä määrin aineisto tukee oletettua mallia.",
+      "en": "Begin a mechanics experiment by choosing the phenomenon and predicted relationship. Position-versus-time measurements, velocity measurements and force measurements provide different starting data. Identify the independent variable, measured response and controlled conditions. Repeats help estimate random scatter but cannot remove a calibration offset or an incorrect scale.\n\nMeasured points and a fitted model are different things. Show the points, label axis quantities and units, and fit an interval representing one motion model. A straight line, parabola and exponential are not interchangeable merely because software offers them. Do not add an invented origin point or force a fit through zero without both physical and instrumental justification.\n\nDifferentiation amplifies noise: acceleration obtained from position data may fluctuate strongly despite simple underlying motion. Explain any fitting or averaging method. Inspect residuals and investigate outliers before removing them. Report significant figures supported by the measurement method rather than the calculator display. Finally, return to the original physics question and describe how strongly the observations support the proposed model. A small fitting error alone does not establish the correct physical explanation."
+    },
+    "steps": [
+      {
+        "fi": "Muodosta ennuste ennen mittausta ja päätä tarvittava aineisto.",
+        "en": "Form a prediction before measuring and decide which data are needed."
+      },
+      {
+        "fi": "Valitse fysikaalinen sovitusmalli, näytä pisteet ja tarkista jäännökset.",
+        "en": "Choose a physical fit, show the points and inspect residuals."
+      },
+      {
+        "fi": "Arvioi epävarmuus ja rajaa johtopäätös aineiston sallimaan tarkkuuteen.",
+        "en": "Assess uncertainty and limit the conclusion to what the data support."
+      }
+    ],
+    "pitfall": {
+      "fi": "Ajanottosovelluksen millisekuntinäyttö ei tee käsin käynnistetystä mittauksesta millisekunnin tarkkaa.",
+      "en": "A stopwatch displaying milliseconds does not make hand-triggered timing accurate to a millisecond."
+    },
+    "equations": [
+      "y=ax+b",
+      "[a]=\\frac{[y]}{[x]}",
+      "\\bar v=\\frac{\\Delta x}{\\Delta t}",
+      "u_{\\mathrm{rel}}=\\frac{u(x)}{|x|}"
+    ]
+  },
+  {
+    "id": "focus-torque-support",
+    "book": 5,
+    "concepts": [
+      "torque",
+      "newton",
+      "friction"
+    ],
+    "lessonIds": [
+      "fy5-torque"
+    ],
+    "title": {
+      "fi": "Momenttivarsi ja tasapainon rajatilanne",
+      "en": "Lever arms and the threshold of equilibrium"
+    },
+    "lead": {
+      "fi": "Momenttivarsi mitataan kohtisuoraan voiman vaikutussuorasta. Tasapaino tarvitsee sekä voima- että momenttiehdon.",
+      "en": "Measure a lever arm perpendicular to the force’s line of action. Equilibrium needs both force and torque conditions."
+    },
+    "body": {
+      "fi": "Voiman momentti kuvaa sen kiertävää vaikutusta valitun akselin suhteen. Momenttivarsi on akselin kohtisuora etäisyys voiman vaikutussuorasta, ei automaattisesti sauvan pituus tai voiman kiinnityspisteen etäisyys. Vino voima voidaan jakaa komponentteihin, mutta koko voimaa ja samoja komponentteja ei saa laskea yhtä aikaa erillisinä voimina. Akselin kautta kulkevan voiman momentti on nolla.\n\nStaattinen tasapaino vaatii sekä resultanttivoiman että kokonaismomentin nolla-arvon. Valitse laskuakseli usein sellaisen tuntemattoman tukivoiman kautta, jonka haluat poistaa momenttiyhtälöstä. Tämä helpottaa laskua, mutta ei poista kyseistä voimaa kappaleesta tai tarvetta käyttää voimatasapainoa. Merkitse vastakkaisille kiertosuunnille eri etumerkit ja tarkista kulman määritelmä ennen sinin tai kosinin valintaa.\n\nRajatilanteessa jokin lisäehto saavuttaa sallitun rajan. Kaatumisen alkaessa yhden tuen reaktio voi pienentyä nollaan; köysi ei voi tuottaa puristavaa voimaa eikä tavallinen tukipinta vetävää voimaa. Jos tasapainoratkaisu vaatisi tällaisen mahdottoman voiman, oletettu kosketusmalli ei toteudu. Kitkan raja tutkitaan vasta, kun tukivoimat ja vaadittu kitka on ratkaistu. Varmista myös, että painovoiman vaikutuspiste kuvaa annetun kappaleen massakeskipistettä eikä valittua geometrista pistettä ilman perustetta.",
+      "en": "Torque describes a force's turning effect about a chosen axis. Its lever arm is the perpendicular distance from that axis to the force's line of action, not automatically the rod length or distance to the attachment point. An angled force can be resolved into components, but do not count both the full force and those components as separate forces. A force whose line passes through the axis has zero torque.\n\nStatic equilibrium requires zero resultant force and zero total torque. Choosing an axis through an unknown support force can remove that force from the torque equation. It does not remove the force from the object or eliminate the need for force balance. Give opposite rotation senses opposite signs, and define the angle before choosing sine or cosine.\n\nAt a limiting condition, another constraint reaches its boundary. When tipping begins, one support reaction can fall to zero. A rope cannot push, and an ordinary support cannot pull. If the solution requires such an impossible force, the assumed contact model fails. Check a friction limit only after determining the support forces and required friction."
+    },
+    "steps": [
+      {
+        "fi": "Piirrä voimat, vaikutussuorat ja massakeskipiste.",
+        "en": "Draw forces, their lines of action and the centre of mass."
+      },
+      {
+        "fi": "Valitse laskuakseli ja ratkaise voima- sekä momenttitasapaino.",
+        "en": "Choose the pivot and solve force and torque equilibrium."
+      },
+      {
+        "fi": "Tarkista tukivoimien, köysivoimien ja kitkan sallitut rajat.",
+        "en": "Check allowed ranges for support reactions, tensions and friction."
+      }
+    ],
+    "pitfall": {
+      "fi": "Negatiivinen tukivoima ei ole pelkkä merkkitulos, jos sen suunta tarkoittaisi fyysisesti mahdotonta vetoa.",
+      "en": "A negative support reaction is not merely a sign convention if it would require physically impossible pulling contact."
+    },
+    "equations": [
+      "M=Fr_\\perp=rF\\sin\\theta",
+      "\\sum M=0",
+      "\\sum\\vec F=0",
+      "N\\ge0"
+    ]
+  },
+  {
+    "id": "focus-circular-gravity",
+    "book": 5,
+    "concepts": [
+      "circular-motion",
+      "gravitation",
+      "newton",
+      "mechanical-energy"
+    ],
+    "lessonIds": [
+      "fy5-circular",
+      "fy5-gravity"
+    ],
+    "title": {
+      "fi": "Ympyräliikkeen resultanttivoima ja radan säde",
+      "en": "The resultant force and radius in circular motion"
+    },
+    "lead": {
+      "fi": "Keskipistettä kohti tarvittava resultanttivoima syntyy todellisista vuorovaikutuksista. Sitä ei lisätä uutena voimana.",
+      "en": "The inward resultant comes from real interactions. It is not added as another force."
+    },
+    "body": {
+      "fi": "Tasaisessa ympyräliikkeessä nopeuden suuruus pysyy vakiona, mutta nopeusvektorin suunta muuttuu jatkuvasti. Kiihtyvyys osoittaa kohti radan keskipistettä. Käsite keskeisvoima tarkoittaa tässä tarvittavaa säteittäistä resultanttia, ei uutta vuorovaikutusta painon, tukivoiman tai köysivoiman lisäksi. Pystysuoralla radalla todellisten voimien säteittäiset merkit vaihtuvat tarkastelukohdan mukaan.\n\nSilmukkaradan huipulla kosketuksen säilymisen rajalla tukivoima voi olla nolla. Tällöinkin painovoima tuottaa kiihtyvyyttä. Ratkaise nopeus ensin tarvittaessa energiataseesta ja käytä sitten säteittäistä liikeyhtälöä. Keinun alimmassa kohdassa köyden jännitys on tavallisesti painoa suurempi, sillä resultantin on osoitettava kohti ripustuspistettä. Pelkkä köyden kuormitusrajan ja massan vertailu ei riitä.\n\nSatelliitin likimain ympyräradalla gravitaatio voi yksin tuottaa tarvittavan resultantin. Radan säde mitataan keskuskappaleen keskipisteestä, joten pinnan yläpuolinen korkeus ei yksin kelpaa säteeksi. Astronautin painottomuus kuvaa tukivoiman puuttumista yhteisessä vapaassa putoamisessa, ei gravitaation katoamista. Kiertoaika, nopeus ja keskusmassa liittyvät toisiinsa vain valitun ratamallin ehdoilla. Jos tehtävässä on useita merkittäviä gravitaation lähteitä, yhden keskuskappaleen ympyräratakaavaa ei saa soveltaa ilman lisäperustelua.",
+      "en": "In uniform circular motion, speed stays constant while velocity direction changes continuously. Acceleration points towards the centre. “Centripetal force” here means the required inward resultant, not a new interaction added to weight, normal force or tension. Along a vertical track, the radial signs of real forces depend on position.\n\nAt the top of a loop, the contact threshold can have zero normal force while gravity still produces acceleration. If necessary, determine speed from an energy balance first, then apply the radial equation. At a swing's lowest point, rope tension is usually greater than weight because the resultant must point towards the suspension point. Comparing mass directly with a rope's nominal load is insufficient.\n\nOn an approximately circular satellite orbit, gravity alone may supply the inward resultant. Orbital radius is measured from the central body's centre, so altitude alone is not the radius. Astronaut weightlessness describes absence of support in shared free fall, not absence of gravity. Period, speed and central mass are connected only under the chosen orbital assumptions. Multiple significant gravitational sources require a more appropriate model than the single-body circular-orbit formula."
+    },
+    "steps": [
+      {
+        "fi": "Piirrä todelliset voimat ja valitse säteittäinen positiivinen suunta.",
+        "en": "Draw real forces and choose a positive radial direction."
+      },
+      {
+        "fi": "Määritä nopeus tai kiertoaika ja käytä oikeasta keskipisteestä mitattua sädettä.",
+        "en": "Find speed or period and use radius measured from the correct centre."
+      },
+      {
+        "fi": "Tarkista kosketusehto sekä ympyrärataoletuksen soveltuvuus.",
+        "en": "Check contact conditions and the validity of the circular-orbit assumption."
+      }
+    ],
+    "pitfall": {
+      "fi": "Painottomuus ei tarkoita, että gravitaation kiihtyvyys olisi nolla.",
+      "en": "Weightlessness does not mean gravitational acceleration is zero."
+    },
+    "equations": [
+      "a_n=\\frac{v^2}{r}=\\frac{4\\pi^2r}{T^2}",
+      "\\sum F_{\\mathrm{radial}}=\\frac{mv^2}{r}",
+      "\\frac{GMm}{r^2}=\\frac{mv^2}{r}",
+      "r=R+h"
+    ]
+  },
+  {
+    "id": "focus-harmonic-piecewise",
+    "book": 5,
+    "concepts": [
+      "oscillation",
+      "resonance",
+      "mechanical-energy",
+      "data-analysis"
+    ],
+    "lessonIds": [
+      "fy5-spring",
+      "fy5-oscillation-energy"
+    ],
+    "title": {
+      "fi": "Harmoninen värähtely ja vaiheittain vaihtuva malli",
+      "en": "Harmonic oscillation and piecewise motion models"
+    },
+    "lead": {
+      "fi": "Lineaarinen palauttava voima määrittelee harmonisen mallin. Sama liike voi sisältää myös vapaan lennon vaiheita.",
+      "en": "A linear restoring force defines the harmonic model. One observed motion can also contain free-flight stages."
+    },
+    "body": {
+      "fi": "Harmonisessa värähtelyssä palauttava kokonaisvoima on verrannollinen poikkeamaan tasapainoasemasta ja suuntautuu sitä vastaan. Jousen venymä mitataan luonnollisesta pituudesta, mutta värähtelyn poikkeama mitataan tasapainoasemasta. Pystysuuntaisessa jousessa paino siirtää tasapainoasemaa. Tätä siirtymää ei saa automaattisesti käyttää värähtelyn amplitudina, joka määräytyy alkutilanteesta.\n\nIdeaalisessa harmonisessa mallissa liike-energia on suurimmillaan tasapainoasemassa ja palauttavan potentiaalienergian osuus ääriasennoissa. Suurin kiihtyvyyden suuruus osuu ääriasentoihin, joissa nopeus on nolla. Ajan ja poikkeaman sinimuotoinen yhteys seuraa lineaarisesta palauttavasta voimasta. Heilurin palauttava voima on kuitenkin vain pienillä kulmilla likimain lineaarinen, joten suuren amplitudin jaksonaikaa ei kuvata samalla approksimaatiolla rajatta.\n\nTrampoliinilla tai ajoittain kontaktissa olevaan jouseen liittyvässä liikkeessä mallia on vaihdettava vaiheittain. Lentovaiheessa jousivoimaa ei ole; kontaktivaiheessa se voi vaikuttaa painon lisäksi. Kokonaista paikkakäyrää ei siksi pidä pakottaa yhdeksi sinifunktioksi. Kokeessa tutki myös vaimenemista ja mittauksen epävarmuutta. Pelkkä lähes vakio jaksonaika ei yksin todista kaikkia mahdollisia liikkeitä harmonisiksi, vaan havainnot on yhdistettävä palauttavan voiman fysikaaliseen malliin ja sen käyttöehtoihin.",
+      "en": "In harmonic motion, the restoring resultant is proportional to displacement from equilibrium and points oppositely. Spring extension is measured from natural length, whereas oscillation displacement is measured from equilibrium. Weight shifts the equilibrium of a vertical spring. That shift is not automatically the amplitude, which depends on initial conditions.\n\nIn the ideal harmonic model, kinetic energy is greatest at equilibrium and restoring potential energy at the turning points. Acceleration magnitude is greatest at the turning points, where velocity is zero. A sinusoidal displacement follows from the linear restoring force. A pendulum's restoring force is approximately linear only at small angles, so the same period approximation cannot be extended without limit to large amplitudes.\n\nA trampoline or an intermittently contacting spring requires separate motion models. During free flight no spring force acts; during contact it can act alongside weight. Do not force one sinusoid through the entire position curve. In experiments, consider damping and measurement uncertainty as well. An almost constant period alone is not a universal proof of harmonic motion: connect observations to a physically justified restoring-force model and its conditions."
+    },
+    "steps": [
+      {
+        "fi": "Määritä tasapainoasema, luonnollinen pituus ja amplitudi erikseen.",
+        "en": "Identify equilibrium, natural length and amplitude separately."
+      },
+      {
+        "fi": "Tarkista palauttavan voiman lineaarisuus ja jaa liike tarvittaessa eri vaiheisiin.",
+        "en": "Check restoring-force linearity and divide the motion into stages when needed."
+      },
+      {
+        "fi": "Yhdistä jaksonaika, energia ja kuvaajan vaihe samaan malliin.",
+        "en": "Connect period, energy and graph phase within one model."
+      }
+    ],
+    "pitfall": {
+      "fi": "Koko trampoliinihyppy ei ole harmonista värähtelyä, koska vapaan lennon aikana kontaktivoima puuttuu.",
+      "en": "A whole trampoline jump is not harmonic motion because the contact force vanishes during free flight."
+    },
+    "equations": [
+      "F=-kx",
+      "T=2\\pi\\sqrt{\\frac{m}{k}}",
+      "E=\\frac12kx^2+\\frac12mv^2",
+      "T_{\\mathrm{pendulum}}\\approx2\\pi\\sqrt{\\frac{l}{g}}"
+    ]
+  },
+  {
+    "id": "focus-pipe-boundaries",
+    "book": 5,
+    "concepts": [
+      "resonance",
+      "sound",
+      "mechanical-waves"
+    ],
+    "lessonIds": [
+      "fy5-standing"
+    ],
+    "title": {
+      "fi": "Seisovan aallon reunaehdot ja spektrin kertaluvut",
+      "en": "Standing-wave boundaries and spectral orders"
+    },
+    "lead": {
+      "fi": "Avoimen putken pää on ilman siirtymän kupu mutta painevaihtelun solmu. Tunnista ensin, mitä kuva esittää.",
+      "en": "An open pipe end is a displacement antinode but a pressure node. First identify what the diagram represents."
+    },
+    "body": {
+      "fi": "Seisova aalto syntyy vastakkaisiin suuntiin etenevien aaltojen summautuessa sopivilla reunaehdoilla. Kiinnitetyn kielen pää on siirtymän solmu. Avoimen ääniputken päässä ilman siirtymä vaihtelee voimakkaasti, mutta painepoikkeama on pieni. Suljetussa päässä ilman liike estyy ja painevaihtelu on suuri. Sano siksi aina, tarkoitetaanko solmulla siirtymän vai paineen solmua.\n\nMolemmista päistä avoimen ideaaliputken pituuteen sopii perusmuodossa puoli aallonpituutta. Toisesta päästä suljetun putken pituuteen sopii neljäsosa. Ensimmäinen malli sallii kaikki positiiviset harmoniset kertaluvut, jälkimmäinen vain parittomat. Todellisessa soittimessa päätykorjaus ja rakenteen yksityiskohdat voivat siirtää taajuuksia, joten nimeä, milloin käytät ideaalista putkimallia.\n\nSpektrin suurin piikki ei välttämättä ole perustaajuus. Laske mallin perustaajuus ja jaa havaitut taajuudet sillä. Jos piikit ovat lähellä neljättä, kahdeksatta ja kahdettatoista monikertaa, niiden kertaluvut ovat 4, 8 ja 12. Puuttuva perustaajuuden piikki ei poista kyseistä sallittua ominaismuotoa. Taajuuksien siirtyminen voi johtua sekä muuttuneesta putken pituudesta että eri muotojen heräämisestä; näitä selityksiä ei saa sekoittaa. Vertaile useita piikkejä ja tarkista, että päätellyt kertaluvut ovat keskenään johdonmukaisia.",
+      "en": "A standing wave forms when oppositely travelling waves combine under suitable boundary conditions. A fixed string end is a displacement node. At an open acoustic pipe end, air displacement varies strongly while pressure deviation is small. At a closed end, air motion is blocked and pressure variation is large. Always specify whether a node refers to displacement or pressure.\n\nThe fundamental of an ideal open–open pipe fits half a wavelength into its length. An open–closed pipe fits a quarter wavelength. The first model permits all positive harmonic orders, while the second permits odd orders only. End corrections and construction details can shift a real instrument's frequencies, so state when the ideal model is being used.\n\nThe tallest spectral peak need not be the fundamental. Calculate the model fundamental and divide observed frequencies by it. Peaks near its fourth, eighth and twelfth multiples have orders 4, 8 and 12. A missing fundamental peak does not remove that allowed mode. Shifting peaks may reflect a changed tube length or excitation of different modes; distinguish these possibilities using several peaks and consistent integer orders."
+    },
+    "steps": [
+      {
+        "fi": "Nimeä jokaisen pään reunaehto ja kuvan esittämä suure.",
+        "en": "Identify the end conditions and the quantity shown in the diagram."
+      },
+      {
+        "fi": "Sovita putkeen oikea aallonpituuden osa ja laske perustaajuus.",
+        "en": "Fit the appropriate wavelength fraction into the pipe and find the fundamental."
+      },
+      {
+        "fi": "Tunnista piikkien sallitut kokonaislukukertaluvut useasta havainnosta.",
+        "en": "Identify allowed integer mode orders using several observed peaks."
+      }
+    ],
+    "pitfall": {
+      "fi": "Paineen solmu ja ilman siirtymän solmu ovat eri kohdissa.",
+      "en": "Pressure nodes and air-displacement nodes occur at different positions."
+    },
+    "equations": [
+      "f_n=\\frac{nv}{2L}\\quad(n=1,2,3,\\ldots)",
+      "f_n=\\frac{nv}{4L}\\quad(n=1,3,5,\\ldots)",
+      "n=\\frac{f_n}{f_1}"
+    ],
+    "figure": "pipe"
+  },
+  {
+    "id": "focus-sound-level",
+    "book": 5,
+    "concepts": [
+      "sound",
+      "mechanical-waves",
+      "units-estimation"
+    ],
+    "lessonIds": [
+      "fy5-sound"
+    ],
+    "title": {
+      "fi": "Desibelit, intensiteettien summa ja etäisyys",
+      "en": "Decibels, summed intensities and distance"
+    },
+    "lead": {
+      "fi": "Äänen taso on logaritminen. Laske ensin fysikaaliset intensiteetit ja muunna vasta sitten takaisin desibeleiksi.",
+      "en": "Sound level is logarithmic. Combine physical intensities first, then convert back to decibels."
+    },
+    "body": {
+      "fi": "Äänen intensiteetti kertoo pinnan läpi kulkevan tehon pinta-alaa kohti. Intensiteettitaso taas ilmaisee intensiteetin suhteen sovittuun vertailuarvoon logaritmisella asteikolla. Kymmenen desibelin kasvu vastaa kymmenkertaista intensiteettiä ja kaksikymmentä desibeliä satakertaista. Tason muutos ei tarkoita samalla taajuuden tai aallon etenemisnopeuden muutosta.\n\nToisistaan riippumattomien äänilähteiden keskimääräiset intensiteetit voidaan summata. Niiden desibelitasoja ei summata suoraan. Kahden yhtä voimakkaan riippumattoman lähteen yhteistaso on noin kolme desibeliä yhden lähteen tasoa suurempi. Vaihelukituissa aalloissa interferenssi voi kuitenkin muuttaa paikallista tulosta, joten intensiteettien yksinkertaisen summauksen oletus on mainittava.\n\nPistemäisen lähteen vapaassa kentässä teho leviää kasvavan pallopinnan alalle ja intensiteetti pienenee etäisyyden neliön käänteisesti. Heijastukset, suuntaavuus ja väliaineen absorptio voivat rikkoa tämän yksinkertaisen mallin. Jos tehtävässä annetaan ero kahden ympäristön äänitasojen välillä, se ei vielä ole kummankaan ympäristön absoluuttinen taso. Lue myös, käsitelläänkö äänen kokonaisenergiaa, hetkellistä tehoa vai tietyn aikavälin keskimääräistä intensiteettiä. Yksiköiden tarkistus paljastaa, jos wattien sijasta tarvitaan wattia neliömetriä kohti. Käytä vasta lopputuloksessa mittausaineiston sallimaa pyöristystä.",
+      "en": "Sound intensity is transmitted power per unit area. Intensity level expresses the ratio to a reference intensity on a logarithmic scale. An increase of ten decibels means ten times the intensity, and twenty decibels means a hundred times. It does not imply a change in frequency or propagation speed.\n\nAverage intensities from independent sources can be added; their decibel levels cannot simply be summed. Two equally strong independent sources produce approximately three decibels more than one alone. Phase-locked waves can instead produce local interference, so state the assumption behind simple intensity addition.\n\nFor a point source in a free field, power spreads across an expanding spherical surface and intensity follows an inverse-square distance relation. Reflections, directionality and absorption can invalidate that simple model. A stated level difference between two environments is not either environment's absolute level. Also establish whether the question concerns total energy, instantaneous power or average intensity over an interval. Checking units reveals whether watts or watts per square metre are required. Round only the final answer to a precision justified by the data."
+    },
+    "steps": [
+      {
+        "fi": "Muunna taso intensiteetiksi tai tasoero intensiteettisuhteeksi.",
+        "en": "Convert level to intensity or a level difference to an intensity ratio."
+      },
+      {
+        "fi": "Yhdistä lähteet ja etäisyysvaikutus oikeiden mallioletusten avulla.",
+        "en": "Combine sources and distance effects using the appropriate assumptions."
+      },
+      {
+        "fi": "Muunna tulos takaisin desibeleiksi ja erota absoluuttinen taso tasoerosta.",
+        "en": "Convert back to decibels and distinguish absolute level from level difference."
+      }
+    ],
+    "pitfall": {
+      "fi": "Kaksi 60 desibelin riippumatonta lähdettä eivät yhdessä tuota 120 desibelin tasoa.",
+      "en": "Two independent 60-decibel sources do not combine to produce 120 decibels."
+    },
+    "equations": [
+      "L=10\\log_{10}\\!\\left(\\frac{I}{I_0}\\right)",
+      "\\frac{I_2}{I_1}=10^{(L_2-L_1)/10}",
+      "I=\\frac{P}{4\\pi r^2}"
+    ]
+  },
+  {
+    "id": "focus-wave-time-space",
+    "book": 5,
+    "concepts": [
+      "mechanical-waves",
+      "sound",
+      "resonance"
+    ],
+    "lessonIds": [
+      "fy5-waves",
+      "fy5-boundaries"
+    ],
+    "title": {
+      "fi": "Aallon paikka- ja aikakuva sekä kulkuaika",
+      "en": "Spatial wave profiles, time traces and travel time"
+    },
+    "lead": {
+      "fi": "Yhdestä hetkestä otettu aaltokuva antaa aallonpituuden, yhden pisteen aikakäyrä jaksonajan. Näitä akselistoja ei sekoiteta.",
+      "en": "A spatial snapshot gives wavelength; a time trace at one point gives period. Do not mix the axes."
+    },
+    "body": {
+      "fi": "Aallonpituus on samassa vaiheessa olevien pisteiden etäisyys yhdessä hetkessä. Jaksonaika on vastaava toistumisaika yhdessä paikassa. Aallon etenemisnopeus yhdistää nämä suureet. Väliaineen hiukkasen värähtelynopeus ei ole sama kuin häiriön etenemisnopeus: esimerkiksi pitkittäisessä ääniaallossa ilma värähtelee paikallisesti, vaikka aalto kuljettaa energiaa kauemmas.\n\nSini-aallon amplitudi mitataan tasapainotasosta ääriasentoon. Harjan ja pohjan välinen aallonkorkeus on tällöin kaksi amplitudia. Epäsäännöllisessä vesiaallokossa annettu aallonkorkeuden määritelmä on kuitenkin luettava aineistosta. Kun aalto ylittää paikallaan olevan rajapinnan, taajuus säilyy, mutta nopeus ja aallonpituus voivat muuttua. Vesiaaltojen pohjavaikutus ja äänen nopeus eri aineissa määräytyvät eri fysikaalisista malleista.\n\nKaikutehtävässä mitattu aika sisältää tavallisesti meno- ja paluumatkan. Ultraäänipulssin kesto ja taajuus määräävät pulssin sisältämän jaksojen lukumäärän, eivät suoraan kohteen etäisyyttä. Kiinteästä päästä heijastunut kielen siirtymäaalto voi kääntää vaiheensa, mikä kuuluu oikeaan reunaehtoon. Jos eri taajuudet etenevät eri nopeuksilla, pulssi voi levitä: yhtä kaikille taajuuksille yhteistä etenemisnopeutta ei silloin pidä olettaa ilman perustetta. Tarkista lopuksi, tarkoittaako annettu aika havaittua viivettä vai lähteen omaa jaksonaikaa.",
+      "en": "Wavelength is the distance between points in the same phase at one instant. Period is the corresponding repetition time at one location. Propagation speed connects them. A medium particle's oscillation velocity is not the disturbance's propagation speed: in longitudinal sound, air oscillates locally while the wave carries energy farther away.\n\nFor a sinusoidal wave, amplitude is measured from equilibrium to an extreme, so crest-to-trough height is twice the amplitude. For irregular sea waves, read the dataset's definition of wave height. Frequency remains unchanged across a stationary boundary, while speed and wavelength can change. Bottom effects on water waves and sound speeds in different materials involve different physical models.\n\nAn echo delay normally includes outward and return travel. An ultrasound pulse's duration and frequency determine how many cycles it contains, not directly the target distance. A displacement wave reflecting from a fixed string end reverses phase according to its boundary condition. If different frequencies travel at different speeds, a pulse can spread; do not assume one common speed without justification. Finally, distinguish an observed travel delay from the source's own oscillation period."
+    },
+    "steps": [
+      {
+        "fi": "Tunnista, onko kuvaaja paikan vai ajan funktiona.",
+        "en": "Identify whether the horizontal axis is position or time."
+      },
+      {
+        "fi": "Määritä aallonpituus, jaksonaika ja amplitudi niiden omista määritelmistä.",
+        "en": "Determine wavelength, period and amplitude from their own definitions."
+      },
+      {
+        "fi": "Piirrä kulkureitti ja huomioi paluumatka sekä rajapinnan ehto.",
+        "en": "Sketch the propagation path and account for return travel and boundary conditions."
+      }
+    ],
+    "pitfall": {
+      "fi": "Kohteen etäisyys ei ole kaikupulssin koko kulkumatka.",
+      "en": "Target distance is not the echo pulse’s full travel path."
+    },
+    "equations": [
+      "v=f\\lambda=\\frac{\\lambda}{T}",
+      "N=f\\Delta t_{\\mathrm{pulse}}",
+      "d=\\frac{v\\Delta t_{\\mathrm{echo}}}{2}",
+      "H=2A\\quad\\text{(sinusoidal wave)}"
+    ]
+  }
+]

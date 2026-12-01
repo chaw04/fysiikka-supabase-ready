@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 257" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Same position, different phase</title>
+  <desc id="desc">Displacement against time. At 0, T/2 and T the cart is at the centre. Its velocity arrows point right, left and right. At T/4 and 3T/4 the cart is at the turning points +A and −A with zero velocity.</desc>
+  <rect width="480" height="257" rx="12" fill="#f3f5ee" />
+  <line x1="68" y1="44" x2="424" y2="44" stroke="#8ea197" fill="none" stroke-width="1.25" stroke-dasharray="4 5" />
+  <line x1="68" y1="158" x2="424" y2="158" stroke="#8ea197" fill="none" stroke-width="1.25" stroke-dasharray="4 5" />
+  <line x1="157" y1="44" x2="157" y2="158" stroke="#8ea197" fill="none" stroke-width="1.25" stroke-dasharray="4 5" />
+  <line x1="246" y1="44" x2="246" y2="158" stroke="#8ea197" fill="none" stroke-width="1.25" stroke-dasharray="4 5" />
+  <line x1="335" y1="44" x2="335" y2="158" stroke="#8ea197" fill="none" stroke-width="1.25" stroke-dasharray="4 5" />
+  <line x1="424" y1="44" x2="424" y2="158" stroke="#8ea197" fill="none" stroke-width="1.25" stroke-dasharray="4 5" />
+  <line x1="68" y1="173" x2="68" y2="21" stroke="#3c564e" fill="none" stroke-width="2" />
+  <path d="M64,27 l4,-6 4,6" stroke="#3c564e" fill="none" stroke-width="2" />
+  <line x1="68" y1="101" x2="452" y2="101" stroke="#3c564e" fill="none" stroke-width="2" />
+  <path d="M446,97 l6,4 -6,4" stroke="#3c564e" fill="none" stroke-width="2" />
+  <text x="46" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">x</text>
+  <text x="460" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">t</text>
+  <text x="51" y="50" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">+A</text>
+  <text x="50" y="164" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">−A</text>
+  <text x="51" y="107" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">0</text>
+  <path d="M68.00,101.00 L71.56,97.42 L75.12,93.86 L78.68,90.32 L82.24,86.82 L85.80,83.39 L89.36,80.02 L92.92,76.73 L96.48,73.54 L100.04,70.46 L103.60,67.50 L107.16,64.67 L110.72,61.98 L114.28,59.45 L117.84,57.08 L121.40,54.89 L124.96,52.87 L128.52,51.05 L132.08,49.42 L135.64,48.00 L139.20,46.79 L142.76,45.79 L146.32,45.01 L149.88,44.45 L153.44,44.11 L157.00,44.00 L160.56,44.11 L164.12,44.45 L167.68,45.01 L171.24,45.79 L174.80,46.79 L178.36,48.00 L181.92,49.42 L185.48,51.05 L189.04,52.87 L192.60,54.89 L196.16,57.08 L199.72,59.45 L203.28,61.98 L206.84,64.67 L210.40,67.50 L213.96,70.46 L217.52,73.54 L221.08,76.73 L224.64,80.02 L228.20,83.39 L231.76,86.82 L235.32,90.32 L238.88,93.86 L242.44,97.42 L246.00,101.00 L249.56,104.58 L253.12,108.14 L256.68,111.68 L260.24,115.18 L263.80,118.61 L267.36,121.98 L270.92,125.27 L274.48,128.46 L278.04,131.54 L281.60,134.50 L285.16,137.33 L288.72,140.02 L292.28,142.55 L295.84,144.92 L299.40,147.11 L302.96,149.13 L306.52,150.95 L310.08,152.58 L313.64,154.00 L317.20,155.21 L320.76,156.21 L324.32,156.99 L327.88,157.55 L331.44,157.89 L335.00,158.00 L338.56,157.89 L342.12,157.55 L345.68,156.99 L349.24,156.21 L352.80,155.21 L356.36,154.00 L359.92,152.58 L363.48,150.95 L367.04,149.13 L370.60,147.11 L374.16,144.92 L377.72,142.55 L381.28,140.02 L384.84,137.33 L388.40,134.50 L391.96,131.54 L395.52,128.46 L399.08,125.27 L402.64,121.98 L406.20,118.61 L409.76,115.18 L413.32,111.68 L416.88,108.14 L420.44,104.58 L424.00,101.00" fill="none" stroke="#245c4c" stroke-width="4" />
+  <circle cx="68" cy="101" r="5.5" fill="#245c4c" stroke="#f3f5ee" stroke-width="2" />
+  <circle cx="157" cy="44" r="5.5" fill="#245c4c" stroke="#f3f5ee" stroke-width="2" />
+  <circle cx="246" cy="101" r="5.5" fill="#245c4c" stroke="#f3f5ee" stroke-width="2" />
+  <circle cx="335" cy="158" r="5.5" fill="#245c4c" stroke="#f3f5ee" stroke-width="2" />
+  <circle cx="424" cy="101" r="5.5" fill="#245c4c" stroke="#f3f5ee" stroke-width="2" />
+  <text x="39" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">t</text>
+  <text x="37" y="237" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">vₓ</text>
+  <line x1="20" y1="210" x2="457" y2="210" stroke="#8ea197" fill="none" stroke-width="1.25" stroke-dasharray="4 5" />
+  <text x="68" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">0</text>
+  <text x="157" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">T/4</text>
+  <text x="246" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">T/2</text>
+  <text x="335" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">3T/4</text>
+  <text x="424" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">T</text>
+  <path d="M56,229 H80 M73,223 L80,229 73,235" stroke="#a4492c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="157" y="237" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">0</text>
+  <path d="M258,229 H234 M241,223 L234,229 241,235" stroke="#a4492c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="335" y="237" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#243f38">0</text>
+  <path d="M412,229 H436 M429,223 L436,229 429,235" stroke="#a4492c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

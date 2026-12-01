@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+.openai/*
+!.openai/hosting.json
+.env
+.env.*
+!.env.example

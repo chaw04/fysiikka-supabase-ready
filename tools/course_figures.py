@@ -1,0 +1,447 @@
+"""Source-reviewed FY3 figure catalogue. Artwork is redrawn; slide images are not embedded."""
+
+import re
+
+BOOK = 'FY3 OPPIKIRJATEKSTI 2021(1).pdf'
+SLIDES2 = 'FY -03 (2).pdf'
+SLIDES3 = 'FY -03 (3)(1).pdf'
+
+
+def B(fi, en):
+    tex = {'T_c': r'T_c', 'p_c': r'p_c', 'W_by': r'W_{\mathrm{by}}',
+           'W_in': r'W_{\mathrm{in}}', 'W_out': r'W_{\mathrm{out}}',
+           'p_ext': r'p_{\mathrm{ext}}', 'p_sat': r'p_{\mathrm{sat}}'}
+    def inline(text):
+        return re.sub(r'\b(T_c|p_c|W_by|W_in|W_out|p_ext|p_sat)\b',
+                      lambda m: r'\(' + tex[m.group(0)] + r'\)', text)
+    return {'fi': inline(fi), 'en': inline(en)}
+
+
+def source(file, pages):
+    return {'document': file, 'pages': pages}
+
+
+FIGURES = []
+
+
+def F(id, kind, topics, title, lead, readings, equation, pitfall, question, answer, sources):
+    FIGURES.append(dict(id=id, kind=kind, topics=topics.split(), title=B(*title), lead=B(*lead),
+                        reading=[B(*r) for r in readings], equation=equation, pitfall=B(*pitfall),
+                        question=B(*question), answer=B(*answer), sources=sources))
+
+
+F('system-boundaries', 'systems', 'systems',
+  ('Avoin, suljettu ja eristetty systeemi', 'Open, closed and isolated systems'),
+  ('Systeemin raja kertoo, mitä voi siirtyä ympäristöön. Nuolet kuvaavat sallittuja siirtoja.',
+   'The system boundary determines what can cross to the surroundings. Arrows show allowed transfers.'),
+  [('Avoin systeemi voi vaihtaa ainetta ja energiaa.', 'An open system can exchange matter and energy.'),
+   ('Suljetun systeemin rajan yli ei siirry ainetta, mutta energiaa voi siirtyä.', 'A closed system exchanges no matter, but can exchange energy.'),
+   ('Eristetty systeemi ei vaihda kumpaakaan. Termospullo on vain likimääräinen esimerkki.', 'An isolated system exchanges neither. A thermos flask is only an approximation.')],
+  '', ('Kansi ei yksin tee astiasta eristettyä.', 'A lid alone does not make a vessel isolated.'),
+  ('Suljettu metallipullo jäähtyy. Mihin systeemeihin se kuuluu?', 'A sealed metal bottle cools down. How is it classified?'),
+  ('Se on suljettu: ainetta ei poistu, mutta energiaa siirtyy lämpönä ympäristöön.',
+   'It is closed: no matter escapes, but energy transfers as heat to the surroundings.'),
+  [source(SLIDES2, '2–4'), source(BOOK, '8–11, 20–21')])
+
+F('force-work', 'force', 'work',
+  ('Voiman komponentti ja työ', 'The force component that does work'),
+  ('Laatikon siirtymä on vaakasuora. Työhön vaikuttaa vain voiman siirtymän suuntainen komponentti.',
+   'The box moves horizontally. Only the force component parallel to displacement contributes to work.'),
+  [('Kulma θ mitataan voiman ja siirtymän suunnan väliltä.', 'Measure θ between the force and displacement.'),
+   ('Pystysuora komponentti ei tee työtä tässä vaakasuorassa siirtymässä.', 'The vertical component does no work in this horizontal displacement.')],
+  r'W=Fs\cos\theta=50\,\mathrm N\cdot2.0\,\mathrm m\cdot\cos60^\circ=50\,\mathrm J',
+  ('Yhden voiman työ ei ole automaattisesti kaikkien voimien yhteinen työ.', 'Work by one force is not automatically the net work of all forces.'),
+  ('Mitä saman voiman työlle tapahtuu, jos θ = 90°?', 'What happens to the work by the same force if θ = 90°?'),
+  ('Työ on nolla, koska voima on kohtisuorassa siirtymää vastaan ja cos 90° = 0.',
+   'The work is zero because the force is perpendicular to displacement and cos 90° = 0.'),
+  [source(BOOK, '13–15, 21–23')])
+
+F('hydrostatic-pressure', 'pressure', 'pressure',
+  ('Paine syvyyden funktiona', 'Pressure as a function of depth'),
+  ('Esimerkkimalli: veden tiheys 1000 kg/m³, g = 9,81 m/s² ja pinnan paine 100 kPa.',
+   'Example model: water density 1000 kg/m³, g = 9.81 m/s², and surface pressure 100 kPa.'),
+  [('Vaaka-akseli on syvyys pinnasta. Kokonaispaine alkaa pinnan paineesta.', 'The horizontal axis is depth below the surface. Absolute pressure starts at surface pressure.'),
+   ('Kulmakerroin on ρg. Hydrostaattinen lisäys ei riipu astian muodosta.', 'The slope is ρg. The hydrostatic increase does not depend on the shape of the vessel.')],
+  r'p=p_0+\rho gh',
+  ('ρgh on paineen lisäys, ei yksin kokonaispaine.', 'ρgh is the pressure increase, not the absolute pressure by itself.'),
+  ('Lue paine 5,0 metrin syvyydessä. Mikä osa on veden aiheuttamaa lisäpainetta?',
+   'Read the pressure at a depth of 5.0 m. Which part is the increase caused by water?'),
+  ('Kokonaispaine on noin 149 kPa. Veden aiheuttama lisäys on noin 49 kPa.',
+   'Absolute pressure is about 149 kPa. Water adds about 49 kPa.'), [source(BOOK, '16–20')])
+
+F('heat-transfer-modes', 'transfer', 'transfer',
+  ('Kolme lämmönsiirtotapaa', 'Three ways energy transfers as heat'),
+  ('Sama tilanne voi sisältää johtumista, kuljettumista ja säteilyä samanaikaisesti.',
+   'Conduction, convection and radiation can occur together in the same situation.'),
+  [('Johtuminen: energia välittyy aineessa ilman koko aineen virtausta.', 'Conduction transfers energy through matter without bulk flow.'),
+   ('Kuljettuminen: liikkuva neste tai kaasu kuljettaa energiaa.', 'Convection carries energy with moving liquid or gas.'),
+   ('Säteily: sähkömagneettinen säteily kulkee myös tyhjiössä.', 'Radiation is electromagnetic and can travel through vacuum.')], '',
+  ('Lämpöliikkeen mikroskooppiset törmäykset eivät tarkoita aineen makroskooppista virtausta.',
+   'Microscopic collisions are not the same as bulk material flow.'),
+  ('Miten Auringon energia kulkee tyhjän avaruuden läpi?', 'How does energy from the Sun cross empty space?'),
+  ('Säteilynä. Johtuminen ja kuljettuminen tarvitsevat ainetta.', 'By radiation. Conduction and convection require matter.'),
+  [source(SLIDES2, '7–8'), source(BOOK, '23–25')])
+
+F('first-law-signs', 'first-law', 'first-law',
+  ('Lämmön ja työn etumerkit', 'The signs of heat and work'),
+  ('Systeemi on sylinterissä oleva kaasu. Työ W tarkoittaa ympäristön kaasuun tekemää työtä.',
+   'The system is the gas inside the cylinder. W means work done on the gas by its surroundings.'),
+  [('Lämpö sisään: Q > 0. Lämpö ulos: Q < 0.', 'Heat entering gives Q > 0; heat leaving gives Q < 0.'),
+   ('Puristus tuo energiaa työnä: W > 0. Laajeneminen luovuttaa energiaa työnä: W < 0.',
+    'Compression supplies work: W > 0. Expansion delivers work: W < 0.')], r'\Delta U=Q+W',
+  ('Laajenevan kaasun tekemä positiivinen työ W_by on systeemin W:n vastaluku.',
+   'Positive work output W_by is the negative of the system’s W.'),
+  ('Kaasuun tuodaan 500 J lämpöä, ja kaasu tekee 200 J työtä. Mikä on ΔU?',
+   'The gas receives 500 J of heat and does 200 J of work. What is ΔU?'),
+  ('Q = +500 J ja W = −200 J, joten ΔU = +300 J.', 'Q = +500 J and W = −200 J, so ΔU = +300 J.'),
+  [source(SLIDES3, '1–11'), source(BOOK, '26–27, 40–42')])
+
+F('entropy-mixing', 'entropy', 'second-law',
+  ('Sekoittuminen eristetyssä systeemissä', 'Mixing in an isolated system'),
+  ('Kaksi erilaista kaasua on aluksi erotettu väliseinällä. Seinän poiston jälkeen kaasut sekoittuvat.',
+   'Two different gases are initially separated by a partition. Removing it allows the gases to mix.'),
+  [('Hiukkasmäärät ja kokonaisenergia säilyvät, vaikka jakauma muuttuu.', 'Particle counts and total energy stay fixed while their distribution changes.'),
+   ('Eristetyn systeemin entropia voi kasvaa ilman energian lisäystä.', 'An isolated system’s entropy can increase without an energy input.')],
+  r'\Delta S_{\mathrm{isolated}}\geq0',
+  ('Entropia ei ole sama suure kuin energia, eikä avoimen osasysteemin entropian tarvitse aina kasvaa.',
+   'Entropy is not energy, and the entropy of an open subsystem need not always increase.'),
+  ('Onko sekoittumisen jälkeen kokonaisenergia suurempi?', 'Is the total energy greater after mixing?'),
+  ('Ei. Energia säilyy eristetyssä systeemissä. Sekoituksen entropia kasvaa.',
+   'No. Energy is conserved in the isolated system while mixing increases entropy.'),
+  [source(SLIDES3, '20–22'), source(BOOK, '27–29')])
+
+F('thermal-equilibrium', 'equilibrium', 'calorimetry systems second-law',
+  ('Lämpötilat lähestyvät tasapainoa', 'Temperatures approach equilibrium'),
+  ('Havainnollistava malli: kaksi yhtä suuren lämpökapasiteetin kappaletta, aluksi 80 °C ja 20 °C, eristettyinä ympäristöstä.',
+   'Illustrative model: two bodies with equal heat capacity, initially at 80 °C and 20 °C, isolated from the surroundings.'),
+  [('Lämpimämpi jäähtyy ja kylmempi lämpenee kohti yhteistä 50 °C:n lämpötilaa.',
+    'The warmer body cools and the cooler body warms towards a common temperature of 50 °C.'),
+   ('Ajan asteikko havainnollistaa muutosta. Lopullinen lämpötila tulee energiataseesta, ei käyrän muodosta.',
+    'The time scale illustrates the process. Final temperature follows from energy balance, not the curve’s shape.')],
+  r'Q_1+Q_2=0,\qquad C_1(T_f-T_1)+C_2(T_f-T_2)=0',
+  ('Tasapainolämpötila on keskiarvo vain, jos lämpökapasiteetit ovat yhtä suuret eikä muu systeemi sido energiaa.',
+   'The final temperature is the mean only for equal heat capacities with no energy absorbed elsewhere.'),
+  ('Mihin suuntaan loppulämpötila muuttuu, jos kylmän kappaleen lämpökapasiteetti kaksinkertaistetaan?',
+   'Which way does final temperature shift if the cooler body’s heat capacity doubles?'),
+  ('Se siirtyy lähemmäksi 20 °C:ta. Tässä tapauksessa loppulämpötila on 40 °C.',
+   'It shifts towards 20 °C. In this case the final temperature is 40 °C.'),
+  [source(SLIDES2, '7, 12–13'), source(BOOK, '37–39')])
+
+F('expansion-dimensions', 'expansion', 'expansion',
+  ('Pituus, pinta-ala ja tilavuus laajenevat eri tavoin', 'Length, area and volume expand differently'),
+  ('Laajenemisen suuruus on korostettu. Aineen massa säilyy suljetussa systeemissä.',
+   'Expansion is exaggerated. Mass stays fixed in a closed system.'),
+  [('Pituuden, pinta-alan ja tilavuuden muutoksilla on eri yksiköt.', 'Length, area and volume changes have different units.'),
+   ('Pienille muutoksille isotrooppisessa kiinteässä aineessa β ≈ 2α ja γ ≈ 3α.',
+    'For small changes in an isotropic solid, β ≈ 2α and γ ≈ 3α.')],
+  r'\begin{aligned}\Delta l&=\alpha l_0\Delta T\\\Delta A&=\beta A_0\Delta T\\\Delta V&=\gamma V_0\Delta T\end{aligned}',
+  ('Kaasun tai veden käyttäytymistä lähellä jäätymispistettä ei voi kuvata samalla kiinteän aineen vakiokertoimella.',
+   'The same constant solid-expansion coefficient cannot describe a gas or water near freezing.'),
+  ('Kasvaako metallilevyn reikä lämmitettäessä?', 'Does a hole in a metal plate grow when heated?'),
+  ('Kyllä. Vapaasti ja tasaisesti laajenevan levyn kaikki pituudet kasvavat, myös reiän halkaisija.',
+   'Yes. All lengths in a freely, uniformly expanding plate increase, including the hole diameter.'),
+  [source(SLIDES2, '9–11'), source(BOOK, '31–35')])
+
+F('expansion-slope', 'expansion-fit', 'expansion experiments',
+  ('Lämpölaajenemiskerroin kuvaajan kulmakertoimesta', 'Expansion coefficient from a graph slope'),
+  ('Oppikirjan mittaustaulukko: l₀ = 1,00 m lämpötilassa 0 °C. Pituuden muutokset on esitetty mikrometreinä.',
+   'Textbook measurement table: l₀ = 1.00 m at 0 °C. Length changes are shown in micrometres.'),
+  [('Suoran kulmakerroin on Δl/ΔT = αl₀.', 'The line slope is Δl/ΔT = αl₀.'),
+   ('Muunna mikrometrit metreiksi ennen α:n laskemista.', 'Convert micrometres to metres before calculating α.')],
+  r'\alpha=\frac{1}{l_0}\frac{\Delta l}{\Delta T}=14.2\cdot10^{-6}\,\mathrm{K^{-1}}',
+  ('Kuvaajan pystyakseli näyttää muutoksen, ei koko tangon pituutta.', 'The vertical axis shows the change, not total rod length.'),
+  ('Laske kulmakerroin pisteiden (20 °C, 284 μm) ja (40 °C, 568 μm) avulla.',
+   'Find the slope using (20 °C, 284 μm) and (40 °C, 568 μm).'),
+  ('Kulmakerroin on 284 μm / 20 K = 14,2 μm/K. Jakamalla l₀:lla saadaan α.',
+   'The slope is 284 μm / 20 K = 14.2 μm/K. Divide by l₀ to obtain α.'),
+  [source(BOOK, '35–36')])
+
+F('water-density-maximum', 'density', 'expansion',
+  ('Veden tiheysmaksimi noin 4 °C:ssa', 'Water’s density maximum near 4 °C'),
+  ('Laadullinen uudelleenpiirros oppikirjan kuvasta 2.3. Pystyakselin asteikko on havainnollistava, ei mittausdataa.',
+   'A qualitative redraw of textbook Figure 2.3. The vertical scale is illustrative, not measured data.'),
+  [('Jäähtyminen 10 °C:sta kohti 4 °C:ta kasvattaa tiheyttä.', 'Cooling from 10 °C towards 4 °C increases density.'),
+   ('Jäähtyminen noin 4 °C:n alapuolelle pienentää nestemäisen veden tiheyttä.', 'Cooling below about 4 °C decreases liquid water’s density.'),
+   ('Vakiomassalla suurin tiheys tarkoittaa pienintä tilavuutta.', 'At fixed mass, maximum density means minimum volume.')],
+  r'\rho=\frac{m}{V}',
+  ('Yksi positiivinen vakio γ ei kuvaa veden tilavuuden muutosta koko alueella 0–10 °C.',
+   'One positive constant γ cannot describe water’s volume change throughout 0–10 °C.'),
+  ('Kutistuuko vai laajeneeko 4 °C:n vesi, kun se jäähtyy 1 °C:seen?',
+   'Does water at 4 °C shrink or expand when cooled to 1 °C?'),
+  ('Se laajenee, koska tiheys pienenee massan pysyessä samana.', 'It expands because density decreases at fixed mass.'),
+  [source(BOOK, '35–36')])
+
+F('capacity-slope', 'capacity', 'capacity',
+  ('Q–ΔT-kuvaajan kulmakerroin on lämpökapasiteetti', 'The Q–ΔT slope is heat capacity'),
+  ('Kaksi vesinäytettä: m = 0,50 kg ja 1,00 kg. Käytetään c = 4180 J/(kg·K), eikä olomuoto muutu.',
+   'Two water samples: m = 0.50 kg and 1.00 kg. Use c = 4180 J/(kg·K), with no phase change.'),
+  [('Kun Q on pystyakselilla, kulmakerroin on C = mc.', 'With Q vertically, the slope is C = mc.'),
+   ('Kaksinkertainen massa tarvitsee kaksinkertaisen energian samaan lämpötilan nousuun.',
+    'Twice the mass requires twice the energy for the same temperature rise.')], r'Q=C\Delta T=cm\Delta T',
+  ('Jos akselit vaihdetaan, kulmakerroin on 1/C. Tarkista aina akselit.',
+   'Swapping axes changes the slope to 1/C. Always check the axes.'),
+  ('Mikä on 1,00 kg:n vesinäytteen suoran kulmakerroin yksikössä kJ/K?',
+   'What is the slope for 1.00 kg of water, in kJ/K?'),
+  ('C = mc = 4,18 kJ/K. Huomaa energian yksikkö kJ pystyakselilla.',
+   'C = mc = 4.18 kJ/K. Note the vertical energy unit kJ.'),
+  [source(SLIDES2, '12–13, 20'), source(BOOK, '36–39')])
+
+F('heating-rate', 'heating-rate', 'capacity experiments',
+  ('T–t-kuvaaja vakioteholla', 'A T–t graph at constant power'),
+  ('Esimerkkimalli: lämpökapasiteetti C = 600 J/K, alkulämpötila 20 °C ja hyötyteho 50 W tai 100 W.',
+   'Example model: heat capacity C = 600 J/K, initial temperature 20 °C, and useful power 50 W or 100 W.'),
+  [('Kulmakerroin ΔT/Δt on lämpenemisnopeus yksikössä K/s.', 'The slope ΔT/Δt is the heating rate in K/s.'),
+   ('Kaksinkertainen hyötyteho antaa kaksinkertaisen lämpenemisnopeuden samalle kappaleelle.',
+    'Twice the useful power gives twice the heating rate for the same object.')],
+  r'\frac{\Delta T}{\Delta t}=\frac{P_{\mathrm{useful}}}{C}',
+  ('Sähköteho ei aina ole kokonaan aineeseen siirtyvä hyötyteho.', 'Electrical input power is not always the useful power reaching the material.'),
+  ('Kuinka paljon kappale lämpenee 120 sekunnissa 50 W:n hyötyteholla?',
+   'How much does the object warm in 120 s at 50 W useful power?'),
+  ('ΔT = Pt/C = 50 · 120 / 600 K = 10 K. Loppulämpötila on 30 °C.',
+   'ΔT = Pt/C = 50 · 120 / 600 K = 10 K. Final temperature is 30 °C.'),
+  [source(SLIDES2, '12–13, 20'), source(BOOK, '36–43')])
+
+F('phase-transitions', 'transitions', 'phase',
+  ('Kaikki kuusi olomuodonmuutosta', 'All six phase changes'),
+  ('Nuolen suunta kertoo alku- ja loppuolomuodon. Muutoksen energian etumerkki liittyy valittuun systeemiin.',
+   'Arrow direction identifies the initial and final phases. The energy sign refers to the chosen system.'),
+  [('Sulaminen, höyrystyminen ja sublimoituminen vaativat energiaa.', 'Melting, vaporisation and sublimation require energy.'),
+   ('Jähmettyminen, tiivistyminen ja härmistyminen vapauttavat energiaa.', 'Freezing, condensation and deposition release energy.')],
+  r'Q_{\mathrm{melt}}=sm,\qquad Q_{\mathrm{vaporise}}=rm',
+  ('Höyrystyminen sisältää haihtumisen ja kiehumisen. Kaikki höyrystyminen ei ole kiehumista.',
+   'Vaporisation includes evaporation and boiling. Not all vaporisation is boiling.'),
+  ('Kuura syntyy suoraan vesihöyrystä. Mikä muutos on kyseessä?', 'Frost forms directly from water vapour. Which change is this?'),
+  ('Härmistyminen: kaasu muuttuu kiinteäksi aineeksi ja vapauttaa energiaa.',
+   'Deposition: gas changes directly to solid and releases energy.'),
+  [source(SLIDES2, '14–15, 18–21'), source(BOOK, '50–54')])
+
+F('five-stage-heating', 'heating-curve', 'phase',
+  ('Jäästä vesihöyryksi: viisi energian osuutta', 'From ice to steam: five energy stages'),
+  ('1,00 kg vettä −10 °C:n jäästä 120 °C:n vesihöyryksi normaalipaineessa. Vaaka-akselin osuuksia on venytetty luettavuuden vuoksi.',
+   '1.00 kg of water from ice at −10 °C to steam at 120 °C at normal pressure. Horizontal segments are stretched for readability.'),
+  [('Nousevilla osuuksilla Q = cmΔT; käytä kunkin olomuodon omaa c:tä.', 'On rising sections Q = cmΔT; use the specific heat capacity for each phase.'),
+   ('Tasanteilla Q = sm tai Q = rm. Lämpötila pysyy vakiona, kun puhdas aine muuttuu olomuodosta toiseen vakiopaineessa.',
+    'On plateaus Q = sm or Q = rm. Temperature stays fixed during an equilibrium phase change of a pure substance at constant pressure.'),
+   ('Kokonaisenergia on kaikkien viiden osuuden summa. Höyrystymisen energia on tässä suurin.',
+    'Total energy is the sum of all five stages. Vaporisation is the largest contribution here.')],
+  r'\begin{aligned}Q_{\mathrm{tot}}&=m c_{\mathrm{ice}}\Delta T_1+sm\\&\quad+m c_{\mathrm{water}}\Delta T_2+rm\\&\quad+m c_{\mathrm{steam}}\Delta T_3\end{aligned}',
+  ('Tästä periaatekuvasta ei voi lukea energiamääriä vaakaetäisyyksistä. Käytä vieressä olevaa laskutaulukkoa.',
+   'Do not infer energy amounts from horizontal distances in this schematic. Use the calculation table.'),
+  ('Miksi lämpötila ei nouse sulamistasanteella, vaikka energiaa siirtyy?',
+   'Why does temperature stay fixed on the melting plateau while energy enters?'),
+  ('Energia liittyy olomuodon ja rakenneosasten välisten vuorovaikutusten muutokseen. Se ei tällä tasanteella kasvata lämpötilaa.',
+   'Energy changes the phase and interparticle interactions. It does not raise temperature on this plateau.'),
+  [source(SLIDES2, '15, 18–21'), source(BOOK, '53–56')])
+
+F('phase-map', 'phase-map', 'phase-diagram',
+  ('Faasikaavio: alueet, rajakäyrät ja erityispisteet', 'Phase diagram: regions, boundaries and special points'),
+  ('p–T-periaatekaavio puhtaalle aineelle. Akselit eivät ole mittakaavassa. Vaihda veden ja useimpien aineiden sulamiskäyrän välillä.',
+   'A schematic p–T diagram for a pure substance. Axes are not to scale. Compare the melting curve of water with that of most substances.'),
+  [('Alueen sisältä luetaan yksi vakaa olomuoto; rajakäyrällä kaksi faasia voi olla tasapainossa.',
+    'A region identifies one stable phase; on a boundary, two phases can coexist in equilibrium.'),
+   ('Kolmoispisteessä kolme tasapainokäyrää kohtaavat: kiinteä, neste ja kaasu voivat kaikki esiintyä tasapainossa.',
+    'Three coexistence curves meet at the triple point: solid, liquid and gas can coexist in equilibrium.'),
+   ('Kriittinen piste on neste–kaasu-tasapainokäyrän päätepiste. Sen jälkeen ei ole erillistä nesteen ja kaasun rajapintaa.',
+    'The critical point ends the liquid–gas coexistence curve. Beyond it, no distinct liquid–gas interface remains.'),
+   ('Ylikriittinen fluidi tarkoittaa tässä aluetta T > T_c ja p > p_c. Katkoviivat osoittavat raja-arvoja, eivät uusia faasirajoja.',
+    'The supercritical-fluid region here has T > T_c and p > p_c. Dotted guides mark thresholds, not additional phase boundaries.')],
+  r'(T_{\mathrm{tr}},p_{\mathrm{tr}}),\qquad (T_c,p_c)',
+  ('Paineen arvo yli p_c ei yksin estä nesteen olemassaoloa. Puristaminen ei nesteytä kaasua, kun T > T_c. Veden sulamiskäyrän negatiivinen suunta koskee tässä tavallista jäätä, ei kaikkia korkean paineen jääfaaseja.',
+   'Pressure above p_c alone does not rule out liquid. Compression cannot liquefy a gas when T > T_c. The negative melting slope for water shown here concerns ordinary ice, not every high-pressure ice phase.'),
+  ('Mitä olomuotoja lämmittäminen vakiopaineessa kohtaa, kun paine on kolmoispisteen painetta pienempi?',
+   'Which phases are encountered on heating at constant pressure below the triple-point pressure?'),
+  ('Reitti voi kulkea kiinteästä suoraan kaasuun sublimoitumiskäyrän yli. Tasapainoista nestealuetta ei tällä paineella ole.',
+   'The path can pass from solid directly to gas across the sublimation curve. No stable liquid region exists at that pressure.'),
+  [source(SLIDES2, '16–17'), source(BOOK, '51–52, 55')])
+
+F('boiling-pressure', 'boiling', 'phase-diagram',
+  ('Höyrynpaine määrää kiehumispisteen', 'Vapour pressure determines boiling temperature'),
+  ('Veden kylläisen höyryn paine. Pisteet ovat taulukkoarvoja; yhdysviivat auttavat lukemista.',
+   'Saturated vapour pressure of water. Points are tabulated values; connecting lines guide the eye.'),
+  [('Kiehumisehto on p_sat(T) = p_ext.', 'The boiling condition is p_sat(T) = p_ext.'),
+   ('Vaakasuora ulkoisen paineen viiva leikkaa höyrynpainekäyrän kiehumislämpötilassa.',
+    'A horizontal external-pressure line intersects the vapour-pressure curve at the boiling temperature.')],
+  r'p_{\mathrm{sat}}(T)=p_{\mathrm{ext}}',
+  ('Haihtumista voi tapahtua kiehumispistettä alemmissa lämpötiloissa. Kiehumispiste ei ole aina 100 °C.',
+   'Evaporation can occur below boiling temperature. Boiling does not always occur at 100 °C.'),
+  ('Ulkoinen paine on 47,4 kPa. Lue veden kiehumispiste ja vertaa normaalipaineeseen.',
+   'External pressure is 47.4 kPa. Read the boiling point and compare it with normal pressure.'),
+  ('Vesi kiehuu noin 80 °C:ssa. Pienempi ulkoinen paine antaa alemman kiehumispisteen.',
+   'Water boils near 80 °C. Lower external pressure gives a lower boiling temperature.'),
+  [source(BOOK, '51–55'), {'document':'IAPWS: FAQs About Water and Steam', 'pages':'vapour-pressure table', 'url':'https://iapws.org/faqs/faq1'}])
+
+F('isotherm-family', 'isotherms', 'ideal-gas gas-processes',
+  ('Isotermit p–V-kuvaajassa', 'Isotherms on a p–V graph'),
+  ('Ideaalikaasun malli, n = 0,100 mol. Jokainen käyrä vastaa yhtä vakiolämpötilaa.',
+   'Ideal-gas model, n = 0.100 mol. Each curve represents one constant temperature.'),
+  [('Käyrä laskee: tilavuuden kasvaessa paine pienenee, kun T ja n pysyvät vakioina.',
+    'Each curve falls: increasing volume lowers pressure when T and n stay fixed.'),
+   ('Ylempi käyrä vastaa korkeampaa lämpötilaa samalla tilavuudella.',
+    'At the same volume, an upper curve corresponds to higher temperature.')],
+  r'p=\frac{nRT}{V},\qquad p_1V_1=p_2V_2',
+  ('Käyrällä liikkuminen on eri asia kuin käyrältä toiselle siirtyminen: jälkimmäisessä T muuttuu.',
+   'Moving along one curve differs from moving to another: the latter changes T.'),
+  ('300 K:n käyrällä V kaksinkertaistuu. Miten p muuttuu?', 'Volume doubles on the 300 K curve. What happens to p?'),
+  ('Paine puolittuu. Esimerkiksi V = 2 L antaa p ≈ 125 kPa ja V = 4 L p ≈ 62,4 kPa.',
+   'Pressure halves. For example, V = 2 L gives p ≈ 125 kPa and V = 4 L gives p ≈ 62.4 kPa.'),
+  [source(SLIDES3, '23, 28–30'), source(BOOK, '44–49')])
+
+F('isobar-family', 'isobars', 'gas-processes',
+  ('Isobaarit V–T-kuvaajassa', 'Isobars on a V–T graph'),
+  ('Ideaalikaasu, n = 0,100 mol. Vaaka-akseli on absoluuttinen lämpötila kelvineinä. Katkoviiva on mallin ekstrapolaatio.',
+   'Ideal gas, n = 0.100 mol. Horizontal temperature is absolute, in kelvins. Dashed sections extrapolate the model.'),
+  [('Jokainen suora vastaa vakiopainetta. Sen kulmakerroin on nR/p.', 'Each line is at constant pressure, with slope nR/p.'),
+   ('Pienempi paine antaa jyrkemmän suoran. Origoon jatkaminen on mallin ominaisuus kelvinasteikolla.',
+    'Lower pressure gives a steeper line. Extrapolation to the origin is a model property on the kelvin scale.')],
+  r'V=\frac{nR}{p}T',
+  ('Suora ei kulje celsiusasteikon origon kautta. Ideaalikaasumalli ei kuvaa nesteytymistä lähellä 0 K:ä.',
+   'The line does not pass through the Celsius origin. The ideal-gas extrapolation does not describe condensation near 0 K.'),
+  ('Mitä tilavuudelle tapahtuu, kun T muuttuu 300 K:stä 450 K:iin samalla paineella?',
+   'What happens to volume when T rises from 300 K to 450 K at the same pressure?'),
+  ('Tilavuus kasvaa 1,5-kertaiseksi, koska V/T pysyy vakiona.',
+   'Volume becomes 1.5 times as large because V/T stays constant.'),
+  [source(SLIDES3, '24, 26'), source(BOOK, '46–49')])
+
+F('isochore-family', 'isochores', 'gas-processes',
+  ('Isokoorit p–T-kuvaajassa', 'Isochores on a p–T graph'),
+  ('Ideaalikaasu, n = 0,100 mol. Jokaisen suoran tilavuus on vakio. Katkoviivat ovat mallin ekstrapolaatioita.',
+   'Ideal gas, n = 0.100 mol. Each line has constant volume. Dashed sections extrapolate the model.'),
+  [('Kulmakerroin on nR/V. Pienempi tilavuus tuottaa jyrkemmän suoran.',
+    'The slope is nR/V. Smaller volume produces a steeper line.'),
+   ('Jäykässä suljetussa säiliössä p/T on vakio. Pystysuora p–V-reitti on saman prosessin toinen esitystapa.',
+    'In a rigid sealed vessel, p/T is constant. A vertical p–V path is another representation of the same process.')],
+  r'p=\frac{nR}{V}T',
+  ('Paine on kokonaispaine ja T kelvineinä. Ylipaineen suhde ei yleensä seuraa tätä lakia.',
+   'Use absolute pressure and kelvin. Gauge-pressure ratios generally do not obey this law.'),
+  ('T nousee 300 K:stä 600 K:iin jäykässä suljetussa säiliössä. Entä paine?',
+   'T rises from 300 K to 600 K in a rigid sealed vessel. What about pressure?'),
+  ('Kokonaispaine kaksinkertaistuu ideaalikaasumallissa.', 'Absolute pressure doubles in the ideal-gas model.'),
+  [source(SLIDES3, '25'), source(BOOK, '46–49')])
+
+F('piston-work', 'piston', 'gas-work first-law',
+  ('Mäntä yhdistää paineen, tilavuuden ja työn', 'A piston connects pressure, volume and work'),
+  ('Männän pinta-ala on A ja siirtymä Δx. Laajeneminen kuvataan hitaaksi, jolloin paineet ovat lähes tasapainossa.',
+   'The piston has area A and moves by Δx. Expansion is slow enough for pressures to remain nearly balanced.'),
+  [('Männän siirtymä kasvattaa tilavuutta määrällä ΔV = AΔx.', 'Piston motion changes volume by ΔV = AΔx.'),
+   ('Kaasun ulospäin tekemä työ on positiivinen W_by; systeemiin tehty W on sen vastaluku.',
+    'Work output by the gas is positive W_by; work on the system W has the opposite sign.')],
+  r'F=p_{\mathrm{ext}}A,\quad W_{\mathrm{by}}=F\Delta x=p_{\mathrm{ext}}\Delta V,\quad W=-W_{\mathrm{by}}',
+  ('Muuttuvalla ulkoisella paineella yksittäinen pΔV ei riitä: työ saadaan pinta-alasta.',
+   'If external pressure varies, one pΔV product is insufficient: use the area under the curve.'),
+  ('A = 0,010 m², Δx = 0,020 m ja p_ext = 100 kPa. Laske kaasun tekemä työ.',
+   'A = 0.010 m², Δx = 0.020 m and p_ext = 100 kPa. Find work done by the gas.'),
+  ('ΔV = 0,00020 m³ ja W_by = 20 J. Systeemiin tehty työ W = −20 J.',
+   'ΔV = 0.00020 m³ and W_by = 20 J. Work on the system is W = −20 J.'),
+  [source(SLIDES3, '3, 5–7, 10–11'), source(BOOK, '26–27, 40–42')])
+
+F('pv-work-area', 'pv-area', 'gas-work',
+  ('Työ on p–V-kuvaajan pinta-ala', 'Work is area under a p–V graph'),
+  ('Vakiopaineinen laajeneminen: 100 kPa, tilavuus 2,0 L → 5,0 L. Varjostettu suorakulmio kuvaa työtä.',
+   'Constant-pressure expansion: 100 kPa, volume 2.0 L → 5.0 L. The shaded rectangle represents work.'),
+  [('Kuvaajan alle jäävä pinta-ala lasketaan vain alku- ja lopputilavuuden väliltä.',
+    'Calculate area only between the initial and final volumes.'),
+   ('Yksikkö kPa·L on sama kuin joule: 1000 Pa · 0,001 m³ = 1 J.',
+    'The unit kPa·L equals one joule: 1000 Pa · 0.001 m³ = 1 J.')],
+  r'W_{\mathrm{by}}=100\,\mathrm{kPa}\cdot(5.0-2.0)\,\mathrm L=300\,\mathrm J',
+  ('Pystysuoran isokoorisen reitin työ on nolla, vaikka paine muuttuu.',
+   'A vertical isochoric path does zero work even when pressure changes.'),
+  ('Sama reitti kuljetaan takaisin puristamalla. Mitkä ovat W_by ja W?',
+   'The same path is followed backwards in compression. What are W_by and W?'),
+  ('W_by = −300 J ja W = +300 J. Suunta vaihtaa työn etumerkin.',
+   'W_by = −300 J and W = +300 J. Reversing direction reverses the work sign.'),
+  [source(SLIDES3, '5–7'), source(BOOK, '40–42')])
+
+F('three-process-cycle', 'cycle', 'gas-work engines gas-processes',
+  ('Kolmivaiheinen kiertoprosessi', 'A three-process cycle'),
+  ('Diojen reittityyppien pohjalta tehty uusi esimerkki: A→B isobaari, B→C isokoori, C→A isotermi. Tilat: A(2 L, 200 kPa), B(5 L, 200 kPa), C(5 L, 80 kPa).',
+   'A new numerical example using the slide’s path types: A→B isobaric, B→C isochoric, C→A isothermal. States: A(2 L, 200 kPa), B(5 L, 200 kPa), C(5 L, 80 kPa).'),
+  [('Kierto on myötäpäivään, joten kaasun nettotyö ympäristöön on positiivinen.',
+    'The clockwise cycle gives positive net work output by the gas.'),
+   ('Varjostettu suljettu ala vastaa nettotyötä. Sisäenergia palaa alkuarvoonsa.',
+    'The enclosed shaded area is net work. Internal energy returns to its initial value.')],
+  r'W_{\mathrm{by,cycle}}=600\,\mathrm J+0+400\ln(2/5)\,\mathrm J\approx233\,\mathrm J,\quad\Delta U_{\mathrm{cycle}}=0',
+  ('Koko kierron ΔU = 0 ei tarkoita, että jokaisen vaiheen ΔU tai kierron Q olisi nolla.',
+   'ΔU = 0 for a complete cycle does not mean zero ΔU on every segment or zero net heat for the cycle.'),
+  ('Millä välillä työ on nolla, ja miksi?', 'Which segment does zero work, and why?'),
+  ('B→C: tilavuus ei muutu, joten paineesta huolimatta W = 0.',
+   'B→C: volume stays fixed, so W = 0 despite the pressure change.'),
+  [source(SLIDES3, '13, 23–27'), source(BOOK, '40–42, 56–58')])
+
+F('heat-engine-flows', 'engine', 'engines',
+  ('Lämpövoimakoneen energiavirtakaavio', 'Energy-flow diagram of a heat engine'),
+  ('Yksi kierto: kuumasta säiliöstä otetaan Q₁ = 1000 J, kylmään luovutetaan Q₂ = 700 J ja työksi saadaan 300 J.',
+   'One cycle receives Q₁ = 1000 J from the hot reservoir, rejects Q₂ = 700 J to the cold reservoir, and delivers 300 J of work.'),
+  [('Nuolten suunnat ovat ratkaisevia. Tässä Q₁, Q₂ ja W_out ovat positiivisia energiamääriä.',
+    'Arrow directions matter. Here Q₁, Q₂ and W_out are positive energy amounts.'),
+   ('W_out = Q₁ − Q₂ ja hyötysuhde η = W_out/Q₁ = 0,30.', 'W_out = Q₁ − Q₂ and efficiency η = W_out/Q₁ = 0.30.')],
+  r'Q_1=Q_2+W_{\mathrm{out}},\qquad\eta=1-\frac{Q_2}{Q_1},\qquad\eta\leq1-\frac{T_2}{T_1}',
+  ('Carnot-rajaan sijoitetaan absoluuttiset lämpötilat. Hyötysuhde ei ole W_out/Q₂.',
+   'Use absolute temperatures for the Carnot limit. Efficiency is not W_out/Q₂.'),
+  ('T₁ = 600 K ja T₂ = 300 K. Onko esimerkin hyötysuhde Carnot-rajan alapuolella?',
+   'T₁ = 600 K and T₂ = 300 K. Is this example’s efficiency below the Carnot limit?'),
+  ('Kyllä. Carnot-raja on 1 − 300/600 = 0,50, ja koneen hyötysuhde on 0,30.',
+   'Yes. The Carnot limit is 1 − 300/600 = 0.50, while the engine efficiency is 0.30.'),
+  [source(SLIDES3, '12–19'), source(BOOK, '56–58, 60')])
+
+F('heat-pump-flows', 'pump', 'heat-pump',
+  ('Lämpöpumppu siirtää lämpöä työn avulla', 'A heat pump transfers heat using work'),
+  ('Esimerkkikierto: kylmästä otetaan 3,0 kJ, ottotyö on 1,0 kJ ja lämpimään luovutetaan 4,0 kJ.',
+   'Example cycle: 3.0 kJ is extracted from the cold source, input work is 1.0 kJ, and 4.0 kJ is delivered to the hot sink.'),
+  [('Sekä Q₂ että W_in tulevat pumppuun. Q₁ poistuu lämpimään kohteeseen.',
+    'Both Q₂ and W_in enter the pump. Q₁ leaves for the hot sink.'),
+   ('Lämmityksen lämpökerroin on Q₁/W_in = 4. Jääkaapin hyötyvaikutus on kylmästä poistettu Q₂.',
+    'Heating COP is Q₁/W_in = 4. For a refrigerator, the useful effect is Q₂ removed from the cold space.')],
+  r'Q_1=Q_2+W_{\mathrm{in}},\qquad\mathrm{COP}_{\mathrm{heating}}=\frac{Q_1}{W_{\mathrm{in}}}=4',
+  ('Lämpökerroin yli yksi ei riko energian säilymistä: ympäristöstä otettu lämpö tulee ottotyön lisäksi.',
+   'COP above one does not violate conservation: extracted environmental heat is added to the work input.'),
+  ('Mikä on saman laitteen jäähdytyksen lämpökerroin Q₂/W_in?', 'What is the same device’s cooling COP, Q₂/W_in?'),
+  ('3,0. Lämmitys ja jäähdytys käyttävät eri hyötylämpömäärää osoittajassa.',
+   '3.0. Heating and cooling use different useful heat quantities in the numerator.'),
+  [source(SLIDES3, '12–13, 17'), source(BOOK, '58–60')])
+
+F('stefan-boltzmann-graph', 'radiation', 'radiation',
+  ('Säteilytehotiheys riippuu lämpötilan neljännestä potenssista', 'Radiant power density follows the fourth power of temperature'),
+  ('Ideaalisen mustan kappaleen emittoima säteilyteho pinta-alaa kohti. Lämpötila on kelvineinä.',
+   'Emitted radiant power per unit area of an ideal black body. Temperature is in kelvins.'),
+  [('Pystyakseli esittää S:ää yksikössä kW/m², ei kokonaistehoa P.', 'The vertical axis is S in kW/m², not total power P.'),
+   ('Lämpötilan kaksinkertaistuminen kasvattaa S:n 16-kertaiseksi.', 'Doubling temperature makes S 16 times larger.')],
+  r'S=\sigma T^4,\qquad P=AS,\qquad\sigma=5.67\cdot10^{-8}\,\mathrm{W\,m^{-2}\,K^{-4}}',
+  ('Lähetetty teho ei ole nettosäteilyteho. Ympäristöstä absorboitu säteily on otettava huomioon energiataseessa.',
+   'Emitted power is not net radiative loss. Absorbed radiation from the surroundings belongs in the energy balance.'),
+  ('Vertaile kuvaajan arvoja 300 K:ssa ja 600 K:ssa.', 'Compare graph values at 300 K and 600 K.'),
+  ('S(300 K) ≈ 0,459 kW/m² ja S(600 K) ≈ 7,35 kW/m². Suhde on 16.',
+   'S(300 K) ≈ 0.459 kW/m² and S(600 K) ≈ 7.35 kW/m². The ratio is 16.'),
+  [source(SLIDES3, '34–35'), source(BOOK, '23–25')])
+
+F('measurement-fit', 'experiment', 'experiments',
+  ('Mittauspiste, sovitesuora ja kulmakerroin', 'Data points, fitted line and slope'),
+  ('Alkuperäinen harjoitusaineisto: energia Q lämpötilan muutoksen funktiona. Näytteen massa on 0,200 kg; pisteissä on pientä mittaushajontaa.',
+   'An original practice data set: energy Q against temperature change. Sample mass is 0.200 kg, with small measurement scatter.'),
+  [('Sovita suora usean pisteen avulla. Älä yhdistä kaikkia pisteitä murtoviivalla.',
+    'Fit a line using several points. Do not connect every point with a zigzag.'),
+   ('Kulmakerroin k = ΔQ/ΔT on näytteen lämpökapasiteetti C. Ominaislämpökapasiteetti c = C/m.',
+    'The slope k = ΔQ/ΔT is sample heat capacity C. Specific heat capacity is c = C/m.')],
+  r'C\approx90\,\mathrm{J/K},\qquad c=\frac{C}{m}\approx450\,\mathrm{J/(kg\cdot K)}',
+  ('Lämmittimen energia ei ole sama kuin näytteen energia, jos astia lämpenee tai lämpöä karkaa ympäristöön.',
+   'Heater energy differs from sample energy if the container warms or heat escapes to the surroundings.'),
+  ('Miksi lämmittimen koko energian käyttäminen voi antaa liian suuren c:n?',
+   'Why can using the heater’s entire energy give a specific heat capacity that is too large?'),
+  ('Sama mitattu ΔT ja liian suuri näytteeseen liitetty Q tuottavat liian suuren suhteen Q/(mΔT).',
+   'The same measured ΔT with excessive energy attributed to the sample produces too large a Q/(mΔT).'),
+  [source(BOOK, '35–43'), source(SLIDES2, '12–13')])
+
+
+def apply_figures(course):
+    course['figures'] = FIGURES
+    for lesson in course['lessons']:
+        lesson['figureIds'] = [f['id'] for f in FIGURES if lesson['id'] in f['topics']]
+    course['figureReview'] = {
+        'documents': [source(SLIDES2, '1–22'), source(SLIDES3, '1–35'), source(BOOK, '1–64')],
+        'method': B('Alkuperäiset kuvat on piirretty uudelleen lähteiden ilmiöiden ja kuvaajien perusteella. Lukuarvoesimerkit on erotettu periaatekuvista.',
+                    'Original artwork redraws the phenomena and graphs in the supplied sources. Numerical examples are distinguished from schematics.'),
+        'clarifications': [B('Kriittinen paine ei yksin estä nestettä; ylikriittinen fluidi erotetaan kaasusta ja nesteestä.',
+                             'Critical pressure alone does not rule out liquid; supercritical fluid is distinguished from gas and liquid.')],
+        'verification': [
+            {'title': 'IAPWS: FAQs About Water and Steam', 'url': 'https://iapws.org/faqs/faq1'},
+            {'title': 'OpenStax Chemistry 2e: Phase Diagrams', 'url': 'https://openstax.org/books/chemistry-2e/pages/10-4-phase-diagrams'}]
+    }

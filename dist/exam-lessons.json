@@ -1,0 +1,1368 @@
+[
+  {
+    "lesson": "phase-diagram",
+    "papers": [
+      "2026-k-3"
+    ],
+    "title": {
+      "fi": "Miksi paine voi säilyä, vaikka ainetta poistuu?",
+      "en": "Why can pressure stay constant as substance leaves?"
+    },
+    "explanation": {
+      "fi": "Suljetun astian puhdas neste ja sen höyry voivat olla tasapainossa. Tietyssä lämpötilassa niiden yhteinen tasapainopaine voidaan lukea faasidiagrammin höyrystymiskäyrältä. Kun höyryä poistuu hitaasti ja lämpötila pidetään samana, osa nesteestä höyrystyy. Ympäristöstä täytyy siirtyä tähän energiaa. Paineen lukeminen samalta käyrältä edellyttää, että molempia faaseja on yhä jäljellä ja tasapaino on ehtinyt palautua.",
+      "en": "In a vessel containing a pure liquid and its vapour in equilibrium, the liquid–vapour boundary gives their pressure at the measured temperature. If vapour leaves slowly while the temperature stays fixed, more liquid evaporates. This requires energy from the surroundings. You can keep reading pressure from that same boundary while both phases remain and equilibrium has time to re-establish."
+    },
+    "prompt": {
+      "fi": "Jäykässä astiassa on puhdasta nestettä ja höyryä lämpötilassa 25 °C. Aineen kylläisen höyryn paine on silloin 12 kPa. Ennusta paine hitaasti tapahtuvan höyryn poiston kahdessa vaiheessa. Ensin astiassa on yhä nestettä. Lopuksi kaikki neste on höyrystynyt ja höyryn ainemäärä pienenee puoleen viimeisen nestepisaran häviämishetken arvosta. Oleta lopuksi ideaalikaasu.",
+      "en": "A rigid vessel contains a pure liquid and vapour at 25 °C, where its saturation pressure is 12 kPa. Predict the pressure as vapour is slowly removed at constant temperature. First some liquid remains. Later all liquid has evaporated and the amount of vapour falls to half its value when the last drop disappeared. Treat the remaining gas as ideal."
+    },
+    "steps": [
+      {
+        "fi": "Tarkista ensin, kuinka monta faasia astiassa on. Nesteen läsnä ollessa höyrystyminen täydentää höyryä.",
+        "en": "Identify the phases present. While liquid remains, evaporation replenishes the vapour."
+      },
+      {
+        "fi": "Viimeisen pisaran jälkeen tilavuus ja lämpötila ovat vakioita. Ideaalikaasun paine on silloin suoraan verrannollinen jäljellä olevaan ainemäärään.",
+        "en": "After the last drop disappears, volume and temperature stay fixed. Ideal-gas pressure is then proportional to the amount remaining."
+      }
+    ],
+    "answer": {
+      "fi": "Ensimmäisessä vaiheessa tasapainopaine on 12 kPa. Jälkimmäisessä vaiheessa paine on 6 kPa. Faasidiagrammissa ensimmäinen tila pysyy höyrystymiskäyrällä ja jälkimmäinen siirtyy samalla lämpötilalla höyryn alueelle.",
+      "en": "The first equilibrium pressure is 12 kPa. The later pressure is 6 kPa. The first state stays on the phase boundary. The later state moves into the vapour region at the same temperature."
+    },
+    "drawing": false
+  },
+  {
+    "lesson": "experiments",
+    "papers": [
+      "2021-s-3",
+      "2025-k-3"
+    ],
+    "title": {
+      "fi": "Mitä mittaussuoran kulmakerroin kertoo lämmittimestä?",
+      "en": "What does the slope tell you about a heater?"
+    },
+    "explanation": {
+      "fi": "Lämmityskokeessa samat mittaukset voidaan piirtää kahdella tavalla. Lämpötilan esittäminen ajan funktiona antaa kulmakertoimen yksiköksi K/s. Jos pystyakselilla on ohjelman kesto ja vaaka-akselilla lämpötilan muutos, kulmakerroin onkin yksikössä s/K. Vakiona pysyvät valmisteluvaiheet kasvattavat kokonaisaikaa. Niiden vaikutus häviää, kun vertaat kahden kokeen aikaeroa.",
+      "en": "The same heating measurements can be graphed in two ways. Temperature plotted against time has slope in K/s. Programme duration plotted against temperature rise has slope in s/K. Preparation stages of fixed duration lengthen each run. Their contribution cancels when you take the difference between two runs."
+    },
+    "prompt": {
+      "fi": "Laitteessa on 5,0 kg vettä. Lämpötilan nosto 10 K kestää valmisteluineen 8,0 min ja nosto 30 K kestää 18,0 min. Molemmat ohjelmat alkavat samasta lämpötilasta. Arvioi veteen siirtyvä teho ja valmistelun kesto, kun lämmitysteho on vakio ja veden ominaislämpökapasiteetti on 4,18 kJ/(kg K).",
+      "en": "A device holds 5.0 kg of water. A 10 K rise takes 8.0 min including preparation, and a 30 K rise takes 18.0 min. Both programmes start at the same temperature. Estimate the power delivered to the water and the preparation time. Assume constant heating power and a specific heat capacity of 4.18 kJ/(kg K)."
+    },
+    "steps": [
+      {
+        "fi": "Pystyakselilla on aika. Kulmakerroin on (18,0 − 8,0) min / (30 − 10) K = 0,50 min/K eli 30 s/K.",
+        "en": "Time is on the vertical axis. The slope is (18.0 − 8.0) min / (30 − 10) K = 0.50 min/K, or 30 s/K."
+      },
+      {
+        "fi": "Veden lämpökapasiteetti on 20,9 kJ/K. Jaa se kulmakertoimella. Selvitä vielä, paljonko 8,0 minuutista jäi muuhun kuin veden lämmittämiseen.",
+        "en": "The water has a heat capacity of 20.9 kJ/K. Divide by the slope. Then find how much of the 8.0 minutes was spent preparing the device."
+      }
+    ],
+    "answer": {
+      "fi": "Teho on 20,9 kJ/K / (30 s/K) ≈ 0,70 kW. Kymmenen kelvinin nousu vie 5,0 min, joten valmisteluun kuluu 3,0 min. Sähköistä ottotehoa varten tarvittaisiin lisäksi tieto häviöistä tai erillinen sähkötehon mittaus.",
+      "en": "The heating power delivered to the water is 20.9 kJ/K / (30 s/K) ≈ 0.70 kW. A 10 K rise takes 5.0 min of heating, leaving 3.0 min for preparation. Finding the electrical input power would also require the losses or a separate electrical power measurement."
+    },
+    "asset": "assets/exam-lessons/fy3/heating-intercept.svg",
+    "alt": {
+      "fi": "Aika minuutteina lämpötilan muutoksen funktiona. Suora kulkee pisteiden (10 K, 8 min) ja (30 K, 18 min) kautta ja leikkaa aika-akselin kohdassa 3 min.",
+      "en": "Duration in minutes against temperature rise. The line passes through (10 K, 8 min) and (30 K, 18 min) and intercepts the time axis at 3 min."
+    },
+    "drawing": false
+  },
+  {
+    "lesson": "phase",
+    "papers": [
+      "2023-s-3",
+      "2022-s-11"
+    ],
+    "title": {
+      "fi": "Voiko jäätä syntyä lisää, kun sitä pannaan veteen?",
+      "en": "Can adding ice to water make more ice?"
+    },
+    "explanation": {
+      "fi": "Kun eristetyssä astiassa on lopuksi sekä jäätä että nestemäistä vettä normaalipaineessa, loppulämpötila on 0 °C. Tämä havainto määrää lämpötilan mutta jättää jään massan muutoksen avoimeksi. Vertaa veden jäähtyessään luovuttamaa energiaa siihen energiaan, jonka kylmä jää tarvitsee lämmetäkseen nollaan. Jos jälkimmäinen on suurempi, osa vedestä jäätyy ja vapauttaa puuttuvan energian.",
+      "en": "If both ice and liquid water remain in an insulated vessel at ordinary atmospheric pressure, the final temperature is 0 °C. This observation fixes the temperature while leaving the change in ice mass open. Compare the energy released by cooling the water with the energy needed to warm the cold ice to zero. If warming the ice takes more energy, some water freezes and releases the difference."
+    },
+    "prompt": {
+      "fi": "Eristetyssä kupissa on 0,20 kg vettä lämpötilassa +1,0 °C. Lisätään 0,10 kg jäätä lämpötilassa −10 °C. Lopussa havaitaan kumpaakin faasia. Kuinka jään massa muuttuu? Käytä ominaislämpökapasiteetteja 4,2 ja 2,1 kJ/(kg K) vedelle ja jäälle sekä ominaissulamislämpöä 334 kJ/kg. Sivuutetaan kuppi.",
+      "en": "An insulated cup holds 0.20 kg of water at +1.0 °C. Add 0.10 kg of ice at −10 °C. Both phases remain at equilibrium. How does the ice mass change? Use specific heat capacities of 4.2 and 2.1 kJ/(kg K) for water and ice and a specific latent heat of fusion of 334 kJ/kg. Ignore the cup."
+    },
+    "steps": [
+      {
+        "fi": "Vesi luovuttaa nollaan jäähtyessään 0,20 × 4,2 × 1,0 kJ = 0,84 kJ. Jää tarvitsee nollaan lämpenemiseen 0,10 × 2,1 × 10 kJ = 2,1 kJ.",
+        "en": "Cooling the water to zero releases 0.20 × 4.2 × 1.0 kJ = 0.84 kJ. Warming the ice to zero requires 0.10 × 2.1 × 10 kJ = 2.1 kJ."
+      },
+      {
+        "fi": "Energiaa puuttuu 1,26 kJ. Kirjoita ensin sanoin faasimuutos, josta energiaa vapautuu, ja jaa sitten energiavaje ominaissulamislämmöllä.",
+        "en": "The shortfall is 1.26 kJ. Name the phase change that releases this energy, then divide the shortfall by the specific latent heat of fusion."
+      }
+    ],
+    "answer": {
+      "fi": "Vettä jäätyy noin 0,0038 kg eli 3,8 g. Jään massa kasvaa tämän verran. Nestemäistä vettä jää runsaasti jäljelle, mikä sopii annettuun lopputilaan.",
+      "en": "About 0.0038 kg, or 3.8 g, of water freezes. The ice mass increases by this amount. Ample liquid remains, consistent with the stated final state."
+    },
+    "drawing": false
+  },
+  {
+    "lesson": "radiation",
+    "papers": [
+      "2022-k-11"
+    ],
+    "title": {
+      "fi": "Miten spektrin aaltolukuakselia luetaan?",
+      "en": "How do you read a wavenumber axis?"
+    },
+    "explanation": {
+      "fi": "Spektroskopiassa aaltoluku kertoo, kuinka monta aallonpituutta mahtuu pituusyksikköön. Akseliyksikkö cm⁻¹ tarkoittaa yhtä senttimetriä kohti. Ota käänteisluku, niin saat aallonpituuden senttimetreinä. Siksi aaltolukuvälin suuri pää vastaa aallonpituusvälin pientä päätä. Kun tulkitset säteilyn voimakkuutta, vertaa mitattua spektriä samalla akselilla esitettyyn vertailukäyrään.",
+      "en": "In spectroscopy, wavenumber counts the number of wavelengths per unit length. An axis marked cm⁻¹ counts wavelengths per centimetre. Taking the reciprocal gives wavelength in centimetres. The upper edge of a wavenumber interval therefore maps to the lower edge of its wavelength interval. Compare measured intensity with a reference curve drawn on the same axis."
+    },
+    "prompt": {
+      "fi": "Lämmin pinta lähettää infrapunasäteilyä viileämmän kaasukerroksen läpi. Aaltolukuvälillä 800–1000 cm⁻¹ havaitaan kuoppa suhteessa pinnan vertailuspektriin. Mikä on vastaava aallonpituusväli? Miksi kuoppa voi näkyä, vaikka kaasu myös säteilee?",
+      "en": "A warm surface emits infrared radiation through a cooler layer of gas. A dip relative to the surface reference spectrum appears between 800 and 1000 cm⁻¹. What wavelength interval is involved? Why can a dip appear even though the gas also emits radiation?"
+    },
+    "steps": [
+      {
+        "fi": "1/800 cm = 0,00125 cm. Yksi senttimetri on 10 000 mikrometriä. Muunna molemmat päätepisteet ja järjestä aallonpituudet pienimmästä suurimpaan.",
+        "en": "The reciprocal of 800 cm⁻¹ is 0.00125 cm. One centimetre is 10,000 micrometres. Convert both ends and order the wavelengths from shortest to longest."
+      },
+      {
+        "fi": "Tarkastele erikseen kerroksen läpäisevää pinnan säteilyä ja kaasun itsensä havaitsijan suuntaan lähettämää säteilyä.",
+        "en": "Consider the surface radiation transmitted through the layer and the layer’s own emission towards the observer."
+      }
+    ],
+    "answer": {
+      "fi": "Väli on 10–12,5 μm. Kaasu absorboi näillä aallonpituuksilla osan pinnan säteilystä. Viileämmän kaasun oma emissio voi korvata vain osan tästä samassa havaintosuunnassa, jolloin mitattuun spektriin jää kuoppa.",
+      "en": "The interval is 10–12.5 μm. At these wavelengths the gas absorbs some surface radiation. Its own cooler emission can replace only part of the absorbed intensity along the observation direction, leaving a dip."
+    },
+    "drawing": false
+  },
+  {
+    "lesson": "expansion",
+    "papers": [
+      "2020-k-3"
+    ],
+    "title": {
+      "fi": "Miksi lämpenevän vesikerroksen paksuus voi supistua pois laskusta?",
+      "en": "Why can the warming layer’s depth cancel out?"
+    },
+    "explanation": {
+      "fi": "Jos sama energia jakautuu paksumpaan vesikerrokseen, vettä on enemmän ja lämpötilan nousu on pienempi. Tilavuuden muutos riippuu kuitenkin sekä alkuperäisestä tilavuudesta että lämpötilan muutoksesta. Kun tiheys, ominaislämpökapasiteetti ja tilavuuden lämpölaajenemiskerroin ovat vakioita ja pinta-ala pysyy samana, vaikutukset kumoavat toisensa pinnankorkeuden laskussa.",
+      "en": "When the same energy is shared through a deeper layer, more water warms and its temperature rises less. The change in volume depends on both the initial volume and the temperature rise. If density, specific heat capacity and volume expansion coefficient are constant and the surface area stays fixed, these two effects cancel in the calculation of the surface rise."
+    },
+    "prompt": {
+      "fi": "Kahden pystysuoraseinäisen altaan pinta-alat ovat yhtä suuret. A:ssa lämpenevä vesikerros on 2,0 m syvä ja lämpenee 1,0 K. B:ssä sama energia jakautuu tasaisesti 4,0 m kerrokseen. Käytä samaa tilavuuden lämpölaajenemiskerrointa 2,0 × 10⁻⁴ K⁻¹. Ennusta pinnan nousu kummassakin.",
+      "en": "Two straight-sided tanks have the same surface area. In tank A the warmed layer is 2.0 m deep and warms by 1.0 K. In tank B the same energy spreads evenly through a 4.0 m layer. Use the same volume expansion coefficient of 2.0 × 10⁻⁴ K⁻¹. Predict the rise in each tank."
+    },
+    "steps": [
+      {
+        "fi": "Kaksinkertainen massa lämpenee samalla energialla 0,50 K. Vertaa lämpötilan muutoksia ennen tilavuuden muutosten laskua.",
+        "en": "Twice the mass warms by 0.50 K for the same energy. Compare the temperature changes before calculating the volume changes."
+      },
+      {
+        "fi": "Pinnan nousu on tilavuuden muutos jaettuna altaan pinta-alalla. Vakiopinta-alaisessa altaassa sen saa kertomalla alkuperäisen syvyyden, tilavuuden lämpölaajenemiskertoimen ja lämpötilan muutoksen.",
+        "en": "Surface rise is volume change divided by tank area. For a fixed area, multiply the initial depth by the volume expansion coefficient and the temperature change."
+      }
+    ],
+    "answer": {
+      "fi": "A:ssa nousu on 0,00040 m eli 0,40 mm. B:ssä syvyyden ja lämpötilan muutoksen tulo on sama, joten nousu on myös 0,40 mm. Merivedessä lämpölaajenemiskerroin riippuu muun muassa lämpötilasta, joten tulos perustuu annettuun vakiokertoimen malliin.",
+      "en": "Tank A rises 0.00040 m, or 0.40 mm. The product of depth and temperature rise is the same in tank B, so it also rises 0.40 mm. Seawater’s expansion coefficient varies with temperature among other factors, so the result depends on the constant-coefficient model."
+    },
+    "drawing": false
+  },
+  {
+    "lesson": "fy4-force-diagrams",
+    "title": {
+      "fi": "Kaksi kappaletta, kaksi voimakuviota",
+      "en": "Two objects, two force diagrams"
+    },
+    "explanation": {
+      "fi": "Kevyt naru välittää jännitysvoiman molempiin kappaleisiin. Kun tutkit vain yhtä kappaletta, voit merkitä vain siihen kohdistuvat vuorovaikutukset. Ihanteellisen väkipyörän yli kulkevan saman narun jännitys on kaikkialla yhtä suuri, vaikka sen suunta muuttuu.",
+      "en": "A light string pulls on each object it joins. When you isolate one object, trace the interactions acting on that object. An ideal pulley changes the direction of the pull while the tension in the same light string has the same magnitude on both sides."
+    },
+    "prompt": {
+      "fi": "Pöydällä oleva laatikko A ja riippuva punnus B ovat levossa. Niitä yhdistää kevyt naru, joka vetää laatikkoa vaakasuoraan oikealle ihanteellisen väkipyörän kautta. Piirrä kummallekin voimakuvio ja perustele kitkan suunta.",
+      "en": "Box A rests on a table. A light string pulls it horizontally to the right over an ideal pulley and supports hanging mass B. Both are at rest. Draw separate force diagrams and explain the direction of friction."
+    },
+    "steps": [
+      {
+        "fi": "Eristä A ja B omiksi pisteikseen. Nimeä ennen piirtämistä jokaisen voiman aiheuttaja.",
+        "en": "Draw A and B as separate points. Identify what exerts each force before drawing it."
+      },
+      {
+        "fi": "Merkitse narun veto molemmille kappaleille narun suuntaan. Täydennä pöydän kosketusvoimat ja Maan vetovoima.",
+        "en": "Draw each string force along its own section of string. Add the table’s contact forces and the gravitational pulls."
+      },
+      {
+        "fi": "Tarkista voimien summa erikseen kummankin kappaleen jokaisessa suunnassa.",
+        "en": "Check each directional force sum for each body separately."
+      }
+    ],
+    "answer": {
+      "fi": "A:n paino ja tukivoima kumoavat toisensa. Lepokitka vasemmalle tasapainottaa narun vedon oikealle, sillä ilman kitkaa laatikko lähtisi liikkeelle oikealle. B:hen vaikuttavat vain paino alaspäin ja veto ylöspäin. Molemmissa kuvioissa T on yhtä pitkä. Lepokitka saavuttaa maksimiarvonsa vasta liukumisen rajalla.",
+      "en": "On A the weight and normal force balance. Static friction points left and balances the rightward pull because A would start moving right without friction. On B only the downward weight and upward tension act. Both tension arrows have the same length. Static friction reaches its maximum at impending sliding."
+    },
+    "alt": {
+      "fi": "Pisteellä A on neljä nuolta: N ylös, G alas, T oikealle ja lepokitka vasemmalle. B:llä on T ylös ja G alas.",
+      "en": "A has four arrows: N upwards, G downwards, T right and static friction left. B has tension up and weight down."
+    },
+    "asset": "assets/exam-lessons/fy4/two-bodies.svg",
+    "papers": [
+      "2020-k-2",
+      "2021-k-5"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy4-inclines",
+    "title": {
+      "fi": "Kitka ja paino kaltevalla tasolla",
+      "en": "Friction and weight on an incline"
+    },
+    "explanation": {
+      "fi": "Valitse ensin kappale ja piirrä sen todelliset voimat. Kun tarkastelet tason suuntaista liikettä, painon projektio määrää kiihtyvyyttä yhdessä kitkan kanssa. Tukivoima määräytyy tason normaalin suuntaisesta liikeyhtälöstä.",
+      "en": "Choose the object and draw its physical forces. For motion along the surface, the component of weight parallel to it competes with friction. The normal force follows from the equation of motion perpendicular to the surface."
+    },
+    "prompt": {
+      "fi": "Laatikko liukuu alas 30°:n rinnettä. Sen paino on 20 N ja liukukitka 4 N. Piirrä voimakuvio ja päättele, mihin suuntaan nopeus muuttuu. Oleta suora, jäykkä rinne.",
+      "en": "A box slides down a straight rigid slope at 30°. Its weight is 20 N and kinetic friction is 4 N. Draw a force diagram and determine the direction of acceleration."
+    },
+    "steps": [
+      {
+        "fi": "Piirrä rinne ja valitse positiivinen x-akseli alamäkeen.",
+        "en": "Sketch the slope and choose positive x downhill."
+      },
+      {
+        "fi": "Piirrä paino pystysuoraan, tukivoima kohtisuoraan tasosta ulospäin ja kitka liikkeen vastaisesti.",
+        "en": "Draw weight vertically, the normal outwards at right angles to the plane, and friction against the sliding motion."
+      },
+      {
+        "fi": "Projisoi paino valituille akseleille. Käytä laskussa joko painoa vektorina tai sen komponentteja.",
+        "en": "Resolve weight along your axes. Use either the weight vector or its components when summing forces."
+      }
+    ],
+    "answer": {
+      "fi": "Alamäkeen vaikuttava painon komponentti on 20 N · sin 30° = 10 N. Tukivoiman suuruus on 20 N · cos 30° ≈ 17 N. Tason suuntainen kokonaisvoima on 10 N − 4 N = 6 N alamäkeen, joten liukuva laatikko kiihtyy alamäkeen.",
+      "en": "The downhill weight component is 20 N × sin 30° = 10 N. The normal force has magnitude 20 N × cos 30° ≈ 17 N. The net force along the slope is 10 N − 4 N = 6 N downhill, so the sliding box speeds up."
+    },
+    "alt": {
+      "fi": "Rinne viettää oikealle. Paino osoittaa alas, tukivoima vinosti ylös oikealle ja kitka vinosti ylös vasemmalle.",
+      "en": "The plane slopes down to the right. Weight points down, the normal up and right, and kinetic friction up and left."
+    },
+    "asset": "assets/exam-lessons/fy4/inclined-block.svg",
+    "papers": [
+      "2024-s-4",
+      "2025-s-4"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy4-newton2",
+    "title": {
+      "fi": "Voimista hissin kiihtyvyyteen",
+      "en": "From lift forces to acceleration"
+    },
+    "explanation": {
+      "fi": "Hississä oleva jousivaaka mittaa jousen kohdistaman voiman. Jos hissi liikkuu alas ja hidastuu, kiihtyvyys suuntautuu ylös. Irrota mielessäsi punnus vaa’asta omaksi systeemikseen. Punnuksen voimakuvion täytyy selittää juuri tämä kiihtyvyys.",
+      "en": "A spring balance in a lift measures the force exerted by the spring. If the lift is moving down and slowing, its acceleration points up. Isolate the suspended mass. Its force diagram must account for that acceleration."
+    },
+    "prompt": {
+      "fi": "Hissi liikkuu alaspäin ja hidastuu. Punnuksen paino on 5,0 N ja vaa’an lukema 6,0 N. Piirrä punnukseen kohdistuvat voimat samassa mittakaavassa sekä liikkeen ja kiihtyvyyden suunnat voimakuvion viereen.",
+      "en": "A lift is moving down and slowing. The suspended weight is 5.0 N and the scale reads 6.0 N. Draw the forces to the same scale. Beside the diagram show the directions of velocity and acceleration."
+    },
+    "steps": [
+      {
+        "fi": "Merkitse paino alas ja jousen veto ylöspäin.",
+        "en": "Draw the weight down and the spring tension up."
+      },
+      {
+        "fi": "Piirrä voimat suhteessa 5:6 ja vertaa niiden pituuksia.",
+        "en": "Draw the forces in a 5:6 ratio and compare their lengths."
+      },
+      {
+        "fi": "Merkitse v ja a erilliseen sarakkeeseen. Tarkista kiihtyvyyden suunta voimien summasta.",
+        "en": "Put v and a in a separate column. Use the net force to check the acceleration direction."
+      }
+    ],
+    "answer": {
+      "fi": "Veto ylittää painon yhdellä newtonilla. Kokonaisvoima ja kiihtyvyys osoittavat ylös. Nopeus osoittaa edelleen alas, joten vauhti pienenee. Samat voimat voisivat myös kasvattaa ylöspäin liikkuvan hissin vauhtia.",
+      "en": "Tension exceeds weight by one newton, so the net force and acceleration point up. Velocity still points down, so speed decreases. The same forces could also speed up a lift already moving upwards."
+    },
+    "alt": {
+      "fi": "Pisteeseen kohdistuu 6 N ylöspäin ja 5 N alaspäin. Erillisessä ruudussa v osoittaa alas ja a ylös.",
+      "en": "The point has 6 N upwards and 5 N downwards. In the separate panel v points down and a up."
+    },
+    "asset": "assets/exam-lessons/fy4/lift-reading.svg",
+    "papers": [
+      "2022-k-5"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy4-motion-graphs",
+    "title": {
+      "fi": "Käännekohta paikkakuvaajassa",
+      "en": "A turning point on a position graph"
+    },
+    "explanation": {
+      "fi": "Paikkakuvaajan korkeus kertoo sijainnin, ja paikallinen jyrkkyys kertoo nopeuden. Kun käyrä vaihtuu nousevasta laskevaksi, liikesuunta vaihtuu. Yhdestä aikavälistä laskettu sekantin kulmakerroin antaa keskinopeuden. Tangentin kulmakerroin kuvaa yhtä hetkeä.",
+      "en": "The height of a position graph gives position and its local steepness gives velocity. Where the curve changes from rising to falling, the direction of motion reverses. A secant slope gives average velocity over an interval. A tangent slope describes one instant."
+    },
+    "prompt": {
+      "fi": "Vaunun paikka on hetkellä 0 s nolla, 2 s kohdalla 6 m, 4 s kohdalla 8 m ja 6 s kohdalla 6 m. Kiihtyvyys on vakio. Piirrä x(t), tangentin suunta hetkellä 2 s ja kohta, jossa vaunu vaihtaa suuntaa.",
+      "en": "A cart is at 0 m at 0 s, 6 m at 2 s, 8 m at 4 s and 6 m at 6 s. Its acceleration is constant. Sketch x(t), the tangent at 2 s and the point where the cart reverses."
+    },
+    "steps": [
+      {
+        "fi": "Merkitse akselit suureineen ja yksiköineen. Merkitse neljä annettua pistettä.",
+        "en": "Label axes with quantities and units. Mark the four points."
+      },
+      {
+        "fi": "Yhdistä pisteet tasaisella paraabelilla, jonka kaltevuus pienenee.",
+        "en": "Draw a smooth parabola through the points with decreasing slope."
+      },
+      {
+        "fi": "Piirrä 2 s:n kohdalle suora, jonka suunta seuraa käyrää juuri siinä pisteessä. Merkitse vaakasuora tangentti huippukohtaan.",
+        "en": "At 2 s draw a straight line matching the local direction of the curve. Mark the horizontal tangent at the peak."
+      }
+    ],
+    "answer": {
+      "fi": "Mallikäyrän tangentti kohdassa 2 s kulkee myös pisteen (0 s, 2 m) kautta. Sen kulmakerroin on (6 − 2) m / 2 s = +2 m/s. Koko kuuden sekunnin keskinopeus on +1 m/s. Hetkellä 4 s nopeus on nolla, ja tämän jälkeen paikan pieneneminen osoittaa liikkeen tapahtuvan negatiiviseen suuntaan.",
+      "en": "The tangent at 2 s also passes through (0 s, 2 m). Its slope is (6 − 2) m / 2 s = +2 m/s. The average velocity over all six seconds is +1 m/s. At 4 s velocity is zero. The decreasing position afterwards indicates motion in the negative direction."
+    },
+    "alt": {
+      "fi": "Paraabeli nousee origosta huippuun (4 s, 8 m) ja laskee pisteeseen (6 s, 6 m). Tangentti pisteessä (2 s, 6 m) nousee.",
+      "en": "The parabola rises from the origin to (4 s, 8 m), then falls to (6 s, 6 m). The tangent at (2 s, 6 m) rises."
+    },
+    "asset": "assets/exam-lessons/fy4/tangent.svg",
+    "papers": [
+      "2022-s-2",
+      "2024-s-9",
+      "2025-s-2"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy4-drag",
+    "title": {
+      "fi": "Voimat lennon kolmessa vaiheessa",
+      "en": "Forces at three stages of flight"
+    },
+    "explanation": {
+      "fi": "Ilmanvastuksen suunta seuraa kappaleen nopeutta ympäröivään ilmaan nähden. Kun sulkapallo vaihtaa suuntaa tyynessä ilmassa, myös ilmanvastus vaihtaa suuntaa. Paino pysyy samana kaikissa kolmessa kuvassa.",
+      "en": "Drag opposes the velocity of an object relative to the surrounding air. When a shuttlecock reverses in still air, its drag reverses too. Its weight is the same throughout the three drawings."
+    },
+    "prompt": {
+      "fi": "Sulkapallo liikkuu pystysuoraan tyynessä ilmassa. Piirrä kolme voimakuviota: I nousussa, II ylimmässä pisteessä ja III pudotessa vakioisella rajanopeudella. Jätä noste huomiotta.",
+      "en": "A shuttlecock moves vertically in still air. Draw its forces I while rising, II at the very top and III while falling at constant terminal speed. Neglect buoyancy."
+    },
+    "steps": [
+      {
+        "fi": "Piirrä jokaiseen kuvaan yhtä pitkä painonuoli.",
+        "en": "Draw equally long weight arrows in all three panels."
+      },
+      {
+        "fi": "Päättele jokaisessa vaiheessa nopeus ilmaan nähden ja lisää ilmanvastus tarvittaessa.",
+        "en": "Determine the velocity relative to the air at each stage and add drag where appropriate."
+      },
+      {
+        "fi": "Vertaa kokonaisvoiman ja kiihtyvyyden suuntia eri vaiheissa.",
+        "en": "Compare net force and acceleration across the three stages."
+      }
+    ],
+    "answer": {
+      "fi": "I:ssä paino ja ilmanvastus suuntautuvat alas. II:ssa hetkellinen nopeus ja ilmanvastus ovat nollia. Paino aiheuttaa edelleen kiihtyvyyden alas. III:ssa ilmanvastus suuntautuu ylös ja vastaa suuruudeltaan painoa. Tällöin kiihtyvyys on nolla, vaikka pallo jatkaa alaspäin.",
+      "en": "In I both weight and drag point down. In II the instantaneous speed and drag are zero. Weight still causes downward acceleration. In III upward drag equals weight in magnitude. Acceleration is zero while the shuttlecock continues downwards."
+    },
+    "alt": {
+      "fi": "Kolme kuviota: nousussa G ja Fᵢ alas, ylimmässä pisteessä vain G alas ja rajanopeudella yhtä pitkät Fᵢ ylös ja G alas.",
+      "en": "Three panels show G and drag down while rising, only G down at the top, and equal drag up and G down at terminal speed."
+    },
+    "asset": "assets/exam-lessons/fy4/air-drag.svg",
+    "papers": [
+      "2021-s-2",
+      "2020-k-6"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy4-buoyancy",
+    "title": {
+      "fi": "Kelluminen ja pohjan tukivoima",
+      "en": "Floating and support from the bottom"
+    },
+    "explanation": {
+      "fi": "Noste määräytyy syrjäytetyn nesteen tilavuudesta. Pohjaa koskettava kappale voi saada lisäksi tukivoiman. Nimeä voimien aiheuttajat sanallisesti, koska FY4:n kaavoissa sekä nostetta että tukivoimaa voidaan merkitä kirjaimella N.",
+      "en": "Buoyancy depends on the volume of displaced fluid. A body resting on the bottom can also experience a contact force. Name the source of each force in words because the FY4 formulas can use N for both buoyancy and the contact normal."
+    },
+    "prompt": {
+      "fi": "A on vapaasti kelluva kappale vedessä. B on yhtä painava, kokonaan veden alla ja lepää kapealla tuella, jonka ympäri vesi pääsee virtaamaan. B syrjäyttää puolet A:n syrjäyttämästä vesimäärästä. Piirrä kummankin voimakuvio.",
+      "en": "A floats freely in water. B has the same weight and is fully submerged, resting on a narrow support with water around it. B displaces half the volume displaced by A. Draw both force diagrams."
+    },
+    "steps": [
+      {
+        "fi": "Merkitse kummallekin sama paino.",
+        "en": "Give both objects the same weight arrow."
+      },
+      {
+        "fi": "Vertaa nosteita syrjäytettyjen vesimäärien avulla.",
+        "en": "Compare buoyant forces using the volumes of displaced water."
+      },
+      {
+        "fi": "Lisää kosketusvoima kappaleeseen B ja valitse nuolten pituudet tasapainoehdon mukaan.",
+        "en": "Add the contact force on B and choose lengths that satisfy equilibrium."
+      }
+    ],
+    "answer": {
+      "fi": "A:ssa veden aiheuttama noste on yhtä suuri kuin paino. B:n noste on puolet tästä, koska syrjäytetty tilavuus puolittuu samassa vedessä. Tuki kohdistaa B:hen ylöspäin jäljelle jäävän puolen painosta. Kuvassa B:n ylöspäin osoittavien nuolten yhteenlaskettu pituus vastaa painonuolta.",
+      "en": "On A the buoyant force balances weight. B displaces half the volume in the same water and its buoyancy is half as large. The support supplies the remaining half of its weight upwards. The lengths of the two upward arrows on B add to the length of its weight arrow."
+    },
+    "alt": {
+      "fi": "A:ssa G alas ja noste ylös yhtä pitkinä. B:ssä kaksi puolta lyhyempää nuolta ylöspäin, ρgV noste ja N tukivoima.",
+      "en": "A has equal weight and buoyancy arrows. B has two upward arrows half as long, buoyancy ρgV and support force N."
+    },
+    "asset": "assets/exam-lessons/fy4/floating.svg",
+    "papers": [
+      "2023-k-5",
+      "2025-k-4",
+      "2025-s-9"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy4-collisions",
+    "title": {
+      "fi": "Törmäyksen liikemääräkuva",
+      "en": "Momentum before and after impact"
+    },
+    "explanation": {
+      "fi": "Liikemäärä on suunnallinen suure. Vertaile kahta hetkeä samalla positiivisella suunnalla ja nuolimittakaavalla. Lyhyen törmäyksen aikana ulkoisten voimien impulssin täytyy olla mitätön, jotta valitun systeemin liikemäärä säilyy.",
+      "en": "Momentum has a direction. Compare two instants using the same positive direction and arrow scale. Momentum of the chosen system is conserved across the brief collision when the impulse of external forces is negligible."
+    },
+    "prompt": {
+      "fi": "Samalla suoralla kiskolla 2,0 kg:n vaunu etenee oikealle 3,0 m/s ja 1,0 kg:n vaunu vasemmalle 3,0 m/s. Ne tarttuvat yhteen. Piirrä ensin kummankin liikemäärän nuoli ja sitten yhdistelmän liikemäärän nuoli. Ennusta loppunopeus.",
+      "en": "On one straight track, a 2.0 kg cart moves right at 3.0 m/s and a 1.0 kg cart moves left at 3.0 m/s. They stick together. Draw each initial momentum and the combined final momentum. Predict the final velocity."
+    },
+    "steps": [
+      {
+        "fi": "Valitse oikea positiiviseksi. Laske kummallekin vaunulle liikemäärä massasta ja etumerkillisestä nopeudesta.",
+        "en": "Take right as positive. Find each momentum from mass and signed velocity."
+      },
+      {
+        "fi": "Piirrä vastakkaissuuntaiset nuolet samassa mittakaavassa.",
+        "en": "Draw opposing arrows on one scale."
+      },
+      {
+        "fi": "Laske vektorisumma ja jaa se vaunujen yhteismassalla.",
+        "en": "Add the signed momenta and divide by the combined mass."
+      }
+    ],
+    "answer": {
+      "fi": "Alkuliikemäärät ovat +6,0 ja −3,0 kg·m/s. Kokonaisliikemäärä on +3,0 kg·m/s ennen törmäystä ja sen jälkeen. Loppunopeus on +1,0 m/s. Liike-energia pienenee 13,5 joulista 1,5 jouleen. Osa energiasta muuttuu esimerkiksi vaunujen sisäenergiaksi.",
+      "en": "The initial momenta are +6.0 and −3.0 kg·m/s. Total momentum is +3.0 kg·m/s before and after. Final velocity is +1.0 m/s. Kinetic energy falls from 13.5 J to 1.5 J. Some energy becomes internal energy of the carts."
+    },
+    "alt": {
+      "fi": "Ennen törmäystä nuoli oikealle vastaa kuutta ja nuoli vasemmalle kolmea liikemäärän yksikköä. Törmäyksen jälkeen nuoli oikealle vastaa kolmea yksikköä.",
+      "en": "Before impact a rightward arrow represents six units of momentum and a leftward arrow represents three. Afterwards a rightward arrow represents three units."
+    },
+    "asset": "assets/exam-lessons/fy4/collision.svg",
+    "papers": [
+      "2025-k-11"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy5-torque",
+    "title": {
+      "fi": "Piirrä momenttivarsi kaltevan puomin painolle",
+      "en": "Draw the moment arm of a tilted boom"
+    },
+    "explanation": {
+      "fi": "Puomin painon vaikutussuora kulkee pystysuoraan painopisteen kautta. Momenttivarsi on lyhin etäisyys akselista vaikutussuoralle. Vaikuttava voima voi siis pysyä samana, vaikka puomin kääntäminen muuttaa momenttia.",
+      "en": "The weight acts vertically through the centre of mass. Its moment arm is the shortest distance from the pivot to this line. Tilting the boom can therefore change the moment even while its weight stays constant."
+    },
+    "prompt": {
+      "fi": "Tasainen 4,0 m:n puomi on nivelöity pisteeseen A ja muodostaa 60° kulman vaakatason kanssa. Piirrä puomin painon vaikutussuora ja momenttivarsi. Laske painon momentin suuruus, kun paino on 240 N.",
+      "en": "A uniform 4.0 m boom is hinged at A at 60° above horizontal. Draw the line of action and moment arm of its 240 N weight. Find the magnitude of the moment."
+    },
+    "steps": [
+      {
+        "fi": "Merkitse painopiste puomin puoliväliin. Piirrä paino G siitä alaspäin.",
+        "en": "Mark the centre of mass halfway along the boom. Draw its weight G downwards from there."
+      },
+      {
+        "fi": "Jatka vaikutussuora nivelen korkeudelle. Piirrä A:sta vaakasuora kohtisuora jana tähän suoraan ja nimeä se r:ksi.",
+        "en": "Extend the line of action to hinge height. Draw the horizontal perpendicular from A to that line and label it r."
+      }
+    ],
+    "answer": {
+      "fi": "Painopiste on 2,0 m:n päässä nivelestä puomia pitkin. Vaakasuora etäisyys on r = 2,0 m · cos 60° = 1,0 m. Momentin suuruus on 240 N·m ja kiertosuunta myötäpäivään.",
+      "en": "The centre of mass is 2.0 m along the boom. Its horizontal distance is r = 2.0 m × cos 60° = 1.0 m. The moment is 240 N·m clockwise."
+    },
+    "alt": {
+      "fi": "Kaltevan puomin puolivälissä on alaspäin osoittava paino. Nivelen ja painon pystysuoran vaikutussuoran välinen vaakajana on r.",
+      "en": "A downward weight acts halfway along the tilted boom. The horizontal segment between the pivot and the vertical line of action is r."
+    },
+    "asset": "assets/exam-lessons/fy5/pivot.svg",
+    "papers": [
+      "2025-k-5",
+      "2021-k-9"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy5-circular",
+    "title": {
+      "fi": "Voimat silmukan huipulla",
+      "en": "Forces at the top of a loop"
+    },
+    "explanation": {
+      "fi": "Radalla etenevän vaunun kiihtyvyys osoittaa tasaisellakin vauhdilla kohti kaarevuuskeskusta. Huipulla paino ja radan tukivoima voivat molemmat antaa tälle kiihtyvyydelle alaspäin suuntautuvan komponentin. Kosketuksen rajalla tukivoima pienenee nollaan.",
+      "en": "At constant speed a cart on a curved track still accelerates towards the centre of curvature. At the top, gravity and the normal force can both supply this downward acceleration. As contact is about to be lost, the normal force falls to zero."
+    },
+    "prompt": {
+      "fi": "Vaunu kulkee ympyräsilmukan sisäpinnalla ja ohittaa huipun oikealle. Piirrä (1) voimat, kun tukivoima on puolet painosta, ja (2) voimat pienimmällä kosketuksen säilyttävällä vauhdilla. Näytä liikkeen suunta erikseen.",
+      "en": "A cart travels rightwards at the top of a vertical loop on the inside of the track. Draw its forces (1) when the normal force is half its weight and (2) at the minimum speed that preserves contact. Show its motion separately."
+    },
+    "steps": [
+      {
+        "fi": "Merkitse huipun alapuolelle keskipiste. Piirrä nopeus tangentin suuntaan ja hahmottele kiihtyvyyden suunta kohti keskipistettä.",
+        "en": "Mark the centre below the top. Draw velocity along the tangent and identify the acceleration direction towards the centre."
+      },
+      {
+        "fi": "Eristä vaunu. Piirrä molemmat voimanuolet alas. Rajatapauksessa piirrä vain paino ja merkitse tukivoiman arvoksi nolla.",
+        "en": "Isolate the cart. Draw both force arrows down. In the limiting case draw just the weight and label the normal force as zero."
+      }
+    ],
+    "answer": {
+      "fi": "Ensimmäisessä tapauksessa kokonaisvoima on 1,5 kertaa paino. Rajatapauksessa paino yksin tuottaa normaalikiihtyvyyden. Voimakuvioon ei tule kolmatta keskihakuvoiman nuolta.",
+      "en": "The first net force is 1.5 times the weight. At the limiting speed, gravity alone supplies the required normal acceleration. A third centripetal-force arrow would count the same force twice."
+    },
+    "alt": {
+      "fi": "Kaksi huipputilannetta, nopeus oikealle. Ensimmäisessä kaksi alaspäin osoittavaa nuolta G ja N, joista G on pidempi. Toisessa vain G.",
+      "en": "Two carts at the top, velocity to the right. The first has downward arrows G and N, with G longer. The second has only G."
+    },
+    "asset": "assets/exam-lessons/fy5/loop.svg",
+    "papers": [
+      "2024-k-10",
+      "2021-s-5",
+      "2021-k-5"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy5-spring",
+    "title": {
+      "fi": "Piirrä kiihtyvyys paikan kuvaajan perusteella",
+      "en": "Sketch acceleration from a displacement graph"
+    },
+    "explanation": {
+      "fi": "Harmonisen värähtelijän palauttava voima on suoraan verrannollinen poikkeamaan ja suuntautuu tasapainoon. Koska massa on vakio, kiihtyvyys vaihtaa merkkiä täsmälleen tasapainoaseman kohdalla. Silloin vaunu voi liikkua nopeimmin.",
+      "en": "For harmonic motion the restoring force is proportional to displacement and points towards equilibrium. Because mass is constant, acceleration changes sign exactly at equilibrium, where the cart can be moving fastest."
+    },
+    "prompt": {
+      "fi": "Jousivaunu päästetään levosta oikeasta ääriasemasta +A. Piirrä paikan ja kiihtyvyyden kuvaajat yhden jakson ajalta samoille ajanhetkille. Milloin kiihtyvyyden itseisarvo on suurin?",
+      "en": "Release a spring cart from rest at its right turning point +A. Sketch displacement and acceleration over one period on aligned time axes. When is the magnitude of acceleration greatest?"
+    },
+    "steps": [
+      {
+        "fi": "Merkitse kummallekin aika-akselille 0, T/4, T/2, 3T/4 ja T. Paikka kulkee näissä pisteissä arvot +A, 0, −A, 0 ja +A.",
+        "en": "Mark 0, T/4, T/2, 3T/4 and T on both time axes. At these times displacement takes the values +A, 0, −A, 0 and +A."
+      },
+      {
+        "fi": "Piirrä kiihtyvyyden kuvaaja sileäksi käyräksi. Valitse sille oma pystyakseli ja käännä paikan etumerkki kaikissa kohdissa.",
+        "en": "Draw a smooth acceleration curve. Give it its own vertical scale and reverse the sign of displacement at every point."
+      }
+    ],
+    "answer": {
+      "fi": "Kiihtyvyyden itseisarvo on suurin kummassakin ääriasemassa. Jos merkitset vain positiivisen huipun, vasen ääriasema tulee mukaan mutta oikean ääriaseman yhtä suuri negatiivinen kiihtyvyys jää pois.",
+      "en": "Acceleration magnitude is greatest at both turning points. Counting only the positive peak includes the left turning point but misses the equally large negative acceleration at the right."
+    },
+    "alt": {
+      "fi": "Ylempi käyrä alkaa arvosta +A ja alempi negatiivisesta ääriarvostaan. Nollakohdat ovat kummallakin T/4 ja 3T/4.",
+      "en": "The upper curve starts at +A and the lower at its negative extreme. Both cross zero at T/4 and 3T/4."
+    },
+    "asset": "assets/exam-lessons/fy5/spring-acceleration.svg",
+    "papers": [
+      "2026-k-5",
+      "2020-s-5"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy5-waves",
+    "title": {
+      "fi": "Erota lähtöhetki ja saapumisviive",
+      "en": "Separate emission time and arrival delay"
+    },
+    "explanation": {
+      "fi": "Kun kaksi aaltoa lähtee samasta pisteestä samalla hetkellä, ne kulkevat saman matkan mutta voivat saapua mittausasemalle eri aikoina. Matka–aika-kuvaajassa kulmakerroin on nopeus. Saapumisaikojen ero luetaan vaakasuunnassa aseman etäisyydeltä.",
+      "en": "Two waves emitted together at one place cover the same distance to a sensor but can arrive at different times. On a distance–time graph, slope gives speed. Read the difference in arrival times horizontally at the sensor distance."
+    },
+    "prompt": {
+      "fi": "P-aallon nopeus on 6,0 km/s ja S-aallon 3,0 km/s. Ne lähtevät samaan aikaan ja kulkevat 60 km:n päässä olevalle asemalle tasaisilla nopeuksilla. Piirrä molemmat matka–aika-suorat ja merkitse saapumisaikojen ero.",
+      "en": "A P wave travels at 6.0 km/s and an S wave at 3.0 km/s. They leave together and travel at constant speeds to a station 60 km away. Draw both distance–time lines and mark the arrival delay."
+    },
+    "steps": [
+      {
+        "fi": "Laita aika vaaka-akselille ja kuljettu matka pystyakselille. Merkitse yksiköt ja piirrä samasta origosta kaksi suoraa.",
+        "en": "Place time horizontally and distance travelled vertically. Label units and draw two straight lines from the same origin."
+      },
+      {
+        "fi": "Vedä vaakaviiva etäisyydelle 60 km. Pudota leikkauspisteistä pystysuorat viivat aika-akselille.",
+        "en": "Draw a horizontal line at 60 km. Project both intersections vertically onto the time axis."
+      }
+    ],
+    "answer": {
+      "fi": "Jyrkempi P-suora kohtaa 60 km:n tason hetkellä 10 s, S-suora hetkellä 20 s. Viive on 10 s. Aaltojen lähtöhetkiä ei siirretä, sillä ero syntyy etenemisen aikana.",
+      "en": "The steeper P line reaches 60 km at 10 s and the S line at 20 s. The delay is 10 s. Both lines start together because the delay develops during propagation."
+    },
+    "alt": {
+      "fi": "Molemmat suorat alkavat origosta. P saavuttaa 60 km kymmenessä sekunnissa, S kahdessakymmenessä.",
+      "en": "Both lines start at the origin. P reaches 60 km at ten seconds and S at twenty."
+    },
+    "asset": "assets/exam-lessons/fy5/wave-arrivals.svg",
+    "papers": [
+      "2021-k-6"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy5-boundaries",
+    "title": {
+      "fi": "Heijasta pulssi kiinteästä päästä",
+      "en": "Reflect a pulse at a fixed end"
+    },
+    "explanation": {
+      "fi": "Kiinteän pään poikkeama on koko ajan nolla. Kun saapuva pulssi pyrkii nostamaan päätä, heijastunut osuus tuottaa samassa kohdassa yhtä suuren vastakkaisen poikkeaman. Tästä seuraa heijastuneen pulssin merkin vaihtuminen.",
+      "en": "The displacement of a fixed endpoint must always be zero. As an incoming pulse tries to lift it, the reflected part supplies an equal downward displacement there. This boundary condition explains the inversion."
+    },
+    "prompt": {
+      "fi": "Symmetrinen ylöspäin suuntautuva pulssi liikkuu oikealle kohti kiinteää päätä. Piirrä tilanne ennen heijastumista ja sen jälkeen, kun pulssi on kokonaan irronnut päästä. Oleta häviötön naru.",
+      "en": "A symmetric upward pulse travels right along a lossless string towards a fixed end. Draw it before reflection and again once the reflected pulse has fully separated from the end."
+    },
+    "steps": [
+      {
+        "fi": "Piirrä molempiin kuviin sama tasapainoviiva ja päätepiste. Merkitse saapuvan pulssin etenemissuunta.",
+        "en": "Draw the same equilibrium line and fixed endpoint in both views. Mark the incoming propagation direction."
+      },
+      {
+        "fi": "Säilytä täysin heijastuneen pulssin leveys ja amplitudin itseisarvo. Vaihda poikkeaman merkki ja etenemisnuolen suunta.",
+        "en": "Keep the fully reflected pulse’s width and amplitude magnitude. Reverse the displacement sign and the propagation arrow."
+      }
+    ],
+    "answer": {
+      "fi": "Heijastunut pulssi on tasapainoviivan alapuolella ja etenee vasemmalle. Naru liikkuu poikittain, joten sen yksittäinen piste ei kulje pulssin mukana takaisin lähteelle.",
+      "en": "The reflected pulse lies below the equilibrium line and travels left. A point on the string moves transversely while the pulse travels back towards the source."
+    },
+    "alt": {
+      "fi": "Ensimmäisessä kuvassa pulssi on viivan yläpuolella ja etenee oikealle. Myöhemmässä kuvassa pulssi on viivan alapuolella ja etenee vasemmalle.",
+      "en": "First the pulse is above the line and moves right. Later it is below the line and moves left."
+    },
+    "asset": "assets/exam-lessons/fy5/fixed-end.svg",
+    "papers": [
+      "2025-s-5"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy5-standing",
+    "title": {
+      "fi": "Piirrä ilmapatsaan värähtelymuoto",
+      "en": "Sketch an air-column mode"
+    },
+    "explanation": {
+      "fi": "Ilma pääsee värähtelemään avoimessa päässä, joten hiukkasten pitkittäisen poikkeaman kupu sijaitsee ideaaliputkessa aukolla. Jäykkä suljettu pää pakottaa poikkeaman nollaan. Painevaihtelun kuvut ja solmut vaihtavat näissä kohdissa paikkaa.",
+      "en": "Air can move at an open end, making it a displacement antinode in an ideal pipe. A rigid closed end forces the displacement to zero. The pressure variation has its nodes and antinodes at the opposite locations."
+    },
+    "prompt": {
+      "fi": "Piirrä kahden yhtä pitkän putken perusvärähtelymuoto hiukkasten poikkeamalle. Putki 1 on molemmista päistä avoin. Putki 2 on vasemmalta suljettu ja oikealta avoin. Kumman perustaajuus on suurempi?",
+      "en": "Sketch the fundamental particle-displacement mode for two equal-length pipes. Pipe 1 is open at both ends. Pipe 2 is closed at the left and open at the right. Which has the higher fundamental frequency?"
+    },
+    "steps": [
+      {
+        "fi": "Merkitse avoimiin päihin poikkeaman kuvut ja suljettuun päähän solmu. Piirrä lyhin sileä värähtelymuoto, joka toteuttaa nämä reunaehdot.",
+        "en": "Mark displacement antinodes at open ends and a node at the closed end. Draw the simplest smooth mode satisfying those conditions."
+      },
+      {
+        "fi": "Piirrä puolen jakson kuluttua vallitseva muoto katkoviivalla. Merkitse putken pituuteen mahtuva aallonpituuden osa.",
+        "en": "Draw the shape half a period later as a dashed line. Label the fraction of a wavelength that fits along the pipe."
+      }
+    ],
+    "answer": {
+      "fi": "Avoimen putken keskelle tulee solmu ja pituus on puoli aallonpituutta. Suljetussa–avoimessa putkessa pituus on neljännesaallonpituus. Samassa ilmassa avoimen putken perustaajuus on kaksinkertainen. Pystysuunta kuvassa esittää pitkittäisen poikkeaman arvoa.",
+      "en": "The open pipe has a central node and fits half a wavelength. The closed–open pipe fits a quarter wavelength. At the same sound speed the open pipe has twice the fundamental frequency. Vertical height on the graph represents the value of a longitudinal displacement."
+    },
+    "alt": {
+      "fi": "Avoimen putken käyrät leikkaavat keskellä. Toisessa putkessa käyrät leikkaavat vasemmassa suljetussa päässä ja saavuttavat ääriarvot oikealla.",
+      "en": "The two phases cross at the centre of the open pipe. In the second pipe they cross at the closed left end and reach extrema at the open right end."
+    },
+    "asset": "assets/exam-lessons/fy5/pipe-modes.svg",
+    "papers": [
+      "2021-s-6",
+      "2025-k-10"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy5-sound",
+    "title": {
+      "fi": "Piirrä kaikuluotauksen matka-aikakuva",
+      "en": "Sketch an echo’s position against time"
+    },
+    "explanation": {
+      "fi": "Kaiku kulkee ensin anturilta esteelle ja sitten takaisin. Sama äänennopeus näkyy paikan kuvaajassa yhtä jyrkkinä nousevana ja laskevana osuutena. Mitattu viive sisältää kumpaankin matkaan kuluvan ajan.",
+      "en": "An echo first travels from the sensor to the obstacle, then back again. With constant sound speed the two legs on a position–time graph have equal slope magnitudes and opposite signs. The measured delay includes both legs."
+    },
+    "prompt": {
+      "fi": "Lyhyt äänipulssi lähtee anturista ja sen kaiku palaa 6,0 ms myöhemmin. Äänen nopeus on 340 m/s. Piirrä pulssin paikka ajan funktiona ja määritä etäisyys seinään.",
+      "en": "A short sound pulse leaves a sensor and the echo returns 6.0 ms later. Sound speed is 340 m/s. Sketch the pulse position against time and determine the distance to the wall."
+    },
+    "steps": [
+      {
+        "fi": "Valitse anturin paikka nollaksi ja positiivinen suunta kohti seinää. Merkitse paluuhetki aika-akselille ja sijoita heijastus puoliväliin.",
+        "en": "Set the sensor position to zero and take the direction towards the wall as positive. Mark the return time and put the reflection halfway along the time axis."
+      },
+      {
+        "fi": "Yhdistä pisteet kahdella suoralla. Laske seinän paikka menomatkan ajasta sekunteina.",
+        "en": "Join the points with two straight lines. Use the outbound time in seconds to calculate the wall position."
+      }
+    ],
+    "answer": {
+      "fi": "Heijastus tapahtuu hetkellä 3,0 ms. Seinä on 340 m/s · 0,0030 s ≈ 1,0 m:n etäisyydellä. Paluuhetkellä pulssin paikka on nolla, vaikka sen kulkema kokonaismatka on noin 2,0 m.",
+      "en": "Reflection occurs at 3.0 ms. The wall is about 340 m/s × 0.0030 s ≈ 1.0 m away. The final position is zero, although the pulse has travelled about 2.0 m altogether."
+    },
+    "alt": {
+      "fi": "Kolmion muotoinen paikan kuvaaja lähtee nollasta, saavuttaa seinän hetkellä 3 ms ja palaa nollaan hetkellä 6 ms.",
+      "en": "The triangular position graph starts at zero, reaches the wall at 3 ms and returns to zero at 6 ms."
+    },
+    "asset": "assets/exam-lessons/fy5/echo.svg",
+    "papers": [
+      "2020-s-9"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy6-field",
+    "asset": "assets/exam-lessons/fy6/drop-forces.svg",
+    "title": {
+      "fi": "Mikä levyistä on positiivinen?",
+      "en": "Which plate is positive?"
+    },
+    "explanation": {
+      "fi": "Sähkökenttä määräytyy levyjen varauksista. Kun pisaran varaus on negatiivinen, siihen kohdistuva sähköinen voima osoittaa kenttää vastaan. Paikallaan leijuva pisara antaa näin tietoa levyjen napaisuudesta.",
+      "en": "The plate charges determine the field. A negative drop experiences an electric force opposite to the field. Observing that it hovers lets you infer the plate polarities."
+    },
+    "prompt": {
+      "fi": "Negatiivinen öljypisara leijuu paikallaan levyjen välissä. Jätä noste huomiotta. Piirrä pisaran voimakuvio, kenttä ja levyjen etumerkit.",
+      "en": "A negative oil drop hovers between horizontal plates. Neglect buoyancy. Draw its free-body diagram, the field and the signs on the plates."
+    },
+    "steps": [
+      {
+        "fi": "Merkitse paino G alas ja yhtä pitkä sähköinen voima Fₛ ylös.",
+        "en": "Draw the weight G down and an equally long electric force Fₛ up."
+      },
+      {
+        "fi": "Piirrä kenttänuoli pisaran viereen alas. Kenttä kulkee positiiviselta levyltä negatiiviselle.",
+        "en": "Draw the field arrow beside the drop pointing down. The field runs from the positive plate to the negative plate."
+      }
+    ],
+    "answer": {
+      "fi": "Ylälevy on positiivinen. Jos jännite pienenee ja levyväli pysyy ennallaan, sähköinen voima heikkenee ja pisara alkaa kiihtyä alas.",
+      "en": "The upper plate is positive. If the voltage falls at fixed plate spacing, the electric force weakens and the drop starts accelerating downwards."
+    },
+    "alt": {
+      "fi": "Pystysuora kenttä osoittaa ylhäältä alas. Pisaran Fₛ osoittaa ylös ja G alas. Voimanuolet ovat yhtä pitkät.",
+      "en": "The field points downwards. Equal-length arrows on the drop show Fₛ upwards and G downwards."
+    },
+    "papers": [
+      "2024-s-6",
+      "2024-k-6"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy6-materials",
+    "asset": "assets/exam-lessons/fy6/wall-forces.svg",
+    "title": {
+      "fi": "Mikä pitää ilmapallon seinällä?",
+      "en": "What holds a balloon against a wall?"
+    },
+    "explanation": {
+      "fi": "Negatiivisesti varattu ilmapallo polaroi neutraalin seinän. Seinän lähimpänä palloa oleva puoli saa paikallisesti positiivisen sidotun varauksen. Sähköinen vetovoima painaa palloa seinää vasten, jolloin lepokitka voi kannatella sitä.",
+      "en": "A negatively charged balloon polarises a neutral wall. Positive bound charge appears locally on the nearer surface. Electrical attraction presses the balloon against the wall, allowing static friction to support it."
+    },
+    "prompt": {
+      "fi": "Seinä on pallon vasemmalla puolella. Pallo pysyy levossa. Piirrä kaikki neljä palloon kohdistuvaa voimaa ja ennusta, mitä tapahtuu varauksen vähitellen purkautuessa.",
+      "en": "The wall is to the left of a balloon at rest. Draw the four forces on the balloon and predict what happens as its charge leaks away."
+    },
+    "steps": [
+      {
+        "fi": "Piirrä seinää kohti sähköinen vetovoima Fₛ. Seinän tukivoima N osoittaa oikealle. Vaakasuunnassa voimat ovat yhtä suuret.",
+        "en": "Draw the electrical attraction Fₛ towards the wall. Its normal force N points right. The horizontal forces balance."
+      },
+      {
+        "fi": "Piirrä paino G alas ja lepokitka Fμ ylös. Merkitse nuolet yhtä pitkiksi pystysuunnassa.",
+        "en": "Draw the weight G down and static friction Fμ up. Make the two vertical arrows equal in length."
+      }
+    ],
+    "answer": {
+      "fi": "Varauksen purkautuessa vetovoima ja tukivoima pienenevät. Lepokitka voi aluksi yhä tasapainottaa painon. Pallo lähtee liukumaan vasta, kun suurin mahdollinen lepokitka alittaa painon.",
+      "en": "As charge leaks away, attraction and the normal force fall. Static friction can initially still balance the weight. Sliding starts when the maximum available static friction falls below the weight."
+    },
+    "alt": {
+      "fi": "Seinä vasemmalla. Fₛ vasemmalle, N oikealle, lepokitka ylös ja paino alas. Kummankin vastakkaisen nuoliparin pituudet ovat samat.",
+      "en": "Wall on the left. Fₛ points left, N right, friction up and weight down. Each pair of opposite arrows has equal lengths."
+    },
+    "papers": [
+      "2021-s-4"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy6-kirchhoff",
+    "asset": "assets/exam-lessons/fy6/potential-loop.svg",
+    "title": {
+      "fi": "Piirrä potentiaali kierroksen aikana",
+      "en": "Trace potential around a loop"
+    },
+    "explanation": {
+      "fi": "Johdinta pitkin voi seurata, missä piirissä energiaa siirtyy yksikkövarausta kohti. Valittu nollataso määrää pystyakselin lukemat. Jännitelähteen napojen ja komponenttien päiden väliset erot säilyvät samoina, vaikka nollatasoa vaihdetaan.",
+      "en": "Following a circuit shows where energy is transferred per unit charge. The chosen reference fixes the potential values on the vertical axis. Choosing another reference leaves the differences across each component unchanged."
+    },
+    "prompt": {
+      "fi": "Ideaaliseen 6 V:n lähteeseen on kytketty sarjaan R₁ = 20 Ω ja R₂ = 10 Ω. Lähde miinusnavalta (0 V), kulje lähteen läpi plusnavalle ja vastusten läpi takaisin. Piirrä potentiaalit solmuissa.",
+      "en": "A 6 V ideal source drives two series resistors, R₁ = 20 Ω and R₂ = 10 Ω. Starting at the negative terminal (0 V), go through the source to its positive terminal, then through both resistors in order. Sketch the node potentials."
+    },
+    "steps": [
+      {
+        "fi": "Piirrä 6 V:n nousu lähteen kohdalle ja vaakasuora osuus jokaiselle ihanteelliselle johtimelle.",
+        "en": "Draw a 6 V rise at the source and a horizontal segment for each ideal wire."
+      },
+      {
+        "fi": "Laske yhteinen virta ja käytä jännitehäviöiden suhdetta 2 : 1. Vaakasuunnassa luetaan kulkureittiä, ei aikaa. Askel osoittaa komponentin napojen välisen eron.",
+        "en": "Calculate the common current and use the voltage-drop ratio of 2 to 1. The horizontal direction follows the route around the loop. A step shows the difference between a component’s terminals."
+      }
+    ],
+    "answer": {
+      "fi": "Virta on 0,20 A. Potentiaalit ovat 0 V, 6 V, 2 V ja 0 V. Suljetulla kierroksella muutokset +6 V, −4 V ja −2 V summautuvat nollaksi.",
+      "en": "The current is 0.20 A. The node potentials are 0 V, 6 V, 2 V and 0 V. Around the closed loop the changes +6 V, −4 V and −2 V sum to zero."
+    },
+    "alt": {
+      "fi": "Porrasdiagrammi nousee lähteen kohdalla 0 voltista 6 volttiin. R₁ laskee potentiaalin 2 volttiin ja R₂ nollaan.",
+      "en": "The step diagram rises from 0 to 6 V across the source. R₁ takes the potential down to 2 V and R₂ to zero."
+    },
+    "papers": [
+      "2023-s-4",
+      "2021-k-4"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy6-networks",
+    "asset": "assets/exam-lessons/fy6/bridge-nodes.svg",
+    "title": {
+      "fi": "Tasapainoinen silta kahtena jännitteenjakajana",
+      "en": "Redraw a balanced bridge as two voltage dividers"
+    },
+    "explanation": {
+      "fi": "Tasapainossa sillan poikki kytketty mittari näyttää nollaa. Kun mittarin resistanssi on äärellinen ja virta nolla, sen päiden potentiaaliero on nolla. Voit siksi tarkastella vasenta ja oikeaa haaraa erillisinä jännitteenjakajina.",
+      "en": "At balance the meter across the bridge reads zero. Zero current through a meter of finite resistance means its ends are at the same potential. You can then treat the left and right branches as separate voltage dividers."
+    },
+    "prompt": {
+      "fi": "Piirrä kaksi rinnakkaista haaraa 6 V:n ja 0 V:n solmujen väliin. Vasemmalla ovat ylhäältä alas 2 kΩ ja 1 kΩ, oikealla 6 kΩ ja tuntematon Rₓ. Yhdistä haarojen keskipisteet B ja D virtamittarilla. Mitä sen nollalukemasta voi päätellä?",
+      "en": "Draw two branches in parallel between 6 V and 0 V. From top to bottom the left branch contains 2 kΩ and 1 kΩ, the right branch 6 kΩ and an unknown Rₓ. Join their midpoints B and D with an ammeter. What does its zero reading tell you?"
+    },
+    "steps": [
+      {
+        "fi": "Merkitse yhteiset ylä- ja alasolmut. Vastusten järjestys määrää, minkä vastuksen yli keskipisteen ja nollatason välinen jännite on.",
+        "en": "Mark the common top and bottom nodes. Resistor order determines which resistor lies between a midpoint and the reference node."
+      },
+      {
+        "fi": "Laske vasemman haaran virta ja pisteen B potentiaali. Kirjoita pisteeseen D sama potentiaali ja päättele oikean haaran jännitehäviöt.",
+        "en": "Find the left-branch current and potential at B. Write the same potential at D and infer the right-branch voltage drops."
+      }
+    ],
+    "answer": {
+      "fi": "Vasemman haaran virta on 2 mA, joten B ja D ovat potentiaalissa 2 V. Oikean ylävastuksen yli on 4 V. Oikean alavastuksen yli on puolet tästä, ja haaran virta on sama sen molemmissa vastuksissa. Siksi Rₓ = 3 kΩ.",
+      "en": "The left branch carries 2 mA, so B and D are at 2 V. The upper right resistor drops 4 V. The lower right resistor drops half as much at the same branch current, so Rₓ = 3 kΩ."
+    },
+    "alt": {
+      "fi": "Kaksi jännitteenjakajaa samoissa solmuissa. Virtamittari yhdistää pisteet B ja D vastusparien puolivälissä.",
+      "en": "Two dividers share the supply nodes. An ammeter connects B and D in the middle of the resistor pairs."
+    },
+    "papers": [
+      "2021-k-4"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy6-discharge",
+    "asset": "assets/exam-lessons/fy6/capacitor-switches.svg",
+    "title": {
+      "fi": "Piirrä lataus- ja purkausreitti",
+      "en": "Draw the charging and discharge paths"
+    },
+    "explanation": {
+      "fi": "Sama vastus voi rajoittaa virtaa molemmissa vaiheissa. Latauksessa se yhdistää lähteen kondensaattoriin. Purkauksessa vastus muodostaa suljetun reitin kondensaattorin levyjen välille, kun lähteen plusnapa on irrotettu piiristä.",
+      "en": "One resistor can limit current in both phases. During charging it connects the source to the capacitor. During discharge it closes a path between the capacitor plates while the positive supply terminal is disconnected."
+    },
+    "prompt": {
+      "fi": "Suunnittele paperilla kahdella kytkimellä, yhdellä vastuksella ja paristolla piiri, jolla voit ensin ladata kondensaattorin ja sitten purkaa sen saman vastuksen kautta. Lisää jatkuvasti kytketty jännitemittari.",
+      "en": "On paper, design a two-switch circuit with one resistor and a cell. It must charge a capacitor and then discharge it through the same resistor. Include a voltmeter that stays connected throughout."
+    },
+    "steps": [
+      {
+        "fi": "Kytke mittari kondensaattorin rinnalle. Yhdistä alalevy ja lähteen miinusnapa yhteiseen paluujohtimeen.",
+        "en": "Put the meter across the capacitor. Connect the lower plate and the negative terminal to a common return wire."
+      },
+      {
+        "fi": "Yhdistä vastuksen lähteenpuoleinen pää S₁:n kautta plusnapaan tai S₂:n kautta paluujohtimeen. Piirrä lataustila ja osoita erikseen purkuvirran suunta vastuksessa.",
+        "en": "Connect the supply end of the resistor either to the positive terminal through S₁ or to the return wire through S₂. Draw the charging state and separately indicate the direction through the resistor during discharge."
+      }
+    ],
+    "answer": {
+      "fi": "Kuvassa S₁ on kiinni ja S₂ auki. Latausvirta kulkee vastuksessa oikealle. Avaa ensin S₁ ja sulje sitten S₂. Nyt ylälevy purkautuu vastuksen läpi vasemmalle. Molempien kytkinten sulkeminen yhdistäisi lähteen navat suoraan mallin johtimilla.",
+      "en": "The drawing shows S₁ closed and S₂ open. Charging current goes right through the resistor. Open S₁ before closing S₂. The upper plate now discharges through the resistor to the left. Closing both switches would directly join the source terminals in this model."
+    },
+    "alt": {
+      "fi": "Kondensaattori ja jännitemittari rinnan. Vastuksen vasen pää voidaan kytkeä S₁:llä lähteen plusnapaan tai S₂:lla paluujohtimeen.",
+      "en": "The capacitor and voltmeter are in parallel. S₁ connects the left end of the resistor to the positive supply terminal. S₂ connects that end to the return instead."
+    },
+    "papers": [
+      "2023-k-4"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy6-diode",
+    "asset": "assets/exam-lessons/fy6/diode-voltmeter.svg",
+    "title": {
+      "fi": "Mittaa diodin ominaiskäyrä yhdellä mittarilla",
+      "en": "Design a diode measurement with one meter"
+    },
+    "explanation": {
+      "fi": "Sarjassa olevan tunnetun vastuksen jännitehäviö antaa piirin virran. Samalla lähteen asetuksella tarvitaan lisäksi diodin oma napajännite, jotta saadaan yksi piste diodin ominaiskäyrälle.",
+      "en": "The voltage drop across a known series resistor gives the current. You also need the voltage across the diode at that same supply setting to obtain a point on its characteristic."
+    },
+    "prompt": {
+      "fi": "Piirrä paperille säädettävä tasajännitelähde, 220 Ω:n vastus ja diodi sarjaan. Merkitse kolme pistettä, joiden välillä voit mitata yhdellä jännitemittarilla vuorotellen vastuksen ja diodin jännitteen.",
+      "en": "On paper, draw an adjustable DC source, a 220 Ω resistor and a diode in series. Label three points that let you use one voltmeter to read the resistor and diode voltages in turn."
+    },
+    "steps": [
+      {
+        "fi": "Merkitse A ennen vastusta, B vastuksen ja diodin väliin ja C diodin jälkeen. Diodin symbolin poikkiviiva merkitsee katodia.",
+        "en": "Mark A before the resistor, B between resistor and diode, and C after the diode. The bar on the diode symbol marks its cathode."
+      },
+      {
+        "fi": "Merkitse mittarin plusjohto ensin pisteeseen A ja miinusjohto pisteeseen B. Toinen mittaus tehdään pisteparista B (+) ja C (−) samassa toimintapisteessä. Oleta jännitemittarin kuormitus merkityksettömäksi.",
+        "en": "For the first reading mark the positive lead at A and negative lead at B. Take the second reading from B to C at the same operating point. Assume negligible voltmeter loading."
+      }
+    ],
+    "answer": {
+      "fi": "Jos U_AB = 2,20 V ja U_BC = 0,65 V, virta on 2,20 V / 220 Ω = 10 mA. Merkitse I(U)-kuvaajaan piste (0,65 V, 10 mA). Lähteen jännitteeseen sisältyy myös vastuksen 2,20 V:n jännitehäviö.",
+      "en": "If U_AB = 2.20 V and U_BC = 0.65 V, the current is 2.20 V / 220 Ω = 10 mA. Plot the point (0.65 V, 10 mA) on the diode’s I(U) graph. The supply voltage also includes the 2.20 V resistor drop."
+    },
+    "alt": {
+      "fi": "Sarjapiirissä A ja B ovat vastuksen eri päissä, B ja C diodin eri päissä. Mittarin vaihtoehtoiset mittausparit ovat A–B ja B–C.",
+      "en": "A and B span the resistor. B and C span the diode. The two alternative probe pairs are A–B and B–C."
+    },
+    "papers": [
+      "2022-s-9",
+      "2026-k-6"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy6-batteries",
+    "asset": "assets/exam-lessons/fy6/charge-slope.svg",
+    "title": {
+      "fi": "Piirrä varaus ja rajaa vakiovirran alue",
+      "en": "Plot charge and select the constant-current interval"
+    },
+    "explanation": {
+      "fi": "Kun varaus kasvaa tasaisesti, varaus–aika-kuvaajan kulmakerroin on latausvirta. Jos käyrä loivenee lopussa, koko aineistoon sovitettu suora sekoittaa eri latausvaiheet.",
+      "en": "When charge increases at a steady rate, the slope of a charge–time plot gives the charging current. If the graph flattens near the end, a fit to all points mixes different stages of charging."
+    },
+    "prompt": {
+      "fi": "Akun nimelliskapasiteetti on 1 000 mAh. Varaustasot 0, 10, 20, 30, 40, 50 ja 60 minuutin kohdalla ovat 10, 25, 45, 65, 85, 95 ja 100 %. Piirrä varaus ajan funktiona ja määritä tasaisen latausvaiheen virta.",
+      "en": "A battery has a rated capacity of 1,000 mAh. At 0, 10, 20, 30, 40, 50 and 60 minutes, its charge levels are 10, 25, 45, 65, 85, 95 and 100%. Plot charge against time and determine the current during steady charging."
+    },
+    "steps": [
+      {
+        "fi": "Muunna prosenttiosuudet varauksiksi. Esimerkiksi 25 % vastaa 250 mAh. Merkitse havaintopisteet, suureet ja yksiköt.",
+        "en": "Convert each percentage into charge. For instance, 25% corresponds to 250 mAh. Mark individual observations and label both axes with quantities and units."
+      },
+      {
+        "fi": "Etsi peräkkäiset saman suuruiset varausmuutokset yhtä pitkissä ajoissa. Sovita suora tälle alueelle ja muuta sen aikaväli tunneiksi.",
+        "en": "Look for consecutive equal charge increments over equal times. Fit a line over this interval and express its time span in hours."
+      }
+    ],
+    "answer": {
+      "fi": "Välillä 10–40 min varaus kasvaa 250 mAh:sta 850 mAh:iin. Kulmakerroin on 600 mAh / 0,50 h = 1 200 mA = 1,2 A. Myöhemmät pisteet osoittavat pienempää latausvirtaa.",
+      "en": "From 10 to 40 min the charge rises from 250 to 850 mAh. The slope is 600 mAh / 0.50 h = 1,200 mA = 1.2 A. Later points show a smaller charging current."
+    },
+    "alt": {
+      "fi": "Seitsemän mittauspistettä. Suora yhdistää 10–40 minuutin lineaarisen osuuden. Viimeiset pisteet jäävät tämän suoran jatkeen alapuolelle.",
+      "en": "Seven measurements. A fitted straight line covers the linear interval from 10 to 40 minutes. The final points fall below its extrapolation."
+    },
+    "papers": [
+      "2025-k-2"
+    ],
+    "drawing": true
+  },
+  {
+    "lesson": "fy7-wire-field",
+    "title": {
+      "fi": "Kahden johtimen kenttä samassa pisteessä",
+      "en": "Two wires, one observation point"
+    },
+    "explanation": {
+      "fi": "Kummankin johtimen ympärillä kenttäviivat kiertävät ympyröinä. Piirrä kummankin ympyrän tangentti samaan havaintopisteeseen. Kun johtimissa kulkee yhtä suuri virta vastakkaisiin suuntiin, kentät vahvistavat toisiaan johtimien välissä. Johdinparin ulkopuolella suunnat ovat vastakkaiset, ja lähempi johdin ratkaisee kokonaiskentän suunnan.",
+      "en": "Each straight wire produces circular field lines. At the observation point draw a tangent to the circle around each wire. When equal currents run in opposite directions, their fields reinforce between the wires. Outside the pair the fields oppose each other, and the nearer wire determines the direction of the net field."
+    },
+    "prompt": {
+      "fi": "Pitkät, yhdensuuntaiset johtimet ovat 4,0 cm:n päässä toisistaan ilmassa. Vasen johdin A kuljettaa 3,0 A paperista ulospäin, oikea johdin B saman virran paperiin. Piste P on 2,0 cm oikealle B:stä samalla vaakasuoralla. Piirrä kenttien suunnat ja laske kokonaiskenttä pisteessä P.",
+      "en": "Two long parallel wires in air are 4.0 cm apart. The left wire A carries 3.0 A out of the page. The right wire B carries 3.0 A into the page. Point P lies on the same horizontal line, 2.0 cm to the right of B. Sketch both field directions and find the net field at P."
+    },
+    "steps": [
+      {
+        "fi": "Merkitse A pisteellä ja B ristillä. A:sta P:hen on 6,0 cm, B:stä P:hen 2,0 cm.",
+        "en": "Mark A with a dot and B with a cross. P is 6.0 cm from A and 2.0 cm from B."
+      },
+      {
+        "fi": "Käytä oikean käden sääntöä kummallekin johtimelle. P:ssä A:n kenttä osoittaa ylös ja B:n alas. Piirrä B:n nuoli kolminkertaiseksi, sillä sen etäisyys on kolmasosa A:n etäisyydestä.",
+        "en": "Use the right-hand grip for each wire. At P the field from A points up and that from B points down. Draw B’s arrow three times as long because its distance is one third as large."
+      },
+      {
+        "fi": "Muuta etäisyydet metreiksi. Kaava B = μ₀I/(2πr) antaa A:lle 10 µT ja B:lle 30 µT. Laske kenttien pystysuuntaiset komponentit etumerkkeineen yhteen.",
+        "en": "Convert the distances to metres. B = μ₀I/(2πr) gives 10 µT from A and 30 µT from B. Add their signed vertical components."
+      }
+    ],
+    "answer": {
+      "fi": "Kokonaiskenttä on 20 µT alaspäin. Etäisyys r mitataan aina sen johtimen keskilinjasta, jonka kenttää lasket.",
+      "en": "The net field is 20 µT downwards. Each distance r is measured from the axis of the wire that produces that contribution."
+    },
+    "papers": [
+      "2026-s-7"
+    ],
+    "asset": "assets/exam-lessons/fy7/wire-pair.svg",
+    "alt": {
+      "fi": "Johtimissa A ja B on vastakkaiset virrat. P on B:n oikealla puolella. P:stä ylöspäin suuntautuva kenttä on 10 µT ja alaspäin suuntautuva 30 µT.",
+      "en": "A and B carry opposite currents. P is to the right of B. At P the upward field is 10 µT and the downward field is 30 µT."
+    },
+    "drawing": false
+  },
+  {
+    "lesson": "fy7-faraday",
+    "title": {
+      "fi": "Mitä virtapulssin pinta-ala kertoo?",
+      "en": "What does the area of a current pulse tell you?"
+    },
+    "explanation": {
+      "fi": "Käämin läpi putoava magneetti synnyttää kaksihuippuisen virtasignaalin. Kun vuo ensin kasvaa ja sitten vähenee, virran suunta vaihtuu. Virran hetkellinen arvo riippuu vuon muutosnopeudesta. Pulssin etumerkillinen pinta-ala taas kertoo, kuinka suuri varaus kulkee johtimen poikkileikkauksen läpi kyseiseen suuntaan. Jos resistanssi on vakio ja itseinduktio voidaan sivuuttaa, pinta-ala on verrannollinen vuon kokonaismuutokseen.",
+      "en": "A magnet falling through a coil produces two current pulses. As the flux first grows and then diminishes, current reverses. Instantaneous current depends on how quickly flux changes. The signed area of a pulse tells you the charge crossing a section of wire in that direction. For constant resistance and negligible self-inductance this area is proportional to the total flux change."
+    },
+    "prompt": {
+      "fi": "Mallinna ensimmäinen virtapulssi kolmioksi, jonka huippu on +18 mA ja kesto 0,12 s. Toisen kolmion huippu on −36 mA ja kesto 0,060 s. Kuinka suuri varaus kulkee kumpaankin suuntaan? Mikä on nettovaraus koko tapahtuman aikana?",
+      "en": "Model the first pulse as a triangle with a peak of +18 mA and a duration of 0.12 s. The second triangle peaks at −36 mA and lasts 0.060 s. How much charge crosses in each direction? What is the net charge transferred over the whole event?"
+    },
+    "steps": [
+      {
+        "fi": "Piirrä aika vaaka-akselille ja virta pystyakselille. Piirrä toinen kolmio aika-akselin alapuolelle ja pidä molemmissa sama asteikko.",
+        "en": "Put time on the horizontal axis and current on the vertical axis. Draw the second triangle below the time axis, using the same scales for both."
+      },
+      {
+        "fi": "Kerro kunkin kolmion kanta sen etumerkillisellä korkeudella ja jaa kahdella. Yksikkö mA·s on sama kuin mC.",
+        "en": "Multiply the base of each triangle by its signed height and divide by two. The unit mA·s is equivalent to mC."
+      }
+    ],
+    "answer": {
+      "fi": "Pulssien varaukset ovat noin +1,1 mC ja −1,1 mC. Mallissa nettovaraus on nolla. Virtaa kulki molempiin suuntiin, ja vastuksessa vapautui kummankin pulssin aikana lämpöä.",
+      "en": "The signed charges are about +1.1 mC and −1.1 mC. The model gives zero net charge transfer. Current flowed in both directions, and the resistor dissipated energy during both pulses."
+    },
+    "papers": [
+      "2020-k-7",
+      "2022-s-6"
+    ],
+    "drawing": false
+  },
+  {
+    "lesson": "fy7-charged-motion",
+    "title": {
+      "fi": "Kumpaan suuntaan hiukkanen ylitti kalvon?",
+      "en": "Which way did the particle cross the foil?"
+    },
+    "explanation": {
+      "fi": "Tasaisessa magneettikentässä ympyräradan säde mittaa liikemäärää, kun varauksen itseisarvo on tiedossa ja nopeus on kohtisuorassa kenttää vastaan. Kalvossa energiaa voi siirtyä aineeseen. Jos hiukkaslaji ja varaus säilyvät, tiukempi kaari kalvon toisella puolella kertoo pienemmästä liikemäärästä. Päättele ensin kulkusuunta energiasta. Sen jälkeen voit ratkaista varauksen merkin radan kaareutumisesta.",
+      "en": "In a uniform magnetic field the radius of a circular track reveals momentum when the charge magnitude is known and velocity is perpendicular to the field. A foil can take energy from the particle. For an unchanged particle species and charge, the tighter arc on one side indicates lower momentum. Use energy loss to infer the direction of travel first. Then use the sense of curvature to identify the sign of charge."
+    },
+    "prompt": {
+      "fi": "Kuvassa rata kohtaa ohuen kalvon. Vasemmalla kaaren säde on 6,0 cm ja oikealla 3,0 cm. Hiukkanen menettää energiaa ainoastaan kalvossa, ja sen liike on epärelativistista. Kulkusuunnassa nopeus osoittaa heti kalvon jälkeen oikealle ja rata kaartuu ylöspäin. Kenttä osoittaa paperiin. Kuinka suuri osuus alkuperäisestä liike-energiasta jää jäljelle? Mikä on varauksen merkki?",
+      "en": "A thin foil separates track arcs with radii of 6.0 cm on the left and 3.0 cm on the right. The particle is nonrelativistic and loses energy only in the foil. Immediately after crossing, its velocity points right and its track bends upwards. The field points into the page. What fraction of the initial kinetic energy remains? What is the sign of its charge?"
+    },
+    "steps": [
+      {
+        "fi": "Hiukkanen kulkee suuremman säteen puolelta pienemmän säteen puolelle eli vasemmalta oikealle. Sama massa, varaus ja kenttä antavat nopeuksien suhteeksi säteiden suhteen 3,0/6,0.",
+        "en": "The particle travels from the larger radius to the smaller, from left to right. For unchanged mass, charge and field, the speed ratio equals the radius ratio, 3.0/6.0."
+      },
+      {
+        "fi": "Liike-energia riippuu nopeuden neliöstä. Piirrä voima kalvon jälkeisen kaaren keskipistettä kohti eli ylöspäin. Vertaa suuntaa positiivisen varauksen oikean käden sääntöön.",
+        "en": "Kinetic energy scales with the square of speed. Draw the force towards the centre of the outgoing arc, upwards. Compare this direction with the right-hand rule for a positive charge."
+      }
+    ],
+    "answer": {
+      "fi": "Jäljelle jää (3,0/6,0)² = 0,25 eli 25 %. Varaus on positiivinen. Nopeus oikealle ja kenttä paperiin antavat positiiviselle varaukselle voiman ylöspäin.",
+      "en": "The remaining fraction is (3.0/6.0)² = 0.25, or 25%. The charge is positive. Rightward velocity and a field into the page give an upward force on a positive charge."
+    },
+    "papers": [
+      "2022-k-7",
+      "2023-s-7"
+    ],
+    "asset": "assets/exam-lessons/fy7/foil-track.svg",
+    "alt": {
+      "fi": "Ohuen pystysuoran kalvon vasemmalla puolella radan säde on 6 cm ja oikealla 3 cm. Ylityskohdassa nopeus osoittaa oikealle ja rata kaartuu ylöspäin. Ristit kuvaavat paperiin suuntautuvaa kenttää.",
+      "en": "A thin vertical foil separates a left track of radius 6 cm from a right track of radius 3 cm. At the crossing the velocity points right and the track bends up. The cross represents the field pointing into the page."
+    },
+    "drawing": false
+  },
+  {
+    "lesson": "fy7-interference",
+    "title": {
+      "fi": "Laske vaihekäännökset kalvon molemmilla pinnoilla",
+      "en": "Count phase reversals at both film surfaces"
+    },
+    "explanation": {
+      "fi": "Ohuen kalvon yläpinnasta heijastunut aalto kohtaa alapinnasta palanneen aallon. Jälkimmäinen kulkee kalvossa kahdesti sen paksuuden verran kohtisuorassa tulossa. Lisäksi heijastus optisesti tiheämpään aineeseen rajautuvalta pinnalta kääntää sähkökentän vaiheen puoli jaksoa. Laske kummallekin heijastukselle tämä lisä erikseen. Kahden vaihekäännöksen keskinäinen vaihe-ero on nolla.",
+      "en": "The wave reflected from the top of a thin film meets a wave returning from the lower surface. At normal incidence the second wave travels twice the film thickness inside the film. A reflection at a boundary with a higher refractive index also shifts the electric field phase by half a cycle. Count that shift separately for each reflection. When both waves undergo the shift, their relative reflection phase is zero."
+    },
+    "prompt": {
+      "fi": "Ilmassa olevan läpinäkyvän kalvon taitekerroin on 1,50 ja sen alla olevan lasin 1,60. Valon aallonpituus ilmassa on 600 nm ja tulo on kohtisuora. Etsi pienin positiivinen paksuus, jolla heijastukset vahvistavat toisiaan. Mitä paksuudelle tapahtuu, jos lasi korvataan ilmaraolla?",
+      "en": "A transparent film of index 1.50 lies on glass of index 1.60, with air above. Light of wavelength 600 nm in air is normally incident. Find the smallest positive film thickness giving constructive reflection. How does the result change if an air gap replaces the glass?"
+    },
+    "steps": [
+      {
+        "fi": "Aallonpituus kalvossa on 600 nm / 1,50 = 400 nm. Ilmasta kalvoon ja kalvosta lasiin heijastuttaessa molemmilla pinnoilla tapahtuu vaihekäännös.",
+        "en": "The wavelength in the film is 600 nm / 1.50 = 400 nm. Reflection on the air–film and film–glass boundaries produces a phase reversal at each surface."
+      },
+      {
+        "fi": "Lasin kanssa ensimmäinen positiivinen maksimi syntyy, kun edestakainen matka vastaa yhtä aallonpituutta kalvossa. Ilmaraon kanssa vain yläpinnan heijastus kääntää vaiheen. Silloin puoli aallonpituutta edestakaista matkaa tuo aallot samaan vaiheeseen.",
+        "en": "With glass beneath, the first positive maximum occurs when the round trip spans one wavelength in the film. With air beneath, only the upper reflection reverses phase. A round trip of half a wavelength then brings the waves into phase."
+      }
+    ],
+    "answer": {
+      "fi": "Lasin kanssa paksuus on 400 nm / 2 = 200 nm. Ilmaraon kanssa se on 400 nm / 4 = 100 nm. Tulosta sovelletaan samaan aallonpituuteen ja kohtisuoraan tuloon.",
+      "en": "The thickness is 400 nm / 2 = 200 nm with glass, and 400 nm / 4 = 100 nm with the air gap. Both results use the same incident wavelength and normal incidence."
+    },
+    "papers": [
+      "2021-k-7",
+      "2022-s-10"
+    ],
+    "drawing": false
+  },
+  {
+    "lesson": "fy7-thermal-spectra",
+    "title": {
+      "fi": "Lue lämpöspektrin vaaka-akseli ennen huipun käyttöä",
+      "en": "Read the spectral axis before using the peak"
+    },
+    "explanation": {
+      "fi": "Satelliitin lämpöspektrin vaaka-akselina voi olla aaltoluku, joka ilmoittaa aaltojen määrän pituusyksikköä kohti. Kasvava aaltoluku vastaa lyhenevää aallonpituutta. Spektritiheys ilmoittaa säteilytehon valitun vaaka-akselin yksikköväliä kohti. Saman säteilyn huippu riippuu tästä esitystavasta. Aallonpituuden mukaan esitetyn spektrin Wienin laki edellyttää myös tällä tavoin esitettyä huippua.",
+      "en": "A satellite thermal spectrum may use wavenumber, the number of wavelengths per unit length, on its horizontal axis. Increasing wavenumber corresponds to decreasing wavelength. Spectral density gives radiant power per unit interval of the chosen axis. Even for the same radiation, the position of its peak depends on that choice. The wavelength form of Wien’s law requires the peak of the spectrum expressed per unit wavelength."
+    },
+    "prompt": {
+      "fi": "Kuvitteellisessa mittauksessa absorptiokaista kattaa aaltoluvut 500–800 cm⁻¹. Mitä aallonpituuksia kaista vastaa? Voiko tästä aaltolukuspektristä luetun huipun käänteisluvun sijoittaa suoraan yhtälöön λₘₐₓT = b?",
+      "en": "In an illustrative observation an absorption band spans wavenumbers of 500–800 cm⁻¹. What wavelength interval is this? Can the reciprocal of a peak read on this wavenumber spectrum be used directly in λₘₐₓT = b?"
+    },
+    "steps": [
+      {
+        "fi": "Ota kummankin rajakohdan käänteisluku. Tulos tulee senttimetreinä, koska aaltoluku on yksikössä cm⁻¹. Yksi senttimetri on 10 000 µm.",
+        "en": "Take the reciprocal at each end. The result is in centimetres because wavenumber is in cm⁻¹. One centimetre is 10,000 µm."
+      },
+      {
+        "fi": "Aallonpituus 1/(500 cm⁻¹) on 20 µm ja 1/(800 cm⁻¹) on 12,5 µm. Huippua tulkittaessa tarkista sekä vaaka-akseli että pystyakselin spektritiheyden yksikkö.",
+        "en": "The wavelength at 500 cm⁻¹ is 20 µm, and at 800 cm⁻¹ it is 12.5 µm. For a peak, inspect both the horizontal axis and the units of spectral density on the vertical axis."
+      }
+    ],
+    "answer": {
+      "fi": "Kaista vastaa väliä 12,5–20 µm. Aaltolukualueen rajat voi muuntaa suoraan. Lämpötilan määritykseen tarvitaan aaltolukuesitykselle sopiva huippulaki tai aallonpituusväliä kohti muunnettu spektritiheys ja sen huippu.",
+      "en": "The band spans 12.5–20 µm. Its endpoints convert directly. To determine temperature, use a peak law appropriate to wavenumber, or transform the spectral density to power per unit wavelength and locate its peak."
+    },
+    "papers": [
+      "2022-k-11"
+    ],
+    "drawing": false
+  },
+  {
+    "lesson": "fy8-photons",
+    "title": {
+      "fi": "Miksi kirkas punainen valo voi synnyttää suuremman virran?",
+      "en": "Why can red light produce a larger current?"
+    },
+    "explanation": {
+      "fi": "Aurinkokennon spektrivaste kertoo, kuinka paljon virtaa kenno tuottaa siihen osuvaa säteilytehoa kohti. Jos lyhennät aallonpituutta, yhden fotonin energia kasvaa. Samalla teholla fotoneja osuu kennoon silloin vähemmän sekunnissa. Kun fotoni voi synnyttää yhden kerätyn elektroni–aukko-parin, virta seuraa kerättyjen parien määrää sekunnissa. Riittävän pitkällä aallonpituudella yhden fotonin energia jää puolijohteen energia-aukon alapuolelle.",
+      "en": "The spectral response of a solar cell gives the current it produces per watt of incident light. Shortening the wavelength raises the energy of each photon. At fixed power, fewer photons then arrive each second. If each arriving photon produces one collected electron–hole pair, current follows the number of collected pairs per second. At sufficiently long wavelengths, the photon energy falls below the semiconductor band gap."
+    },
+    "prompt": {
+      "fi": "Kaksi saman tehoista yksiväristä valonsädettä osuu vuorotellen samaan kennoon. Aallonpituudet ovat 450 nm ja 675 nm. Kummassakin tapauksessa jokainen fotoni tuottaa yhden kerätyn parin. Kuinka virrat suhtautuvat toisiinsa? Mitä oletusta joutuisit tutkimaan oikealla kennolla?",
+      "en": "Two monochromatic beams of equal power illuminate the same cell in turn. Their wavelengths are 450 nm and 675 nm. Each incident photon produces one collected pair in both cases. Find the current ratio. Which assumption would need testing with a real cell?"
+    },
+    "steps": [
+      {
+        "fi": "Tarkastele samaa aikaa molemmissa mittauksissa. Kennoon tuleva energia on sama. Yhden fotonin energia on kääntäen verrannollinen aallonpituuteen.",
+        "en": "Compare equal time intervals. The incident energy is the same, while the energy of each photon is inversely proportional to wavelength."
+      },
+      {
+        "fi": "Jaa kokonaisenergia yhden fotonin energialla. Pidemmällä aallonpituudella fotoneja saapuu 675/450 kertaa niin paljon. Jokainen kerätty pari siirtää ulkoisessa piirissä yhden alkeisvarauksen verran varausta.",
+        "en": "Divide incident energy by energy per photon. The longer wavelength delivers 675/450 times as many photons. Each collected pair transfers one elementary charge through the external circuit."
+      }
+    ],
+    "answer": {
+      "fi": "675 nm:n säde tuottaa 1,50-kertaisen virran. Todellisessa kennossa heijastuminen, absorptio ja varauksenkuljettajien kerääminen voivat riippua aallonpituudesta. Siksi virtojen tarkka suhde vaatii mitatun spektrivasteen.",
+      "en": "The 675 nm beam produces 1.50 times the current. In a real cell, reflection, absorption and collection of carriers can vary with wavelength. The exact ratio then requires the measured spectral response."
+    },
+    "papers": [
+      "2021-k-11"
+    ],
+    "drawing": false
+  },
+  {
+    "lesson": "fy8-microscopy",
+    "title": {
+      "fi": "Minkä kulman diffraktiomittari näyttää?",
+      "en": "Which angle does a diffractometer report?"
+    },
+    "explanation": {
+      "fi": "Braggin ehdossa kulma θ mitataan tulevan säteen ja kidetason välistä. Jos laitteen vaaka-akseli esittää sirontakulmaa, nollakohta vastaa suoraan jatkuvaa sädettä ja akselin arvo on 2θ. Vierekkäisistä tasoista sironneiden aaltojen kulkumatkaero muodostuu kahdesta yhtä pitkästä osasta. Kumpikin osa on d sin θ. Vahvistuksessa niiden summa on kokonainen määrä aallonpituuksia.",
+      "en": "In Bragg’s condition, θ is the angle of the incoming beam to a crystal plane. An instrument plotting the scattering angle uses the straight-ahead beam as zero, so its axis reads 2θ. The path difference between waves scattered by neighbouring planes contains two equal contributions. Each is d sin θ. For constructive interference their sum is a whole number of wavelengths."
+    },
+    "prompt": {
+      "fi": "Diffraktiokuvion vaaka-akselilla lukee 2θ. Kaksi ensimmäisen kertaluvun huippua on kohdissa 30,0° ja 50,0°. Aallonpituus on 0,155 nm. Piirrä kidetaso, tuleva säde ja sironnut säde. Merkitse molemmat kulmat. Kumpi huippu vastaa pienempää tasoväliä, ja kuinka pieni väli on?",
+      "en": "The horizontal axis of a diffraction pattern is marked 2θ. Two first-order peaks occur at 30.0° and 50.0°, with wavelength 0.155 nm. Sketch a plane, an incoming beam and its scattered beam. Mark both angles. Which peak corresponds to smaller plane spacing, and what is the spacing?"
+    },
+    "steps": [
+      {
+        "fi": "Jatka tulevan säteen suuntaa katkoviivalla sirontakohdan läpi. Mittaa 2θ jatkeen ja sironneen säteen väliltä. Merkitse θ sironneen säteen ja kidetason väliin.",
+        "en": "Extend the incident direction through the scattering point with a dashed line. Mark 2θ between this line and the scattered beam. Mark θ between the scattered beam and the plane."
+      },
+      {
+        "fi": "Ensimmäisen kertaluvun ehdosta saadaan tasoväli jakamalla aallonpituus luvulla 2 sin θ. Suurempi θ antaa suuremman jakajan. Puolita huipun akselilukema ennen sinin laskemista.",
+        "en": "For first order, divide the wavelength by 2 sin θ to get the spacing. Larger θ gives a larger denominator. Halve the peak’s axis reading before taking the sine."
+      }
+    ],
+    "answer": {
+      "fi": "Huippu 50,0° vastaa pienempää tasoväliä. θ = 25,0°, joten d = 0,155 nm /(2 sin 25,0°) ≈ 0,183 nm. Vertailuksi 30,0°:n huippu antaa noin 0,299 nm. Molemmat huiput ovat samaa kertalukua, joten vertailu on mahdollinen.",
+      "en": "The 50.0° peak gives the smaller spacing. With θ = 25.0°, d = 0.155 nm /(2 sin 25.0°) ≈ 0.183 nm. The 30.0° peak gives about 0.299 nm. Comparing the angles this way works because both peaks have the same order."
+    },
+    "papers": [
+      "2024-k-11",
+      "2020-k-8"
+    ],
+    "asset": "assets/exam-lessons/fy8/bragg-angle.svg",
+    "alt": {
+      "fi": "Havainnekuva kahdesta kidetasosta ja tasovälistä d. Sironneen säteen ja kidetason välinen kulma on θ. Tulevan säteen katkoviivalla piirretyn jatkeen ja sironneen säteen välinen kulma on 2θ.",
+      "en": "Two schematic crystal planes are separated by d. The angle between the scattered ray and a plane is θ. The angle between the dashed continuation of the incident beam and the scattered ray is 2θ."
+    },
+    "drawing": false
+  },
+  {
+    "lesson": "fy8-decay-data",
+    "title": {
+      "fi": "Vertaa samoja isotooppisuhteita",
+      "en": "Compare like isotope ratios"
+    },
+    "explanation": {
+      "fi": "Massaspektrometri voi antaa radioaktiivisen ja pysyvän isotoopin lukumääräsuhteen. Vertailutaulukossa kumpikin isotooppi saatetaan puolestaan ilmoittaa osuutena kaikista atomeista. Muodosta aluksi samat suhteet. Kun eliön hiilenvaihto on päättynyt, pysyvän vertailuisotoopin lukumäärä säilyy suljetussa näytteessä. Tällöin radioaktiivisen ja pysyvän isotoopin suhde pienenee samassa suhteessa kuin radioaktiivisten atomien määrä.",
+      "en": "A mass spectrometer can report the number ratio of a radioactive isotope to a stable isotope. A reference table may instead give each isotope as a fraction of all atoms. First put both observations on the same basis. Once an organism stops exchanging carbon, the number of stable reference atoms in a closed sample stays constant. The measured isotope ratio then falls in proportion to the number of radioactive atoms."
+    },
+    "prompt": {
+      "fi": "Yksinkertaistetussa vertailunäytteessä ¹⁴C:n osuus on 1,0 × 10⁻¹² ja ¹³C:n osuus 1,0 % kaikista hiiliatomeista. Vanhan puun mitattu lukumääräsuhde ¹⁴C/¹³C on 2,5 × 10⁻¹¹. Käytä puoliintumisaikaa 5 730 vuotta. Kuinka vanha puu on tässä mallissa?",
+      "en": "In a simplified reference sample, ¹⁴C makes up 1.0 × 10⁻¹² and ¹³C makes up 1.0% of all carbon atoms by number. The measured ¹⁴C/¹³C ratio in old wood is 2.5 × 10⁻¹¹. Use a half-life of 5,730 years. How old is the wood in this model?"
+    },
+    "steps": [
+      {
+        "fi": "Kirjoita 1,0 % lukuna 0,010. Vertailunäytteen suhde on (1,0 × 10⁻¹²)/0,010 = 1,0 × 10⁻¹⁰.",
+        "en": "Write 1.0% as 0.010. The reference ratio is (1.0 × 10⁻¹²)/0.010 = 1.0 × 10⁻¹⁰."
+      },
+      {
+        "fi": "Jaa mitattu suhde alkuperäisellä suhteella. Jäljellä oleva osuus on 0,25 eli kaksi peräkkäistä puolittumista.",
+        "en": "Divide the measured ratio by the reference ratio. The fraction remaining is 0.25, which is two successive halvings."
+      }
+    ],
+    "answer": {
+      "fi": "Ikä on kaksi puoliintumisaikaa eli noin 11 500 vuotta. Tulos olettaa, että puun alkuperäinen isotooppisuhde vastasi vertailunäytettä ja hiiltä ei ole vaihtunut ympäristön kanssa kuoleman jälkeen.",
+      "en": "The age is two half-lives, about 11,500 years. This assumes the wood originally had the reference isotope ratio and exchanged no carbon with its surroundings after it died."
+    },
+    "papers": [
+      "2022-s-8"
+    ],
+    "drawing": false
+  },
+  {
+    "lesson": "fy8-attenuation",
+    "title": {
+      "fi": "Valitse energiaikkuna ja vähennä tausta",
+      "en": "Select an energy window and subtract background"
+    },
+    "explanation": {
+      "fi": "Jos näytteessä on useita fotonienergioita, eri energioiden läpäisyosuudet voivat poiketa toisistaan. Yhden energian vaimennuskerrointa varten rajaa spektristä samaan huippuun kuuluva energiaikkuna jokaisessa mittauksessa. Mittausajat voivat erota toisistaan. Laske ensin havaintojen määrä sekunnissa ja vähennä taustan havaintotaajuus samassa ikkunassa. Kun geometria ja ilmaisin pysyvät samoina, korjattujen taajuuksien suhde arvioi kyseisen energian läpäisyosuutta kapean keilan mallissa.",
+      "en": "A sample emitting several photon energies can have a different transmitted fraction at each energy. To estimate the attenuation coefficient for one energy, select the same window around its peak in every spectrum. Acquisition times may differ. First find counts per second and subtract the background rate in the same window. With unchanged detector and geometry, the ratio of corrected rates estimates transmission at that energy in a narrow-beam model."
+    },
+    "prompt": {
+      "fi": "Valitun huipun ikkunaan kertyy ilman levyä 480 havaintoa 60 sekunnissa. Paksuudeltaan 2,0 mm:n levyn kanssa kertyy 600 havaintoa 120 sekunnissa. Tausta samassa ikkunassa on 2,0 havaintoa sekunnissa. Laske läpäisyosuus ja vaimennuskerroin olettaen kapea keila. Miten tutkisit mallin sopivuutta?",
+      "en": "In one peak window, a detector records 480 counts in 60 s without a plate and 600 counts in 120 s with a 2.0 mm plate. Background in the same window is 2.0 counts per second. Find the transmission and attenuation coefficient for a narrow beam. How could you check the model?"
+    },
+    "steps": [
+      {
+        "fi": "Korjatut havaintotaajuudet ovat 480/60 − 2,0 = 6,0 s⁻¹ ja 600/120 − 2,0 = 3,0 s⁻¹. Pidempi mittausaika selittää, miksi levyn kanssa havaintoja kertyi yhteensä enemmän.",
+        "en": "Corrected count rates are 480/60 − 2.0 = 6.0 s⁻¹ and 600/120 − 2.0 = 3.0 s⁻¹. The longer acquisition explains the larger raw count with the plate."
+      },
+      {
+        "fi": "Läpäisyosuus on 3,0/6,0 = 0,50. Eksponentiaalisen vaimenemisen mallissa kerroin on −ln(0,50)/(2,0 mm).",
+        "en": "Transmission is 3.0/6.0 = 0.50. In the exponential attenuation model the coefficient is −ln(0.50)/(2.0 mm)."
+      }
+    ],
+    "answer": {
+      "fi": "Läpi pääsee noin 50 % ja vaimennuskerroin on noin 0,35 mm⁻¹. Mittaa useita paksuuksia ja sovita eksponenttifunktio korjattuihin havaintotaajuuksiin. Tarkista mittausepävarmuuksien avulla, poikkeavatko pisteet järjestelmällisesti sovitteesta.",
+      "en": "About 50% is transmitted and the coefficient is about 0.35 mm⁻¹. Measure several thicknesses and fit an exponential to the corrected rates. Use the measurement uncertainties to check whether the observations depart systematically from the fit."
+    },
+    "papers": [
+      "2026-k-10"
+    ],
+    "drawing": false
+  },
+  {
+    "lesson": "fy8-primordial",
+    "title": {
+      "fi": "Neutroniosuudesta heliumin massaosuuteen",
+      "en": "From neutron fraction to helium mass fraction"
+    },
+    "explanation": {
+      "fi": "Kun havainto ja malli esitetään samassa kuvassa, tarkista molempien nimittäjät. Neutronien lukumäärä suhteessa protonien määrään on eri suure kuin neutronien osuus kaikista nukleoneista. Likiarviossa, jossa kaikki neutronit päätyvät helium-4:ään, kahden neutronin mukana heliumiin sitoutuu kaksi protonia. Nukleoneja laskemalla voit arvioida syntyvän heliumin massaosuuden.",
+      "en": "When comparing a model with an observation, check the denominator of each quantity. The neutron-to-proton ratio differs from the fraction of all nucleons that are neutrons. In the approximation that every neutron ends up in helium-4, two protons accompany every two neutrons into helium. Counting nucleons then gives an estimate of the helium mass fraction."
+    },
+    "prompt": {
+      "fi": "Mallissa neutroneja on yksi seitsemää protonia kohti juuri ennen kevyiden ytimien muodostumista. Kaikki neutronit sitoutuvat helium-4:ään ja loput protonit jäävät vety-1:ksi. Arvioi neutronien osuus nukleoneista, heliumin massaosuus ja heliumytimien lukumäärän suhde vetyytimien lukumäärään. Sivuutetaan sidosten massavaikutus.",
+      "en": "A model has one neutron for every seven protons just before light nuclei form. All neutrons enter helium-4 and the remaining protons become hydrogen-1. Estimate the neutron fraction of all nucleons, the helium mass fraction, and the number ratio of helium nuclei to hydrogen nuclei. Neglect mass differences due to binding."
+    },
+    "steps": [
+      {
+        "fi": "Valitse esimerkiksi kaksi neutronia ja 14 protonia. Nukleoneja on yhteensä 16, joten neutroniosuus on 2/16.",
+        "en": "Choose two neutrons and 14 protons. There are 16 nucleons in total, so the neutron fraction is 2/16."
+      },
+      {
+        "fi": "Yksi heliumydin käyttää molemmat neutronit ja kaksi protonia. Heliumissa on siten neljä nukleonia. Jäljelle jää kaksitoista vety-ydintä.",
+        "en": "One helium nucleus uses both neutrons and two protons. Helium therefore contains four nucleons. Twelve hydrogen nuclei remain."
+      }
+    ],
+    "answer": {
+      "fi": "Neutroniosuus on 12,5 %. Heliumin massaosuus on noin 4/16 = 25 %. Heliumytimiä on yksi jokaista kahtatoista vety-ydintä kohti. Saman mallin antamat eri luvut vastaavat eri kysymyksiin.",
+      "en": "The neutron fraction is 12.5%. The helium mass fraction is approximately 4/16 = 25%. There is one helium nucleus per twelve hydrogen nuclei. Each value describes a different observable for the same model."
+    },
+    "papers": [
+      "2024-s-8"
+    ],
+    "drawing": false
+  }
+]

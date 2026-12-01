@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 225" role="img" aria-labelledby="title">
+<title id="title">r₁ = 6 cm, r₂ = 3 cm, B ⊗</title>
+<rect width="460" height="225" rx="12" fill="#f5f7ef"/>
+<rect x="241" y="12" width="8" height="188" fill="#a1ac9d"/>
+<g fill="none" stroke-width="4"><path d="M115.096 65A150 150 0 0 0 245 140" stroke="#26594b"/><path d="M245 140A75 75 0 0 0 309.952 102.5" stroke="#aa4e2e"/></g>
+<path d="M245 140h58m-7-5 8 5-8 5" fill="none" stroke="#274f8a" stroke-width="2.5"/>
+<g font-family="Arial,sans-serif" fill="#223a33" font-size="20"><text x="30" y="34">B ⊗</text><text x="72" y="172">r₁ = 6 cm</text><text x="322" y="102">r₂ = 3 cm</text><text x="308" y="145" fill="#274f8a">v</text></g>
+</svg>

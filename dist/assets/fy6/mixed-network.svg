@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 267" role="img" aria-labelledby="title desc">
+<title id="title">Miten virta jakautuu haaroihin? / How does current split?</title>
+<desc id="desc">A:n ja B:n välillä on ensin 2 Ω:n vastus. Sen jälkeen 6 Ω:n ja 3 Ω:n vastukset ovat samoissa kahdessa solmussa rinnakkain. Jännite A:sta B:hen on 8 V. / Between A and B, a 2 Ω resistor is followed by 6 Ω and 3 Ω resistors connected to the same two nodes in parallel. The voltage from A to B is 8 V.</desc>
+<rect x="0" y="0" width="480" height="267" rx="12" fill="#f6faf8" stroke="none" stroke-width="0"/>
+<path d="M49 119 H91" fill="none" stroke="#21463e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="91" y="108" width="62" height="22" rx="1" fill="white" stroke="#21463e" stroke-width="3"/>
+<path d="M153 119 H204 V62 H250" fill="none" stroke="#21463e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="250" y="51" width="80" height="22" rx="1" fill="white" stroke="#21463e" stroke-width="3"/>
+<path d="M330 62 H379 V119 H426" fill="none" stroke="#21463e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M204 119 V179 H250" fill="none" stroke="#21463e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="250" y="168" width="80" height="22" rx="1" fill="white" stroke="#21463e" stroke-width="3"/>
+<path d="M330 179 H379 V119" fill="none" stroke="#21463e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="204" cy="119" r="4" stroke="#21463e" stroke-width="1" fill="#21463e"/>
+<circle cx="379" cy="119" r="4" stroke="#21463e" stroke-width="1" fill="#21463e"/>
+<circle cx="47" cy="119" r="6" stroke="#21463e" stroke-width="2" fill="#ffffff"/>
+<circle cx="430" cy="119" r="6" stroke="#21463e" stroke-width="2" fill="#ffffff"/>
+<text x="47" y="93" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="19" fill="#21463e">A</text>
+<text x="430" y="93" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="19" fill="#21463e">B</text>
+<text x="122" y="91" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="18" fill="#21463e">2 Ω</text>
+<text x="290" y="38" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="18" fill="#21463e">6 Ω</text>
+<text x="290" y="215" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="18" fill="#21463e">3 Ω</text>
+<text x="211" y="249" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="20" fill="#21463e">U</text>
+<text x="227" y="253" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="12" fill="#21463e">AB</text>
+<text x="260" y="249" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="19" fill="#21463e">= 8 V</text>
+</svg>

@@ -1,0 +1,644 @@
+[
+  {
+    "lesson": "fy6-charge",
+    "pages": "1–2",
+    "title": {
+      "fi": "Mihin elektronit siirtyivät?",
+      "en": "Which way did the electrons move?"
+    },
+    "caption": {
+      "fi": "Mallin kaksi samanlaista metallipalloa ovat eristyksissä ympäristöstään. Pallojen annetaan koskettaa toisiaan kaukana muista varauksista.",
+      "en": "In this model, two identical metal spheres are isolated from their surroundings. They touch far from other charges."
+    },
+    "headers": [
+      {
+        "fi": "Tilanne",
+        "en": "Stage"
+      },
+      {
+        "fi": "Pallon A varaus (nC)",
+        "en": "Charge on A (nC)"
+      },
+      {
+        "fi": "Pallon B varaus (nC)",
+        "en": "Charge on B (nC)"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "fi": "Ennen kosketusta",
+          "en": "Before contact"
+        },
+        {
+          "fi": "+8,0",
+          "en": "+8.0"
+        },
+        {
+          "fi": "−2,0",
+          "en": "−2.0"
+        }
+      ],
+      [
+        {
+          "fi": "Kosketuksen jälkeen",
+          "en": "After contact"
+        },
+        {
+          "fi": "+3,0",
+          "en": "+3.0"
+        },
+        {
+          "fi": "?",
+          "en": "?"
+        }
+      ]
+    ],
+    "check": {
+      "fi": "Mikä on pallon B loppuvaraus? Kumpaan suuntaan elektronit siirtyivät? Perustele etumerkkien avulla.",
+      "en": "What is the final charge on B? Which way did electrons move? Use the signs to justify your answer."
+    },
+    "answer": {
+      "fi": "Alussa kokonaisvaraus on +8,0 nC − 2,0 nC = +6,0 nC. Kun A:lle jää +3,0 nC, myös B:lle jää +3,0 nC. A:n varaus pieneni 5,0 nC ja B:n kasvoi 5,0 nC. Elektroneja siirtyi siis B:stä A:han. B muuttui positiiviseksi menettäessään elektroneja.",
+      "en": "The initial total charge is +8.0 nC − 2.0 nC = +6.0 nC. With +3.0 nC on A, charge conservation leaves +3.0 nC on B. A’s charge decreased by 5.0 nC while B’s increased by 5.0 nC. Electrons therefore moved from B to A. Losing electrons left B positive."
+    }
+  },
+  {
+    "lesson": "fy6-field",
+    "pages": "4–7",
+    "title": {
+      "fi": "Sama kenttä kolmella koetinvarauksella",
+      "en": "Three test charges in the same field"
+    },
+    "caption": {
+      "fi": "Mallissa koetinvaraukset asetetaan vuorotellen samaan pisteeseen. Ne ovat niin pieniä, että lähdevarausten jakauma säilyy. Oikea on positiivinen suunta.",
+      "en": "In this model the test charges are placed in turn at the same point. They are small enough to leave the source charge distribution unchanged. Right is positive."
+    },
+    "headers": [
+      {
+        "fi": "Koetinvaraus q (nC)",
+        "en": "Test charge q (nC)"
+      },
+      {
+        "fi": "Sähköisen voiman komponentti (μN)",
+        "en": "Electric force component (μN)"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "fi": "+2,0",
+          "en": "+2.0"
+        },
+        {
+          "fi": "+6,0",
+          "en": "+6.0"
+        }
+      ],
+      [
+        {
+          "fi": "−1,0",
+          "en": "−1.0"
+        },
+        {
+          "fi": "−3,0",
+          "en": "−3.0"
+        }
+      ],
+      [
+        {
+          "fi": "−4,0",
+          "en": "−4.0"
+        },
+        {
+          "fi": "?",
+          "en": "?"
+        }
+      ]
+    ],
+    "check": {
+      "fi": "Määritä sähkökentän voimakkuus ja suunta. Ennusta viimeisen koetinvarauksen voima suunnan kanssa.",
+      "en": "Determine the magnitude and direction of the field. Predict the force on the last test charge, including direction."
+    },
+    "answer": {
+      "fi": "Positiiviseen koetinvaraukseen kohdistuu voima oikealle. Kenttä osoittaa siis oikealle, ja sen voimakkuus on 6,0·10⁻⁶ N / (2,0·10⁻⁹ C) = 3,0·10³ N/C. Varauksella −4,0 nC voiman komponentiksi tulee −12 μN eli voima osoittaa vasemmalle. Koetinvarauksen merkin vaihto kääntää voiman suunnan, vaikka kenttä säilyy samana.",
+      "en": "The positive test charge feels a force to the right, so the field points right. Its magnitude is 6.0·10⁻⁶ N / (2.0·10⁻⁹ C) = 3.0·10³ N/C. For −4.0 nC the force component is −12 μN, so the force is to the left. Changing the sign of the test charge reverses the force while the field stays the same."
+    }
+  },
+  {
+    "lesson": "fy6-materials",
+    "pages": "13–16",
+    "title": {
+      "fi": "Miten kaksi neutraalia palloa reagoivat kenttään?",
+      "en": "How do two neutral spheres respond to a field?"
+    },
+    "caption": {
+      "fi": "Mallissa kaksi palloa tuodaan vuorotellen samaan tasaiseen ulkoiseen kenttään ja annetaan asettua tasapainoon. Kentän suunta on oikealle.",
+      "en": "In this model two spheres are placed in turn in the same uniform external field and allowed to reach equilibrium. The field points to the right."
+    },
+    "headers": [
+      {
+        "fi": "Pallo",
+        "en": "Sphere"
+      },
+      {
+        "fi": "Varausten liike",
+        "en": "Movement of charge"
+      },
+      {
+        "fi": "Kenttä pallon sisällä",
+        "en": "Field inside the sphere"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "fi": "A",
+          "en": "A"
+        },
+        {
+          "fi": "Elektroneja siirtyy pallon puolelta toiselle.",
+          "en": "Electrons move from one side of the sphere to the other."
+        },
+        {
+          "fi": "Nolla",
+          "en": "Zero"
+        }
+      ],
+      [
+        {
+          "fi": "B",
+          "en": "B"
+        },
+        {
+          "fi": "Sidotut varaukset siirtyvät hieman atomien sisällä.",
+          "en": "Bound charges shift slightly within atoms."
+        },
+        {
+          "fi": "Ulkoista kenttää heikompi, oikealle",
+          "en": "Weaker than the external field, to the right"
+        }
+      ]
+    ],
+    "check": {
+      "fi": "Kumpi pallo on metallia ja kumpi eristettä? Kummalle puolelle palloa syntyy kummassakin tapauksessa negatiivista pintavarausta?",
+      "en": "Which sphere is a metal and which is a dielectric? On which side of each sphere does negative surface charge appear?"
+    },
+    "answer": {
+      "fi": "A on metallia. Elektronit liikkuvat kenttää vastaan vasemmalle, kunnes pintavarausten kenttä kumoaa ulkoisen kentän metallin sisällä. B on eristettä. Sen atomien negatiivinen varaus siirtyy hieman vasemmalle suhteessa positiiviseen varaukseen. Kummankin pallon vasemmalle pinnalle kertyy negatiivista ja oikealle positiivista varausta. Pallojen kokonaisvaraukset säilyvät nollina.",
+      "en": "A is a metal. Electrons move left against the field until the surface charges cancel the external field inside the metal. B is a dielectric. The negative charge in its atoms shifts slightly left relative to the positive charge. Both spheres develop negative surface charge on the left and positive surface charge on the right. Each sphere’s total charge stays zero."
+    }
+  },
+  {
+    "lesson": "fy6-kirchhoff",
+    "pages": "22–23",
+    "title": {
+      "fi": "Kun haaravirta saa miinusmerkin",
+      "en": "When a branch current comes out negative"
+    },
+    "caption": {
+      "fi": "Kaksi esimerkkitilannetta samassa haarautumispisteessä. Vertailunuolet on valittu niin, että I₁ osoittaa solmuun sekä I₂ ja I₃ solmusta pois.",
+      "en": "Two example cases at one junction. The reference arrows point into the junction for I₁ and away from it for I₂ and I₃."
+    },
+    "headers": [
+      {
+        "fi": "Tilanne",
+        "en": "Case"
+      },
+      {
+        "fi": "I₁ (mA)",
+        "en": "I₁ (mA)"
+      },
+      {
+        "fi": "I₂ (mA)",
+        "en": "I₂ (mA)"
+      },
+      {
+        "fi": "I₃ (mA)",
+        "en": "I₃ (mA)"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "fi": "A",
+          "en": "A"
+        },
+        {
+          "fi": "18",
+          "en": "18"
+        },
+        {
+          "fi": "12",
+          "en": "12"
+        },
+        {
+          "fi": "?",
+          "en": "?"
+        }
+      ],
+      [
+        {
+          "fi": "B",
+          "en": "B"
+        },
+        {
+          "fi": "18",
+          "en": "18"
+        },
+        {
+          "fi": "24",
+          "en": "24"
+        },
+        {
+          "fi": "?",
+          "en": "?"
+        }
+      ]
+    ],
+    "check": {
+      "fi": "Täydennä molemmat rivit. Miten solmusta voi lähteä haarassa 2 enemmän virtaa kuin siihen tulee haarasta 1?",
+      "en": "Complete both rows. How can more current leave through branch 2 than arrives through branch 1?"
+    },
+    "answer": {
+      "fi": "Vakiotilassa solmuun ei kerry varausta, joten valituilla suunnilla I₃ = I₁ − I₂. Tilanteessa A tulos on +6 mA solmusta pois. Tilanteessa B tulos on −6 mA. Virtaa tuleekin solmuun haarasta 3, joten tulevat virrat 18 mA ja 6 mA riittävät lähtevään 24 mA:iin.",
+      "en": "In steady state charge does not accumulate at the junction, so for these arrows I₃ = I₁ − I₂. In case A the result is +6 mA, out of the junction. In case B it is −6 mA. Branch 3 now supplies current to the junction. The incoming 18 mA and 6 mA account for the outgoing 24 mA."
+    }
+  },
+  {
+    "lesson": "fy6-resistance",
+    "pages": "27–30",
+    "title": {
+      "fi": "Tunnista komponentti mittausarvoista",
+      "en": "Identify the component from its readings"
+    },
+    "caption": {
+      "fi": "Taulukossa on esimerkkiaineisto kahdesta komponentista. Toinen on vakiolämpötilassa oleva metallikalvovastus ja toinen hehkulamppu, jonka lanka lämpenee.",
+      "en": "These illustrative readings come from two components. One is a metal-film resistor at constant temperature. The other is a lamp whose filament heats up."
+    },
+    "headers": [
+      {
+        "fi": "I (mA)",
+        "en": "I (mA)"
+      },
+      {
+        "fi": "A:n jännite U (V)",
+        "en": "Voltage U across A (V)"
+      },
+      {
+        "fi": "B:n jännite U (V)",
+        "en": "Voltage U across B (V)"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "fi": "10",
+          "en": "10"
+        },
+        {
+          "fi": "0,40",
+          "en": "0.40"
+        },
+        {
+          "fi": "0,20",
+          "en": "0.20"
+        }
+      ],
+      [
+        {
+          "fi": "20",
+          "en": "20"
+        },
+        {
+          "fi": "0,80",
+          "en": "0.80"
+        },
+        {
+          "fi": "0,60",
+          "en": "0.60"
+        }
+      ],
+      [
+        {
+          "fi": "30",
+          "en": "30"
+        },
+        {
+          "fi": "1,20",
+          "en": "1.20"
+        },
+        {
+          "fi": "1,20",
+          "en": "1.20"
+        }
+      ]
+    ],
+    "check": {
+      "fi": "Viimeisellä rivillä komponenttien jännitteet ovat yhtä suuret. Voiko sen perusteella sanoa, että molemmat noudattavat Ohmin lakia koko mittausalueella?",
+      "en": "The two voltages are equal in the last row. Does this establish that both components obey Ohm’s law over the whole range?"
+    },
+    "answer": {
+      "fi": "Laske U/I eri mittauspisteissä ja muunna mA ampeereiksi. A:n resistanssi on joka rivillä 40 Ω. B:n resistanssi kasvaa arvosta 20 Ω arvojen 30 Ω ja 40 Ω kautta. Havainto sopii kuumenevaan hehkulankaan. Yksi yhteinen piste osoittaa vain, että resistanssit ovat siinä toimintapisteessä yhtä suuret.",
+      "en": "Divide U by I at each point, converting mA to A. A gives 40 Ω in every row. B gives 20 Ω, then 30 Ω and 40 Ω. This fits a filament that heats up. A single shared point shows only that the resistances match at that operating point."
+    }
+  },
+  {
+    "lesson": "fy6-resistivity",
+    "pages": "33–35",
+    "title": {
+      "fi": "Erota mittojen ja materiaalin vaikutus",
+      "en": "Separate the effects of size and material"
+    },
+    "caption": {
+      "fi": "Mallijohtimet ovat tasapaksuja, samaa metallia ja samassa lämpötilassa. Liitosten resistanssi jätetään huomiotta.",
+      "en": "The model wires have uniform cross-sections and are made of the same metal at the same temperature. Contact resistance is negligible."
+    },
+    "headers": [
+      {
+        "fi": "Johdin",
+        "en": "Wire"
+      },
+      {
+        "fi": "Pituus (m)",
+        "en": "Length (m)"
+      },
+      {
+        "fi": "Poikkipinta-ala A (mm²)",
+        "en": "Area A (mm²)"
+      },
+      {
+        "fi": "R (Ω)",
+        "en": "R (Ω)"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "fi": "A",
+          "en": "A"
+        },
+        {
+          "fi": "1,0",
+          "en": "1.0"
+        },
+        {
+          "fi": "0,40",
+          "en": "0.40"
+        },
+        {
+          "fi": "0,50",
+          "en": "0.50"
+        }
+      ],
+      [
+        {
+          "fi": "B",
+          "en": "B"
+        },
+        {
+          "fi": "2,0",
+          "en": "2.0"
+        },
+        {
+          "fi": "0,40",
+          "en": "0.40"
+        },
+        {
+          "fi": "?",
+          "en": "?"
+        }
+      ],
+      [
+        {
+          "fi": "C",
+          "en": "C"
+        },
+        {
+          "fi": "2,0",
+          "en": "2.0"
+        },
+        {
+          "fi": "0,80",
+          "en": "0.80"
+        },
+        {
+          "fi": "?",
+          "en": "?"
+        }
+      ]
+    ],
+    "check": {
+      "fi": "Ennusta B:n ja C:n resistanssit. Määritä sitten metallin resistiivisyys johtimesta A SI-yksiköissä.",
+      "en": "Predict the resistances of B and C. Then determine the metal’s resistivity in SI units from wire A."
+    },
+    "answer": {
+      "fi": "B on kaksi kertaa niin pitkä kuin A ja yhtä paksu. Sen resistanssi on 1,0 Ω. C:ssä pituus kaksinkertaistuu, mutta myös poikkipinta-ala kaksinkertaistuu. Resistanssiksi jää 0,50 Ω. A:n pinta-ala on 0,40·10⁻⁶ m². Resistiivisyys on ρ = RA/ℓ = (0,50 Ω)(0,40·10⁻⁶ m²)/(1,0 m) = 2,0·10⁻⁷ Ω·m.",
+      "en": "B is twice as long as A with the same area, so its resistance is 1.0 Ω. C is twice as long as A but has twice the cross-sectional area, so it gives 0.50 Ω. The area of A is 0.40·10⁻⁶ m². Its resistivity is ρ = RA/ℓ = (0.50 Ω)(0.40·10⁻⁶ m²)/(1.0 m) = 2.0·10⁻⁷ Ω·m."
+    }
+  },
+  {
+    "lesson": "fy6-power",
+    "pages": "38–40",
+    "title": {
+      "fi": "Lue energia tehojaksoista",
+      "en": "Read energy from power intervals"
+    },
+    "caption": {
+      "fi": "Esimerkkimallissa lämmittimen ottama sähköteho pysyy vakiona kunkin aikavälin ajan. Taulukon riveistä voisi piirtää porrasmaisen tehokäyrän.",
+      "en": "In this example the heater draws constant electrical power within each interval. The rows would form a step graph of power against time."
+    },
+    "headers": [
+      {
+        "fi": "Aikaväli (min)",
+        "en": "Time interval (min)"
+      },
+      {
+        "fi": "Teho P (W)",
+        "en": "Power P (W)"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "fi": "0–2",
+          "en": "0–2"
+        },
+        {
+          "fi": "600",
+          "en": "600"
+        }
+      ],
+      [
+        {
+          "fi": "2–8",
+          "en": "2–8"
+        },
+        {
+          "fi": "200",
+          "en": "200"
+        }
+      ],
+      [
+        {
+          "fi": "8–10",
+          "en": "8–10"
+        },
+        {
+          "fi": "0",
+          "en": "0"
+        }
+      ]
+    ],
+    "check": {
+      "fi": "Kuluttaako laite enemmän energiaa kahden ensimmäisen minuutin aikana vai seuraavien kuuden minuutin aikana? Mikä on keskiteho koko kymmenen minuutin aikana?",
+      "en": "Does the heater use more energy in the first two minutes or in the next six? What is its average power over all ten minutes?"
+    },
+    "answer": {
+      "fi": "Molemmilla jaksoilla energia on sama. Ensimmäinen suorakulmio antaa 600 W · 120 s = 72 kJ ja toinen 200 W · 360 s = 72 kJ. Viimeinen jakso lisää aikaa mutta ei energiaa. Koko ajan keskiteho on 144 kJ / 600 s = 240 W. Eri pituisten jaksojen tehoja täytyy painottaa niiden kestoilla.",
+      "en": "The two intervals use equal energy. The first rectangle gives 600 W × 120 s = 72 kJ and the second 200 W × 360 s = 72 kJ. The last interval adds time but no energy. Average power is 144 kJ / 600 s = 240 W. Each power level must be weighted by the time spent at that level."
+    }
+  },
+  {
+    "lesson": "fy6-batteries",
+    "pages": "18–19, 38–39, 59–60",
+    "title": {
+      "fi": "Kertooko ampeerituntimäärä akun energian?",
+      "en": "Does an ampere-hour rating tell you the energy?"
+    },
+    "caption": {
+      "fi": "Kaksi kuvitteellista akkua syöttää vuorotellen samaa 3,0 W:n vakiotehokuormaa. Arvioi käyttöaikaa mallilla, jossa jännite pysyy nimellisarvossaan ja koko ilmoitettu varaus on käytettävissä.",
+      "en": "Two hypothetical batteries in turn supply the same constant 3.0 W load. Estimate run time with voltage fixed at its nominal value and the full rated charge available."
+    },
+    "headers": [
+      {
+        "fi": "Akku",
+        "en": "Battery"
+      },
+      {
+        "fi": "Nimellisjännite (V)",
+        "en": "Nominal voltage (V)"
+      },
+      {
+        "fi": "Kapasiteetti (Ah)",
+        "en": "Capacity (Ah)"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "fi": "A",
+          "en": "A"
+        },
+        {
+          "fi": "6,0",
+          "en": "6.0"
+        },
+        {
+          "fi": "2,0",
+          "en": "2.0"
+        }
+      ],
+      [
+        {
+          "fi": "B",
+          "en": "B"
+        },
+        {
+          "fi": "12",
+          "en": "12"
+        },
+        {
+          "fi": "1,0",
+          "en": "1.0"
+        }
+      ]
+    ],
+    "check": {
+      "fi": "Kummalla akulla kuorma toimii mallin mukaan pidempään? Mitä on mitattava, jotta kuorman todella saama energia voidaan määrittää jännitteen muuttuessa?",
+      "en": "Which battery runs the load longer in this model? What would you measure to determine the energy actually delivered if voltage changes?"
+    },
+    "answer": {
+      "fi": "Akun A energia-arvio on 6,0 V · 2,0 Ah = 12 Wh ja akun B myös 12 Wh. Kumpikin antaa mallissa 3,0 W tehon 4,0 tunnin ajan. Todellisessa purkauksessa mitataan napajännitettä ja virtaa ajan funktiona. Niiden tulosta saadaan teho, ja teho–aikakuvaajan pinta-alasta kuormalle siirtynyt energia.",
+      "en": "A gives an estimated 6.0 V × 2.0 Ah = 12 Wh, and B also gives 12 Wh. Each therefore supplies 3.0 W for 4.0 h in this model. During a real discharge, measure terminal voltage and current over time. Their product gives power and the area under the power–time graph gives the energy delivered to the load."
+    }
+  },
+  {
+    "lesson": "fy6-safety",
+    "pages": "66–67",
+    "title": {
+      "fi": "Mitä suojalaite havaitsee?",
+      "en": "What does each protective device detect?"
+    },
+    "caption": {
+      "fi": "Kuvitteellisen yksivaiheisen virtapiirin havaintoja. Taulukossa ovat vaihe- ja nollajohtimen virtojen itseisarvot. Tarkastellaan 10 A:n sulaketta ja 30 mA:n vikavirtasuojaa.",
+      "en": "Observations from a hypothetical single-phase circuit. The readings are the magnitudes of the line and neutral currents. Consider a 10 A fuse and a 30 mA residual-current device (RCD)."
+    },
+    "headers": [
+      {
+        "fi": "Tilanne",
+        "en": "Case"
+      },
+      {
+        "fi": "Vaihejohtimen virta (A)",
+        "en": "Line current (A)"
+      },
+      {
+        "fi": "Nollajohtimen virta (A)",
+        "en": "Neutral current (A)"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "fi": "A",
+          "en": "A"
+        },
+        {
+          "fi": "2,000",
+          "en": "2.000"
+        },
+        {
+          "fi": "2,000",
+          "en": "2.000"
+        }
+      ],
+      [
+        {
+          "fi": "B",
+          "en": "B"
+        },
+        {
+          "fi": "2,000",
+          "en": "2.000"
+        },
+        {
+          "fi": "1,940",
+          "en": "1.940"
+        }
+      ],
+      [
+        {
+          "fi": "C",
+          "en": "C"
+        },
+        {
+          "fi": "25,000",
+          "en": "25.000"
+        },
+        {
+          "fi": "25,000",
+          "en": "25.000"
+        }
+      ]
+    ],
+    "check": {
+      "fi": "Missä tilanteessa näkyy vikavirtaa? Missä taas on ylivirta ilman havaittavaa vikavirtaa? Perustele, kumpi suojalaite reagoi kumpaankin ilmiöön.",
+      "en": "Which case shows residual current? Which shows overcurrent without detectable residual current? Explain which protective device responds to each condition."
+    },
+    "answer": {
+      "fi": "A:ssa virrat ovat yhtä suuret ja alle sulakkeen nimellisvirran. B:ssä erotus on 0,060 A eli 60 mA. Osa virrasta palaa muuta reittiä, minkä vikavirtasuoja havaitsee. C:ssä virtojen erotus on nolla, mutta 25 A ylittää sulakkeen nimellisvirran. Riittävän pitkään jatkuva ylivirta sulattaa sulakkeen. Laukeamisaikaa ei voi päätellä näistä luvuista ilman sulakkeen ominaiskäyrää.",
+      "en": "In A the currents match and lie below the fuse rating. In B the difference is 0.060 A, or 60 mA. Some current returns by another path, which the RCD detects. In C the currents match, but 25 A exceeds the fuse rating. If this overcurrent persists long enough the fuse melts. Its time–current characteristic is needed to predict how quickly."
+    }
+  }
+]

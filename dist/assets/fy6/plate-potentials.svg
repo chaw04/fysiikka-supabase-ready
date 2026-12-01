@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 234" role="img" aria-labelledby="title desc">
+<title id="title">Potentiaali levyjen välissä / Potential between parallel plates</title>
+<desc id="desc">Kenttäviivat osoittavat 12 V:n levyltä 0 V:n levylle. Pisteessä A potentiaali on 9 V ja pisteessä B 3 V. Katkoviivat ovat tasapotentiaaliviivoja. / Field lines point from the 12 V plate towards the 0 V plate. A is at 9 V and B at 3 V. Dashed lines join points of equal potential.</desc>
+<rect x="0" y="0" width="480" height="234" rx="12" fill="#f6faf8" stroke="none" stroke-width="0"/>
+<rect x="56" y="44" width="9" height="143" rx="4" fill="#b7613c" stroke="#8b3b19" stroke-width="1"/>
+<rect x="414" y="44" width="9" height="143" rx="4" fill="#427b6f" stroke="#275649" stroke-width="1"/>
+<text x="40" y="70" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="18" fill="#a04921">+</text>
+<text x="442" y="70" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="19" fill="#226556">−</text>
+<path d="M 69 65 L 399 65" fill="none" stroke="#226556" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M408.00 65.00 L399.00 60.50 L399.00 69.50Z" fill="#226556" stroke="#226556" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="104" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="18" fill="#a04921">+</text>
+<text x="442" y="104" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="19" fill="#226556">−</text>
+<path d="M 69 99 L 399 99" fill="none" stroke="#226556" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M408.00 99.00 L399.00 94.50 L399.00 103.50Z" fill="#226556" stroke="#226556" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="138" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="18" fill="#a04921">+</text>
+<text x="442" y="138" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="19" fill="#226556">−</text>
+<path d="M 69 133 L 399 133" fill="none" stroke="#226556" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M408.00 133.00 L399.00 128.50 L399.00 137.50Z" fill="#226556" stroke="#226556" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="172" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="18" fill="#a04921">+</text>
+<text x="442" y="172" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="19" fill="#226556">−</text>
+<path d="M 69 167 L 399 167" fill="none" stroke="#226556" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M408.00 167.00 L399.00 162.50 L399.00 171.50Z" fill="#226556" stroke="#226556" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 150 45 L 150 186" fill="none" stroke="#678980" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M 330 45 L 330 186" fill="none" stroke="#678980" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="150" y="31" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="21" fill="#21463e">A</text>
+<text x="330" y="31" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="21" fill="#21463e">B</text>
+<text x="237" y="86" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="18" fill="#226556">E</text>
+<text x="60" y="214" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="18" fill="#21463e">12 V</text>
+<text x="418" y="214" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="18" fill="#21463e">0 V</text>
+<text x="150" y="214" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="18" fill="#21463e">9 V</text>
+<text x="330" y="214" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="18" fill="#21463e">3 V</text>
+</svg>

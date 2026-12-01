@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 234" role="img" aria-labelledby="title desc">
+<title id="title">Mitä kumpikin mittari mittaa? / What does each meter measure?</title>
+<desc id="desc">Virtamittari A on virtapiirissä sarjassa ennen haarautumista. Jännitemittarin V johtimet yhdistyvät vastuksen eri päihin. Lähdejännite on 4 V ja resistanssi 20 Ω. / Ammeter A is in series before the branch. The voltmeter V is connected across the resistor. The supply is 4 V and the resistance is 20 Ω.</desc>
+<rect x="0" y="0" width="480" height="234" rx="12" fill="#f6faf8" stroke="none" stroke-width="0"/>
+<path d="M76 117 V52 H150" fill="none" stroke="#21463e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M198 52 H247" fill="none" stroke="#21463e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="247" y="41" width="74" height="22" rx="1" fill="white" stroke="#21463e" stroke-width="3"/>
+<path d="M321 52 H393 V191 H76 V143" fill="none" stroke="#21463e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 54 117 L 98 117" fill="none" stroke="#21463e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 64 143 L 88 143" fill="none" stroke="#21463e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="119" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="20" fill="#21463e">+</text>
+<text x="43" y="151" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="20" fill="#21463e">−</text>
+<circle cx="174" cy="52" r="23" stroke="#21463e" stroke-width="2" fill="#ffffff"/>
+<text x="174" y="59" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="22" fill="#21463e">A</text>
+<path d="M226 52 V115 H261" fill="none" stroke="#21463e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="284" cy="115" r="22" stroke="#21463e" stroke-width="2" fill="#ffffff"/>
+<text x="284" y="122" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="22" fill="#21463e">V</text>
+<path d="M306 115 H343 V52" fill="none" stroke="#21463e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="226" cy="52" r="4" stroke="#21463e" stroke-width="1" fill="#21463e"/>
+<circle cx="343" cy="52" r="4" stroke="#21463e" stroke-width="1" fill="#21463e"/>
+<text x="284" y="32" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="18" fill="#21463e">R</text>
+<path d="M 101 52 L 125 52" fill="none" stroke="#226556" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M134.00 52.00 L125.00 47.50 L125.00 56.50Z" fill="#226556" stroke="#226556" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="118" y="39" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="17" fill="#21463e">I</text>
+<text x="76" y="218" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="17" fill="#21463e">4 V</text>
+<text x="288" y="171" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="17" fill="#21463e">R = 20 Ω</text>
+</svg>

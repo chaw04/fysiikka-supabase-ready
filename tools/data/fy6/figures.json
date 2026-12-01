@@ -1,0 +1,210 @@
+[
+  {
+    "id": "fy6-fig-field-superposition",
+    "lesson": "fy6-field",
+    "asset": "field-superposition.svg",
+    "title": {
+      "fi": "Kahden varauksen kenttä yhdessä pisteessä",
+      "en": "Combining two fields at one point"
+    },
+    "alt": {
+      "fi": "Kaksi positiivista pistevarausta +2Q ja +Q ovat yhtä kaukana pisteestä P. Vasemman varauksen kenttänuoli osoittaa oikealle ja on kaksinkertainen oikean varauksen vasemmalle osoittavaan kenttänuoleen verrattuna. Nuolet on erotettu korkeussuunnassa.",
+      "en": "The positive point charges +2Q and +Q are equally far from P. The left charge’s field arrow points right and is twice as long as the right charge’s leftward arrow. The arrows are offset vertically."
+    },
+    "caption": {
+      "fi": "Määritä kummankin varauksen kenttä pisteessä P erikseen. Molemmat kentät osoittavat poispäin omasta positiivisesta lähdevarauksestaan. Nuolten pituudet esittävät suuruuksia ja sijaintia on siirretty hieman, jotta molemmat nuolet näkyvät.",
+      "en": "Determine each charge’s field at P separately. Each field points away from its own positive source charge. The arrow lengths represent magnitudes and the arrows are slightly offset so both are visible."
+    },
+    "check": {
+      "fi": "Mihin suuntaan kokonaiskenttä osoittaa? Entä negatiiviseen testivaraukseen pisteessä P kohdistuva sähköinen voima?",
+      "en": "Which way does the net field point? Which way would the electric force on a negative test charge at P point?"
+    },
+    "answer": {
+      "fi": "Etäisyydet ovat yhtä suuret, joten vasemman varauksen kenttä on kaksinkertainen. Vastakkaissuuntaisten kenttien summa osoittaa oikealle. Negatiiviseen testivaraukseen kohdistuva voima osoittaa vasemmalle.",
+      "en": "The distances are equal, so the left charge produces twice the field strength. Adding the opposing fields gives a net field to the right. The force on a negative test charge points left."
+    },
+    "pages": "4–8"
+  },
+  {
+    "id": "fy6-fig-plate-potentials",
+    "lesson": "fy6-potential",
+    "asset": "plate-potentials.svg",
+    "title": {
+      "fi": "Potentiaali levyjen välissä",
+      "en": "Potential between parallel plates"
+    },
+    "alt": {
+      "fi": "Kenttäviivat osoittavat 12 V:n levyltä 0 V:n levylle. Pisteessä A potentiaali on 9 V ja pisteessä B 3 V. Katkoviivat ovat tasapotentiaaliviivoja.",
+      "en": "Field lines point from the 12 V plate towards the 0 V plate. A is at 9 V and B at 3 V. Dashed lines join points of equal potential."
+    },
+    "caption": {
+      "fi": "Tasaväliset nuolet kuvaavat homogeenista kenttää. Kentän suunnassa potentiaali pienenee. Jos siirryt katkoviivaa pitkin, potentiaali säilyy ja sähkökentän tekemä työ on nolla.",
+      "en": "The equally spaced arrows represent a uniform field. Potential decreases along the field. Moving along a dashed line keeps the potential constant, so the field does zero work."
+    },
+    "check": {
+      "fi": "Hiukkanen, jonka varaus on −2,0 µC, siirtyy A:sta B:hen. Mikä on sähkökentän tekemän työn etumerkki ja suuruus?",
+      "en": "A particle with charge −2.0 µC moves from A to B. What are the sign and magnitude of the work done by the field?"
+    },
+    "answer": {
+      "fi": "U_AB = 9 V − 3 V = 6 V. Työ on (−2,0 µC) · 6 V = −12 µJ. Sähköinen voima osoittaa vasemmalle, vaikka siirtymä on oikealle.",
+      "en": "U_AB = 9 V − 3 V = 6 V. The work is (−2.0 µC) × 6 V = −12 µJ. The electric force points left while the displacement is to the right."
+    },
+    "pages": "9–12"
+  },
+  {
+    "id": "fy6-fig-two-meters",
+    "lesson": "fy6-current",
+    "asset": "two-meters.svg",
+    "title": {
+      "fi": "Mitä kumpikin mittari mittaa?",
+      "en": "What does each meter measure?"
+    },
+    "alt": {
+      "fi": "Virtamittari A on virtapiirissä sarjassa ennen haarautumista. Jännitemittarin V johtimet yhdistyvät vastuksen eri päihin. Lähdejännite on 4 V ja resistanssi 20 Ω.",
+      "en": "Ammeter A is in series before the branch. The voltmeter V is connected across the resistor. The supply is 4 V and the resistance is 20 Ω."
+    },
+    "caption": {
+      "fi": "Seuraa ensin johtoa lähteen plusnavalta vastukselle. Virta kulkee virtamittarin läpi. Jännitemittari vertaa vastuksen päiden potentiaaleja. Ideaalisen jännitemittarin haarassa virta on nolla.",
+      "en": "First follow the wire from the positive terminal to the resistor. Current passes through the ammeter. The voltmeter compares the potentials at the two ends of the resistor. Its branch draws zero current in the ideal model."
+    },
+    "check": {
+      "fi": "Mitä ideaaliset mittarit näyttävät? Mitä virtamittarin lukemalle tapahtuu, jos pelkkä jännitemittarin haara poistetaan?",
+      "en": "What do the ideal meters read? What happens to the ammeter reading if only the voltmeter branch is removed?"
+    },
+    "answer": {
+      "fi": "V näyttää 4 V ja A näyttää 4 V / 20 Ω = 0,20 A. Vastuksen virtareitti säilyy, joten virtamittari näyttää edelleen 0,20 A.",
+      "en": "V reads 4 V and A reads 4 V / 20 Ω = 0.20 A. The resistor still has a complete current path, so the ammeter still reads 0.20 A."
+    },
+    "pages": "20, 25"
+  },
+  {
+    "id": "fy6-fig-mixed-network",
+    "lesson": "fy6-networks",
+    "asset": "mixed-network.svg",
+    "title": {
+      "fi": "Miten virta jakautuu haaroihin?",
+      "en": "How does current split?"
+    },
+    "alt": {
+      "fi": "A:n ja B:n välillä on ensin 2 Ω:n vastus. Sen jälkeen 6 Ω:n ja 3 Ω:n vastukset ovat samoissa kahdessa solmussa rinnakkain. Jännite A:sta B:hen on 8 V.",
+      "en": "Between A and B, a 2 Ω resistor is followed by 6 Ω and 3 Ω resistors connected to the same two nodes in parallel. The voltage from A to B is 8 V."
+    },
+    "caption": {
+      "fi": "Piirrä sormella kaksi eri reittiä vasemmasta mustasta solmusta oikeaan. Näillä haaroilla on sama jännite. Ennen haarautumista koko virta kulkee 2 Ω:n vastuksen kautta.",
+      "en": "Trace two paths between the black junctions. Both branches have the same voltage across them. Before the split, all the current goes through the 2 Ω resistor."
+    },
+    "check": {
+      "fi": "Kumpi rinnakkaisvastuksista saa suuremman virran? Määritä molemmat haaravirrat ja tarkista summa.",
+      "en": "Which parallel resistor carries more current? Find both branch currents and check their sum."
+    },
+    "answer": {
+      "fi": "Rinnankytkennän resistanssi on 2 Ω ja koko kytkennän 4 Ω, joten kokonaisvirta on 2 A. Kummankin haaran napojen välinen jännite on 4 V. Virrat ovat 4 V / 6 Ω ≈ 0,67 A ja 4 V / 3 Ω ≈ 1,33 A. Summa on 2 A.",
+      "en": "The parallel pair has 2 Ω and the whole network has 4 Ω, so total current is 2 A. The voltage across each branch is 4 V. The currents are 4 V / 6 Ω ≈ 0.67 A and 4 V / 3 Ω ≈ 1.33 A. They sum to 2 A."
+    },
+    "pages": "43–45"
+  },
+  {
+    "id": "fy6-fig-source-fit",
+    "lesson": "fy6-sources",
+    "asset": "source-fit.svg",
+    "title": {
+      "fi": "Napajännite kuormituksen kasvaessa",
+      "en": "Terminal voltage under load"
+    },
+    "alt": {
+      "fi": "Piirretyt esimerkkihavainnot seuraavat laskevaa suoraa. Suora kulkee kohtien (0 mA, 1500 mV) ja (600 mA, 1200 mV) kautta.",
+      "en": "Illustrative observations lie close to a descending straight line through (0 mA, 1500 mV) and (600 mA, 1200 mV)."
+    },
+    "caption": {
+      "fi": "Ympyrät esittävät esimerkkiaineistoa, viiva sovitusta. Kun virta kasvaa, pariston sisäinen jännitehäviö kasvaa. Lukemalla kaksi pistettä kaukaa toisistaan sovitussuoralta pienennät lukutarkkuuden vaikutusta.",
+      "en": "Circles represent illustrative readings and the line is their fit. Drawing more current increases the voltage drop inside the cell. Reading two widely separated points on the fitted line reduces the influence of reading uncertainty."
+    },
+    "check": {
+      "fi": "Lue kuvasta lähdejännite ja päättele pariston sisäinen resistanssi. Miksi kulmakerroin on negatiivinen?",
+      "en": "Read the emf and infer the cell’s internal resistance. Why is the slope negative?"
+    },
+    "answer": {
+      "fi": "Nollavirralla saadaan E = 1,50 V. Jännite pienenee 0,30 V, kun virta kasvaa 0,60 A. Kulmakerroin on −0,50 V/A ja sisäinen resistanssi 0,50 Ω. Kuormituksessa osa lähdejännitteestä häviää pariston sisällä.",
+      "en": "At zero current E = 1.50 V. A current increase of 0.60 A reduces terminal voltage by 0.30 V. The slope is −0.50 V/A and the internal resistance is 0.50 Ω. Under load there is a voltage drop inside the cell."
+    },
+    "pages": "46–48"
+  },
+  {
+    "id": "fy6-fig-capacitor-area",
+    "lesson": "fy6-capacitance",
+    "asset": "capacitor-area.svg",
+    "title": {
+      "fi": "Kondensaattorin energia pinta-alana",
+      "en": "Capacitor energy as an area"
+    },
+    "alt": {
+      "fi": "Jännite U on pystyakselilla ja varaus Q vaaka-akselilla. Suora nousee origosta pisteeseen 12 µC, 6 V. Suoran alle jäävä kolmio on varjostettu.",
+      "en": "Voltage U is vertical and charge Q horizontal. A straight line rises from the origin to 12 µC at 6 V. The triangle below the line is shaded."
+    },
+    "caption": {
+      "fi": "Pienen lisävarauksen siirtämiseen tarvittava työ riippuu lataushetken jännitteestä. Jännite kasvaa latauksen edetessä. Kun kapasitanssi on vakio, kolmion pinta-ala antaa kenttään varastoituneen energian.",
+      "en": "The work needed to add a little charge depends on the voltage at that moment. Voltage rises as charging proceeds. For constant capacitance the area of the triangle gives the energy stored in the field."
+    },
+    "check": {
+      "fi": "Kuinka paljon energiaa kondensaattoriin on varastoitunut kuvan lopputilassa? Miksi laskussa on kerroin ½?",
+      "en": "How much energy is stored at the endpoint? Why does the calculation include a factor of ½?"
+    },
+    "answer": {
+      "fi": "Energia on ½ · 12 µC · 6 V = 36 µJ. Jännite nousee tasaisesti kuuteen volttiin, joten varauksen siirron aikana keskimääräinen jännite on 3 V.",
+      "en": "The energy is ½ × 12 µC × 6 V = 36 µJ. Voltage rises linearly to 6 V, so the average voltage over the transferred charge is 3 V."
+    },
+    "pages": "54–55"
+  },
+  {
+    "id": "fy6-fig-rc-decay",
+    "lesson": "fy6-discharge",
+    "asset": "rc-decay.svg",
+    "title": {
+      "fi": "Purkautumiskäyrän lukeminen",
+      "en": "Reading a discharge curve"
+    },
+    "alt": {
+      "fi": "Kondensaattorin jännite laskee 5 voltista eksponentiaalisesti. Hetkellä 10 s käyrällä on merkki hieman alle 2 V:n korkeudella. Aikavakio RC on 10 s.",
+      "en": "Capacitor voltage decays exponentially from 5 volts. At 10 s a marker is slightly below 2 V. The time constant RC is 10 s."
+    },
+    "caption": {
+      "fi": "Kun purkureitin resistanssi ja kapasitanssi ovat vakioita, yhden aikavakion kuluessa jännitteestä jää aina sama osuus. Käyrän loiventuessa jännite ja siten purkausvirran suuruus pienenevät.",
+      "en": "With constant discharge resistance and capacitance, the same fraction of the voltage remains after each time constant. As the curve flattens, voltage falls and so does the magnitude of the discharge current."
+    },
+    "check": {
+      "fi": "Arvioi jännite 20 sekunnin kohdalla käyttämällä 10 sekunnin kohdalla luettua osuutta. Tarkista arvio kuvasta.",
+      "en": "Estimate the voltage at 20 seconds using the fraction read at 10 seconds. Compare your estimate with the graph."
+    },
+    "answer": {
+      "fi": "Ensin jää noin 0,37 · 5 V = 1,85 V. Seuraavien 10 s:n jälkeen jää noin 0,37 · 1,85 V ≈ 0,68 V. Tämä vastaa käyrältä luettua noin 0,7 V:n arvoa.",
+      "en": "After the first 10 s about 0.37 × 5 V = 1.85 V remains. After the next 10 s about 0.37 × 1.85 V ≈ 0.68 V remains. This agrees with roughly 0.7 V on the curve."
+    },
+    "pages": "55–58"
+  },
+  {
+    "id": "fy6-fig-diode-curve",
+    "lesson": "fy6-diode",
+    "asset": "diode-curve.svg",
+    "title": {
+      "fi": "Diodin ominaiskäyrän suunnat",
+      "en": "The two directions on a diode characteristic"
+    },
+    "alt": {
+      "fi": "Vaaka-akseli on diodin jännite millivoltteina, pystyakseli sähkövirta milliampeereina. Pienillä negatiivisilla jännitteillä virta näyttää lähes nollalta. Positiivisella puolella virta kasvaa jyrkästi käyrän taipuessa ylöspäin.",
+      "en": "The horizontal axis gives diode voltage in millivolts, and the vertical axis gives current in milliamperes. At small negative voltages the current appears nearly zero. On the positive side the curve bends up and the current rises steeply."
+    },
+    "caption": {
+      "fi": "Havainnollistava käyrä kuvaa yhden diodin mahdollista käyttäytymistä vakiolämpötilassa. Estosuunnan vuotovirta on tässä mittakaavassa liian pieni erottuakseen. Päästösuunnassa virta kasvaa vähitellen ja sen jälkeen hyvin jyrkästi.",
+      "en": "This illustrative curve shows how one diode could behave at constant temperature. Its reverse leakage is too small to see on this scale. In the forward direction the current rises gradually at first, then very steeply."
+    },
+    "check": {
+      "fi": "Miksi käyrästä olisi vaikea nimetä täsmällistä jännitettä, jolla diodi alkaa johtaa? Miten kuvailisit jännitteen vaikutusta lähellä käyrän jyrkkää osaa?",
+      "en": "Why is it difficult to name an exact voltage where the diode starts to conduct? What effect does a change in voltage have on the steep part?"
+    },
+    "answer": {
+      "fi": "Virta kasvaa jatkuvasti, joten näkyvä johtamisen alku riippuu mittarin herkkyydestä ja valitusta virran tasosta. Jyrkällä osalla pienikin jännitteen muutos muuttaa virtaa paljon.",
+      "en": "The current rises continuously, so the apparent onset depends on the instrument sensitivity and the chosen current level. On the steep part a small change in voltage produces a large change in current."
+    },
+    "pages": "64–65"
+  }
+]

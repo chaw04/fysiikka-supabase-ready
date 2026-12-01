@@ -1,0 +1,4000 @@
+[
+  {
+    "id": "2022-k-1",
+    "paper": "2022-k",
+    "number": 1,
+    "points": 20,
+    "title": {
+      "fi": "Fysiikan käsitteiden monivalinnat",
+      "en": "Multiple choice across physics"
+    },
+    "primaryBook": 0,
+    "books": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "concepts": [
+      "newton",
+      "circular-motion",
+      "gases",
+      "thermodynamics",
+      "circuits",
+      "electric-power",
+      "charged-particles",
+      "momentum",
+      "mechanical-energy",
+      "mechanical-waves",
+      "resonance",
+      "sound",
+      "induction",
+      "alternating-current",
+      "photons"
+    ],
+    "skills": [
+      "mcq",
+      "explanation",
+      "calculation"
+    ],
+    "sourcePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "prompt": {
+      "fi": "Kymmenen kahden pisteen valintaa yhdistävät liikettä, lämpöoppia, sähköä, aaltoja ja kvanttifysiikkaa. Tarkastele pituushypyn kokonaisvoimaa, samansäteisen ympyräliikkeen kiihtyvyyksiä ja puhkeavan ilmapallon kaasun muutosta. Piirivertailussa oletetaan ideaalinen akku. Selvitä elektronin sähkökenttärata, kimmoisan törmäyksen säilyvät suureet ja rakennuksen perusvärähtelyn aallonpituus. Lopuksi vertaa kahden poran äänen intensiteettitasoa, generaattorin huippujännitteen riippuvuuksia ja valosähköisen ilmiön elektronien energiaa. Valitse jokaisessa kohdassa yksi vaihtoehto ja perustele harjoitellessasi, mikä mallin suure pysyy vakiona. Valintojen erilliset tilanteet ja kaikki vastausvaihtoehdot esitetään alla.",
+      "en": "Ten two-point choices connect mechanics, thermodynamics, electricity, waves and quantum physics. Examine net force during a standing long jump, centripetal acceleration on a shared-radius path and the gas change when a balloon bursts. The circuit comparison assumes an ideal battery. Determine an electron’s electric-field path, the conserved quantities in an elastic collision and the fundamental wavelength of a swaying building. Finally compare sound levels from two drills, generator peak-voltage dependencies and photoelectron energy. Choose one option in every item. During revision, justify the physical model and identify which quantities are held constant. The individual situations and complete option lists are shown below."
+    },
+    "parts": [
+      {
+        "label": "1.1",
+        "points": 2,
+        "prompt": {
+          "fi": "Vauhdittoman pituushypyn ponnistus: mihin kokonaisvoima suuntautuu?",
+          "en": "In a standing long jump, what is the direction of the net force during take-off?"
+        },
+        "answer": {
+          "fi": "Vinosti eteen- ja ylöspäin. Ponnistus muuttaa aluksi levossa olevan hyppääjän nopeutta sekä eteen että ylös; kokonaisvoima on kiihtyvyyden suuntainen.",
+          "en": "Diagonally forwards and upwards. Take-off gives an initially stationary jumper both forward and upward velocity; the net force has the acceleration direction."
+        },
+        "tex": [],
+        "concepts": [
+          "newton"
+        ]
+      },
+      {
+        "label": "1.2",
+        "points": 2,
+        "prompt": {
+          "fi": "Samalla ympyräradalla autot kulkevat nopeuksilla 20 km/h ja 40 km/h. Mikä kiihtyvyyssuhde vastaa tasaista ympyräliikettä?",
+          "en": "Cars travel on the same circular path at 20 km/h and 40 km/h. Which acceleration ratio applies to uniform circular motion?"
+        },
+        "answer": {
+          "fi": "B:n kiihtyvyys on nelinkertainen. Normaalikiihtyvyys on v²/r. Samalla säteellä nopeuden kaksinkertaistaminen nelinkertaistaa sen.",
+          "en": "B has four times the acceleration. Centripetal acceleration is v²/r; doubling speed at fixed radius multiplies it by four."
+        },
+        "tex": [],
+        "concepts": [
+          "circular-motion"
+        ]
+      },
+      {
+        "label": "1.3",
+        "points": 2,
+        "prompt": {
+          "fi": "Miten ilmapallon sisäinen ilma muuttuu pallon puhjetessa äkillisesti?",
+          "en": "What happens to the air inside a balloon when it bursts suddenly?"
+        },
+        "answer": {
+          "fi": "Tilavuus kasvaa ja lämpötila laskee. Nopeassa laajenemisessa lämpöä siirtyy vähän. Kaasu tekee työtä ympäristöön, joten sen sisäenergia ja lämpötila pienenevät.",
+          "en": "Volume increases and temperature decreases. There is little heat transfer during the rapid expansion. The gas does work on its surroundings, reducing its internal energy and temperature."
+        },
+        "tex": [],
+        "concepts": [
+          "gases",
+          "thermodynamics"
+        ]
+      },
+      {
+        "label": "1.4",
+        "points": 2,
+        "prompt": {
+          "fi": "Yhdessä piirissä on yksi lamppu ja toisessa kaksi samanlaista lamppua rinnan. Akut ovat samanlaiset. Mikä on kokeen ideaalisen akun mallin vastaus?",
+          "en": "One circuit has one lamp, another has two identical lamps in parallel; batteries are identical. Which answer applies in the exam’s ideal-battery model?"
+        },
+        "answer": {
+          "fi": "Kaikki kolme ovat yhtä kirkkaita. Kun akun sisäinen resistanssi jätetään huomiotta, jokaisen lampun napajännite on sama. Samat lamput ottavat saman tehon. Todellisen akun jännitealenema voi muuttaa vertailua.",
+          "en": "All three are equally bright. Neglecting internal battery resistance gives the same voltage across each lamp and therefore the same power. Voltage sag in a real battery can alter the comparison."
+        },
+        "tex": [],
+        "concepts": [
+          "circuits",
+          "electric-power"
+        ]
+      },
+      {
+        "label": "1.5",
+        "points": 2,
+        "prompt": {
+          "fi": "Elektroni saapuu homogeeniseen sähkökenttään kohtisuorasti kenttäviivoja vastaan. Miten sen rata muuttuu?",
+          "en": "An electron enters a uniform electric field perpendicular to its field lines. How does its path change?"
+        },
+        "answer": {
+          "fi": "Rata kaareutuu ja liike lähestyy kenttäviivojen suuntaa. Sähköinen voima on vakiokentässä vakiosuuntainen ja elektronilla kenttää vastaan. Alkuperäinen poikittainen nopeus säilyy, mutta kentän suuntainen komponentti kasvaa; rata on paraabeli.",
+          "en": "The path curves and its motion approaches a field-line direction. The electric force has a constant direction, opposite to the field for an electron. The initial transverse velocity remains while the field-axis component grows, producing a parabola."
+        },
+        "tex": [],
+        "concepts": [
+          "charged-particles"
+        ]
+      },
+      {
+        "label": "1.6",
+        "points": 2,
+        "prompt": {
+          "fi": "Samanmassaiset biljardipallot törmäävät kimmoisasti. Mitkä koko systeemin suureet säilyvät?",
+          "en": "Identical billiard balls collide elastically. Which quantities of the complete system are conserved?"
+        },
+        "answer": {
+          "fi": "Sekä liikemäärä että liike-energia. Ulkoiset impulssit ovat törmäyksen aikana vähäisiä, joten kokonaisliikemäärä säilyy. Kimmoisuus tarkoittaa lisäksi kokonaisliike-energian säilymistä.",
+          "en": "Both momentum and kinetic energy. Negligible external impulse conserves total momentum. An elastic collision also conserves total kinetic energy."
+        },
+        "tex": [],
+        "concepts": [
+          "momentum",
+          "mechanical-energy"
+        ]
+      },
+      {
+        "label": "1.7",
+        "points": 2,
+        "prompt": {
+          "fi": "400 m korkea rakennus värähtelee perusmuodossaan: tyvi on solmu ja huippu kupu. Mikä on aallonpituus?",
+          "en": "A 400 m building sways in its fundamental mode, with a node at the base and antinode at the top. What is the wavelength?"
+        },
+        "answer": {
+          "fi": "1 600 m. Solmun ja lähimmän kuvun väli on neljäsosa aallonpituudesta. Siis λ = 4 × 400 m = 1 600 m.",
+          "en": "1 600 m. The distance from a node to the nearest antinode is one quarter wavelength, so λ = 4 × 400 m = 1 600 m."
+        },
+        "tex": [],
+        "concepts": [
+          "mechanical-waves",
+          "resonance"
+        ]
+      },
+      {
+        "label": "1.8",
+        "points": 2,
+        "prompt": {
+          "fi": "Yhden katuporan intensiteettitaso 10 metrissä on 100 dB. Mikä on kahden samanlaisen poran yhteinen taso samalla etäisyydellä?",
+          "en": "One road drill produces 100 dB at 10 m. What level do two identical drills produce at that distance?"
+        },
+        "answer": {
+          "fi": "103 dB. Riippumattomien lähteiden intensiteetit summautuvat. Tason lisäys on 10 log10(2) ≈ 3 dB, joten tulos on 103 dB.",
+          "en": "103 dB. Independent-source intensities add. The increase is 10 log10(2) ≈ 3 dB, giving 103 dB."
+        },
+        "tex": [],
+        "concepts": [
+          "sound"
+        ]
+      },
+      {
+        "label": "1.9",
+        "points": 2,
+        "prompt": {
+          "fi": "Mikä muutos kasvattaa pyörivään silmukkaan indusoituvan jännitteen huippuarvoa eniten?",
+          "en": "Which change increases the peak emf of a rotating coil the most?"
+        },
+        "answer": {
+          "fi": "Pyörimisnopeus nelinkertaistetaan. Huippuarvo on NABω. Nelinkertainen kulmanopeus antaa nelinkertaisen huippujännitteen, suuremman muutoksen kuin muut vaihtoehdot.",
+          "en": "Multiply the rotational speed by four. The peak is NABω. Four times the angular speed gives four times the peak voltage, exceeding the other listed changes."
+        },
+        "tex": [],
+        "concepts": [
+          "induction",
+          "alternating-current"
+        ]
+      },
+      {
+        "label": "1.10",
+        "points": 2,
+        "prompt": {
+          "fi": "Laserpulssi irrottaa metallista elektroneja. Millä muutoksella niiden suurin liike-energia kasvaa?",
+          "en": "A laser pulse ejects electrons from a metal. Which change increases their maximum kinetic energy?"
+        },
+        "answer": {
+          "fi": "Suurempi taajuus. Valosähköisessä ilmiössä elektronin suurin liike-energia on hf − W. Taajuuden kasvatus nostaa yhden fotonin energiaa; intensiteetti tai kesto lisää lähinnä elektronien määrää.",
+          "en": "Higher frequency. In the photoelectric effect, maximum kinetic energy is hf − W. Higher frequency raises each photon’s energy; intensity or duration mainly increases the electron count."
+        },
+        "tex": [],
+        "concepts": [
+          "photons"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Käytä jokaiseen valintaan yhtä selkeää periaatetta: Newtonin laki, säilymislaki, piirimalli, aaltoyhtälö tai fotonimalli.",
+      "en": "Use one clear principle for each choice: Newton’s law, a conservation law, a circuit model, a wave relation or the photon model."
+    },
+    "formulas": [],
+    "pitfall": {
+      "fi": "Älä lisää desibelejä suoraan tai sekoita valon intensiteettiä yhden fotonin energiaan. Lampuissa ilmoita ideaalisen akun oletus.",
+      "en": "Do not add decibel values directly or confuse light intensity with single-photon energy. State the ideal-battery assumption for the lamps."
+    },
+    "needsOriginal": false,
+    "mcq": [
+      {
+        "id": "2022-k-1.1",
+        "label": "1.1",
+        "points": 2,
+        "book": 4,
+        "concepts": [
+          "newton"
+        ],
+        "question": {
+          "fi": "Vauhdittoman pituushypyn ponnistus: mihin kokonaisvoima suuntautuu?",
+          "en": "In a standing long jump, what is the direction of the net force during take-off?"
+        },
+        "options": [
+          {
+            "fi": "Kokonaisvoima on nolla",
+            "en": "The net force is zero"
+          },
+          {
+            "fi": "Vinosti eteen- ja ylöspäin",
+            "en": "Diagonally forwards and upwards"
+          },
+          {
+            "fi": "Suoraan ylöspäin",
+            "en": "Vertically upwards"
+          },
+          {
+            "fi": "Suoraan eteenpäin",
+            "en": "Horizontally forwards"
+          }
+        ],
+        "correctIndex": 1,
+        "explanation": {
+          "fi": "Ponnistus muuttaa aluksi levossa olevan hyppääjän nopeutta sekä eteen että ylös; kokonaisvoima on kiihtyvyyden suuntainen.",
+          "en": "Take-off gives an initially stationary jumper both forward and upward velocity; the net force has the acceleration direction."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          4
+        ]
+      },
+      {
+        "id": "2022-k-1.2",
+        "label": "1.2",
+        "points": 2,
+        "book": 5,
+        "concepts": [
+          "circular-motion"
+        ],
+        "question": {
+          "fi": "Samalla ympyräradalla autot kulkevat nopeuksilla 20 km/h ja 40 km/h. Mikä kiihtyvyyssuhde vastaa tasaista ympyräliikettä?",
+          "en": "Cars travel on the same circular path at 20 km/h and 40 km/h. Which acceleration ratio applies to uniform circular motion?"
+        },
+        "options": [
+          {
+            "fi": "B:n kiihtyvyys on nelinkertainen",
+            "en": "B has four times the acceleration"
+          },
+          {
+            "fi": "B:n kiihtyvyys on noin 1,4-kertainen",
+            "en": "B has about 1.4 times the acceleration"
+          },
+          {
+            "fi": "B:n kiihtyvyys on kaksinkertainen",
+            "en": "B has twice the acceleration"
+          },
+          {
+            "fi": "Kiihtyvyydet ovat yhtä suuret",
+            "en": "The accelerations are equal"
+          }
+        ],
+        "correctIndex": 0,
+        "explanation": {
+          "fi": "Normaalikiihtyvyys on v²/r. Samalla säteellä nopeuden kaksinkertaistaminen nelinkertaistaa sen.",
+          "en": "Centripetal acceleration is v²/r; doubling speed at fixed radius multiplies it by four."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          4
+        ]
+      },
+      {
+        "id": "2022-k-1.3",
+        "label": "1.3",
+        "points": 2,
+        "book": 3,
+        "concepts": [
+          "gases",
+          "thermodynamics"
+        ],
+        "question": {
+          "fi": "Miten ilmapallon sisäinen ilma muuttuu pallon puhjetessa äkillisesti?",
+          "en": "What happens to the air inside a balloon when it bursts suddenly?"
+        },
+        "options": [
+          {
+            "fi": "Tilavuus ja lämpötila kasvavat",
+            "en": "Volume and temperature increase"
+          },
+          {
+            "fi": "Tilavuus kasvaa ja lämpötila laskee",
+            "en": "Volume increases and temperature decreases"
+          },
+          {
+            "fi": "Tilavuus kasvaa, lämpötila ei muutu",
+            "en": "Volume increases at constant temperature"
+          },
+          {
+            "fi": "Tilavuus ei muutu, lämpötila kasvaa",
+            "en": "Volume stays constant and temperature increases"
+          }
+        ],
+        "correctIndex": 1,
+        "explanation": {
+          "fi": "Nopeassa laajenemisessa lämpöä siirtyy vähän. Kaasu tekee työtä ympäristöön, joten sen sisäenergia ja lämpötila pienenevät.",
+          "en": "There is little heat transfer during the rapid expansion. The gas does work on its surroundings, reducing its internal energy and temperature."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          4
+        ]
+      },
+      {
+        "id": "2022-k-1.4",
+        "label": "1.4",
+        "points": 2,
+        "book": 6,
+        "concepts": [
+          "circuits",
+          "electric-power"
+        ],
+        "question": {
+          "fi": "Yhdessä piirissä on yksi lamppu ja toisessa kaksi samanlaista lamppua rinnan. Akut ovat samanlaiset. Mikä on kokeen ideaalisen akun mallin vastaus?",
+          "en": "One circuit has one lamp, another has two identical lamps in parallel; batteries are identical. Which answer applies in the exam’s ideal-battery model?"
+        },
+        "options": [
+          {
+            "fi": "Kaikki kolme ovat yhtä kirkkaita",
+            "en": "All three are equally bright"
+          },
+          {
+            "fi": "Rinnakkaisten lamppujen kirkkaudet eroavat",
+            "en": "The parallel lamps have different brightnesses"
+          },
+          {
+            "fi": "Yksittäinen lamppu on kirkkain, rinnakkaiset yhtä kirkkaita",
+            "en": "The single lamp is brightest; the parallel lamps are equally bright"
+          },
+          {
+            "fi": "Yksittäinen lamppu on himmein, rinnakkaiset yhtä kirkkaita",
+            "en": "The single lamp is dimmest; the parallel lamps are equally bright"
+          }
+        ],
+        "correctIndex": 0,
+        "explanation": {
+          "fi": "Kun akun sisäinen resistanssi jätetään huomiotta, jokaisen lampun napajännite on sama. Samat lamput ottavat saman tehon. Todellisen akun jännitealenema voi muuttaa vertailua.",
+          "en": "Neglecting internal battery resistance gives the same voltage across each lamp and therefore the same power. Voltage sag in a real battery can alter the comparison."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          5
+        ],
+        "ambiguity": {
+          "fi": "Alkuperäinen tehtävänanto ei ilmoita akun sisäistä resistanssia. Kokeen ilmoitettu oikea vaihtoehto on kaikki yhtä kirkkaita; se käyttää ideaalisen akun mallia. Merkittävä sisäinen resistanssi voi tehdä yksittäisestä lampusta kirkkaamman. Harjoitus sanoo ideaalioletuksen näkyviin.",
+          "en": "The original does not specify internal battery resistance. The stated exam key selects equal brightness, using the ideal-battery model. Significant internal resistance can make the single lamp brighter. This revision question makes the ideal assumption explicit."
+        }
+      },
+      {
+        "id": "2022-k-1.5",
+        "label": "1.5",
+        "points": 2,
+        "book": 7,
+        "concepts": [
+          "charged-particles"
+        ],
+        "question": {
+          "fi": "Elektroni saapuu homogeeniseen sähkökenttään kohtisuorasti kenttäviivoja vastaan. Miten sen rata muuttuu?",
+          "en": "An electron enters a uniform electric field perpendicular to its field lines. How does its path change?"
+        },
+        "options": [
+          {
+            "fi": "Rata muuttuu ympyräksi",
+            "en": "It follows a circle"
+          },
+          {
+            "fi": "Liike jatkuu suoraviivaisena",
+            "en": "It continues in a straight line"
+          },
+          {
+            "fi": "Rata kaareutuu ja liike lähestyy kenttäviivojen suuntaa",
+            "en": "The path curves and its motion approaches a field-line direction"
+          },
+          {
+            "fi": "Elektroni pysähtyy",
+            "en": "It stops"
+          }
+        ],
+        "correctIndex": 2,
+        "explanation": {
+          "fi": "Sähköinen voima on vakiokentässä vakiosuuntainen ja elektronilla kenttää vastaan. Alkuperäinen poikittainen nopeus säilyy, mutta kentän suuntainen komponentti kasvaa; rata on paraabeli.",
+          "en": "The electric force has a constant direction, opposite to the field for an electron. The initial transverse velocity remains while the field-axis component grows, producing a parabola."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          5
+        ]
+      },
+      {
+        "id": "2022-k-1.6",
+        "label": "1.6",
+        "points": 2,
+        "book": 4,
+        "concepts": [
+          "momentum",
+          "mechanical-energy"
+        ],
+        "question": {
+          "fi": "Samanmassaiset biljardipallot törmäävät kimmoisasti. Mitkä koko systeemin suureet säilyvät?",
+          "en": "Identical billiard balls collide elastically. Which quantities of the complete system are conserved?"
+        },
+        "options": [
+          {
+            "fi": "Ei liikemäärä eikä liike-energia",
+            "en": "Neither momentum nor kinetic energy"
+          },
+          {
+            "fi": "Liikemäärä, mutta ei liike-energia",
+            "en": "Momentum but not kinetic energy"
+          },
+          {
+            "fi": "Sekä liikemäärä että liike-energia",
+            "en": "Both momentum and kinetic energy"
+          },
+          {
+            "fi": "Liike-energia, mutta ei liikemäärä",
+            "en": "Kinetic energy but not momentum"
+          }
+        ],
+        "correctIndex": 2,
+        "explanation": {
+          "fi": "Ulkoiset impulssit ovat törmäyksen aikana vähäisiä, joten kokonaisliikemäärä säilyy. Kimmoisuus tarkoittaa lisäksi kokonaisliike-energian säilymistä.",
+          "en": "Negligible external impulse conserves total momentum. An elastic collision also conserves total kinetic energy."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          5
+        ]
+      },
+      {
+        "id": "2022-k-1.7",
+        "label": "1.7",
+        "points": 2,
+        "book": 5,
+        "concepts": [
+          "mechanical-waves",
+          "resonance"
+        ],
+        "question": {
+          "fi": "400 m korkea rakennus värähtelee perusmuodossaan: tyvi on solmu ja huippu kupu. Mikä on aallonpituus?",
+          "en": "A 400 m building sways in its fundamental mode, with a node at the base and antinode at the top. What is the wavelength?"
+        },
+        "options": [
+          {
+            "fi": "1 600 m",
+            "en": "1 600 m"
+          },
+          {
+            "fi": "400 m",
+            "en": "400 m"
+          },
+          {
+            "fi": "800 m",
+            "en": "800 m"
+          },
+          {
+            "fi": "200 m",
+            "en": "200 m"
+          }
+        ],
+        "correctIndex": 0,
+        "explanation": {
+          "fi": "Solmun ja lähimmän kuvun väli on neljäsosa aallonpituudesta. Siis λ = 4 × 400 m = 1 600 m.",
+          "en": "The distance from a node to the nearest antinode is one quarter wavelength, so λ = 4 × 400 m = 1 600 m."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          5
+        ]
+      },
+      {
+        "id": "2022-k-1.8",
+        "label": "1.8",
+        "points": 2,
+        "book": 5,
+        "concepts": [
+          "sound"
+        ],
+        "question": {
+          "fi": "Yhden katuporan intensiteettitaso 10 metrissä on 100 dB. Mikä on kahden samanlaisen poran yhteinen taso samalla etäisyydellä?",
+          "en": "One road drill produces 100 dB at 10 m. What level do two identical drills produce at that distance?"
+        },
+        "options": [
+          {
+            "fi": "110 dB",
+            "en": "110 dB"
+          },
+          {
+            "fi": "103 dB",
+            "en": "103 dB"
+          },
+          {
+            "fi": "200 dB",
+            "en": "200 dB"
+          },
+          {
+            "fi": "141 dB",
+            "en": "141 dB"
+          }
+        ],
+        "correctIndex": 1,
+        "explanation": {
+          "fi": "Riippumattomien lähteiden intensiteetit summautuvat. Tason lisäys on 10 log10(2) ≈ 3 dB, joten tulos on 103 dB.",
+          "en": "Independent-source intensities add. The increase is 10 log10(2) ≈ 3 dB, giving 103 dB."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          6
+        ]
+      },
+      {
+        "id": "2022-k-1.9",
+        "label": "1.9",
+        "points": 2,
+        "book": 7,
+        "concepts": [
+          "induction",
+          "alternating-current"
+        ],
+        "question": {
+          "fi": "Mikä muutos kasvattaa pyörivään silmukkaan indusoituvan jännitteen huippuarvoa eniten?",
+          "en": "Which change increases the peak emf of a rotating coil the most?"
+        },
+        "options": [
+          {
+            "fi": "Pinta-ala kolminkertaistetaan",
+            "en": "Triple the loop area"
+          },
+          {
+            "fi": "Pyöritysaika viisinkertaistetaan",
+            "en": "Multiply the rotation time by five"
+          },
+          {
+            "fi": "Pyörimisnopeus nelinkertaistetaan",
+            "en": "Multiply the rotational speed by four"
+          },
+          {
+            "fi": "Magneettivuon tiheys kaksinkertaistetaan",
+            "en": "Double the magnetic flux density"
+          }
+        ],
+        "correctIndex": 2,
+        "explanation": {
+          "fi": "Huippuarvo on NABω. Nelinkertainen kulmanopeus antaa nelinkertaisen huippujännitteen, suuremman muutoksen kuin muut vaihtoehdot.",
+          "en": "The peak is NABω. Four times the angular speed gives four times the peak voltage, exceeding the other listed changes."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          6
+        ]
+      },
+      {
+        "id": "2022-k-1.10",
+        "label": "1.10",
+        "points": 2,
+        "book": 8,
+        "concepts": [
+          "photons"
+        ],
+        "question": {
+          "fi": "Laserpulssi irrottaa metallista elektroneja. Millä muutoksella niiden suurin liike-energia kasvaa?",
+          "en": "A laser pulse ejects electrons from a metal. Which change increases their maximum kinetic energy?"
+        },
+        "options": [
+          {
+            "fi": "Suurempi aallonpituus",
+            "en": "Longer wavelength"
+          },
+          {
+            "fi": "Suurempi taajuus",
+            "en": "Higher frequency"
+          },
+          {
+            "fi": "Pidempi pulssi",
+            "en": "Longer pulse duration"
+          },
+          {
+            "fi": "Suurempi intensiteetti",
+            "en": "Higher intensity"
+          }
+        ],
+        "correctIndex": 1,
+        "explanation": {
+          "fi": "Valosähköisessä ilmiössä elektronin suurin liike-energia on hf − W. Taajuuden kasvatus nostaa yhden fotonin energiaa; intensiteetti tai kesto lisää lähinnä elektronien määrää.",
+          "en": "In the photoelectric effect, maximum kinetic energy is hf − W. Higher frequency raises each photon’s energy; intensity or duration mainly increases the electron count."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2022-k-2",
+    "paper": "2022-k",
+    "number": 2,
+    "points": 15,
+    "title": {
+      "fi": "Tuulivoimala",
+      "en": "Wind turbine"
+    },
+    "primaryBook": 4,
+    "books": [
+      4
+    ],
+    "concepts": [
+      "work-power",
+      "data-analysis",
+      "experimental-method"
+    ],
+    "skills": [
+      "graph",
+      "data",
+      "calculation",
+      "explanation"
+    ],
+    "sourcePages": [
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "prompt": {
+      "fi": "Tuulivoimaloiden valmistajien ilmoittamat tehot ja roottorikoot muodostavat vertailuaineiston. Tehtävässä erotetaan roottorin halkaisija sen pyyhkäisemästä pinta-alasta ja selvitetään tyypillinen riippuvuus sovittamalla kuvaajaan malli. Täydellinen alkuperäinen taulukko tarvitaan sovitteen tuottamiseen; yhden yksittäisen turbiinin suhdeluku ei korvaa koko aineiston käsittelyä. Laske turbiinien pyyhkäisypinta-alat aineiston halkaisijoista, sovita teho pinta-alan funktiona ja arvioi tehon lisäys, kun ala kasvaa 25 m². Nimeä kolme tuulivoimalan suunnittelussa tai rakentamisessa tarvittavaa fysikaalista asiantuntemusaluetta. Perustele lisäksi nimettyjen asiantuntemusalojen yhteys voimalan todelliseen toimintaan.",
+      "en": "Manufacturers’ power ratings and rotor dimensions form the comparison dataset. Distinguish rotor diameter from swept area, then determine the typical relationship by fitting a model to a graph. The complete original table is needed to reproduce the fit; the power-to-area ratio of one turbine does not replace analysing the whole dataset. Compute swept areas from the supplied rotor diameters, fit power against area and estimate the power gain for an area increase of 25 m². Name three fields of physical expertise needed in wind-turbine design or construction."
+    },
+    "parts": [
+      {
+        "label": "2.1",
+        "points": 12,
+        "prompt": {
+          "fi": "Laske turbiinien pyyhkäisypinta-alat aineiston halkaisijoista, sovita teho pinta-alan funktiona ja arvioi tehon lisäys, kun ala kasvaa 25 m².",
+          "en": "Compute swept areas from the supplied rotor diameters, fit power against area and estimate the power gain for an area increase of 25 m²."
+        },
+        "answer": {
+          "fi": "Laske A = π(d/2)² jokaiselle riville ja piirrä mittauspisteet P(A)-koordinaatistoon yksiköineen. Lineaarisen sovitteen kulmakerroin on noin 0,3633 kW/m². Siksi 25 m²:n lisäys vastaa teholisäystä 9,1 kW.",
+          "en": "Calculate A = π(d/2)² for every row and plot P versus A with labelled units. A straight-line fit gives a slope near 0.3633 kW/m². Multiplying by 25 m² gives a power increase of 9.1 kW."
+        },
+        "tex": [
+          "A=\\pi(d/2)^2",
+          "\\Delta P=k\\Delta A\\approx9.1\\,\\mathrm{kW}"
+        ],
+        "concepts": [
+          "work-power",
+          "data-analysis"
+        ]
+      },
+      {
+        "label": "2.2",
+        "points": 3,
+        "prompt": {
+          "fi": "Nimeä kolme tuulivoimalan suunnittelussa tai rakentamisessa tarvittavaa fysikaalista asiantuntemusaluetta.",
+          "en": "Name three fields of physical expertise needed in wind-turbine design or construction."
+        },
+        "answer": {
+          "fi": "Esimerkiksi aerodynamiikka käsittelee ilmavirtauksia, sähkötekniikka generaattoria ja sähköverkkoon liittämistä, ja lujuusoppi lapojen sekä tornin kestävyyttä.",
+          "en": "For example, aerodynamics describes airflow, electrical engineering covers the generator and grid connection, and structural mechanics addresses blade and tower strength."
+        },
+        "tex": [],
+        "concepts": [
+          "experimental-method"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Muunna ensin geometrinen suure sopivaksi selittäväksi muuttujaksi. Sovitteen kulmakerroin kertoo muutoksen eikä vakiotermi vaikuta tehon lisäykseen.",
+      "en": "First transform the geometric quantity into the appropriate explanatory variable. The fitted slope determines the change; the intercept does not affect the power increment."
+    },
+    "formulas": [
+      "A=\\pi r^2",
+      "P=kA+b"
+    ],
+    "pitfall": {
+      "fi": "Älä sovita tehoa suoraan halkaisijan funktiona tai yhdistä mittauspisteitä murtoviivalla.",
+      "en": "Do not fit power directly against diameter or join measured points with a broken line."
+    },
+    "needsOriginal": true,
+    "mcq": []
+  },
+  {
+    "id": "2022-k-3",
+    "paper": "2022-k",
+    "number": 3,
+    "points": 15,
+    "title": {
+      "fi": "Kaasun puristus",
+      "en": "Gas compression"
+    },
+    "primaryBook": 3,
+    "books": [
+      3
+    ],
+    "concepts": [
+      "gases",
+      "thermodynamics"
+    ],
+    "skills": [
+      "calculation",
+      "explanation"
+    ],
+    "sourcePages": [
+      19,
+      20,
+      21,
+      22
+    ],
+    "prompt": {
+      "fi": "Sylinterin kevyt mäntä sulkee sisäänsä ulkoilmaa. Ilma puristetaan nopeasti, minkä jälkeen mäntä lukitaan ja sylinteri tuodaan lämpimämpään huoneeseen. Tarkastele kolmea erillistä tilaa: ennen puristusta, heti puristuksen jälkeen ja pitkän odotuksen jälkeen. Vaikka laboratorio on alkuperäistä ulkoilmaa lämpimämpi, se voi silti jäähdyttää puristuksessa huomattavasti kuumentunutta kaasua. 1,1 litraa ilmaa on aluksi 5,0 °C:ssa ja 101 kPa:ssa. Se puristetaan 0,38 litraan ja 447 kPa:iin. Mäntä lukitaan. Mikä on paine lämpötilan tasaannuttua 24 °C:een? Selitä työn ja lämmön avulla, miten kaasun sisäenergia muuttuu nopean puristuksen aikana ja laboratorion lämpötilaan tasaantumisessa.",
+      "en": "A cylinder’s freely moving piston encloses outside air. The gas is rapidly compressed, the piston is locked, and the cylinder is brought into a warmer laboratory. Keep three states distinct: before compression, immediately after compression, and after a long wait. Although the laboratory is warmer than the initial outdoor air, it can still cool the gas that became much hotter during compression. Initially, 1.1 L of air is at 5.0 °C and 101 kPa. It is compressed to 0.38 L and 447 kPa, then locked. Find the pressure after equilibrating at 24 °C. Use work and heat to explain the internal-energy changes during rapid compression and subsequent equilibration with the laboratory."
+    },
+    "parts": [
+      {
+        "label": "3.1",
+        "points": 8,
+        "prompt": {
+          "fi": "1,1 litraa ilmaa on aluksi 5,0 °C:ssa ja 101 kPa:ssa. Se puristetaan 0,38 litraan ja 447 kPa:iin. Mäntä lukitaan. Mikä on paine lämpötilan tasaannuttua 24 °C:een?",
+          "en": "Initially, 1.1 L of air is at 5.0 °C and 101 kPa. It is compressed to 0.38 L and 447 kPa, then locked. Find the pressure after equilibrating at 24 °C."
+        },
+        "answer": {
+          "fi": "Kiinteän ainemäärän ideaalikaasulle pV/T on vakio. Vertaa suoraan alku- ja lopputilaa: p₃ = p₁V₁T₃/(T₁V₃) ≈ 312 kPa, eli kahdella merkitsevällä numerolla 310 kPa. Puristuksen välitilan paine ei ole tarpeen tässä vertailussa.",
+          "en": "For a fixed amount of ideal gas, pV/T is constant. Comparing the initial and final states gives p₃ = p₁V₁T₃/(T₁V₃) ≈ 312 kPa, or 310 kPa to two significant figures. The intermediate compressed pressure is not needed for this direct comparison."
+        },
+        "tex": [
+          "p_3=\\frac{p_1V_1T_3}{T_1V_3}\\approx310\\,\\mathrm{kPa}"
+        ],
+        "concepts": [
+          "gases"
+        ]
+      },
+      {
+        "label": "3.2",
+        "points": 7,
+        "prompt": {
+          "fi": "Selitä työn ja lämmön avulla, miten kaasun sisäenergia muuttuu nopean puristuksen aikana ja laboratorion lämpötilaan tasaantumisessa.",
+          "en": "Use work and heat to explain the internal-energy changes during rapid compression and subsequent equilibration with the laboratory."
+        },
+        "answer": {
+          "fi": "Nopea puristus on likimain adiabaattinen: kaasuun tehty positiivinen työ kasvattaa sisäenergiaa ja nostaa lämpötilan noin 425 K:iin. Lukituksen jälkeen tilavuus ei muutu, joten rajapintatyötä ei tehdä. Kaasu jäähtyy 297 K:iin luovuttamalla lämpöä ympäristöön; sisäenergia pienenee.",
+          "en": "Rapid compression is approximately adiabatic: positive work done on the gas raises its internal energy and temperature to about 425 K. With the piston locked, there is no boundary work. The gas then cools to 297 K by transferring heat to the room, decreasing its internal energy."
+        },
+        "tex": [
+          "\\Delta U=Q+W_{\\mathrm{on}}",
+          "T_2=\\frac{p_2V_2T_1}{p_1V_1}\\approx425\\,\\mathrm{K}"
+        ],
+        "concepts": [
+          "thermodynamics",
+          "gases"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Ratkaise tilanyhtälöllä lopputilan paine ja tarvittaessa välitilan lämpötila. Määritä lämmön ja työn etumerkit erikseen kummassakin vaiheessa.",
+      "en": "Use the gas law for the final pressure and, if needed, the intermediate temperature. Determine heat and work signs separately for each stage."
+    },
+    "formulas": [
+      "\\frac{pV}{T}=\\mathrm{constant}",
+      "\\Delta U=Q+W_{\\mathrm{on}}"
+    ],
+    "pitfall": {
+      "fi": "Lämpötilat on muutettava kelvineiksi. Huoneeseen tuominen ei tässä tarkoita, että puristettu kaasu lämpenisi.",
+      "en": "Convert gas-law temperatures to kelvin. Bringing the cylinder indoors does not mean the compressed gas warms up."
+    },
+    "needsOriginal": false,
+    "mcq": []
+  },
+  {
+    "id": "2022-k-4",
+    "paper": "2022-k",
+    "number": 4,
+    "points": 15,
+    "title": {
+      "fi": "Valovastus",
+      "en": "Light-dependent resistor"
+    },
+    "primaryBook": 6,
+    "books": [
+      6
+    ],
+    "concepts": [
+      "circuits",
+      "semiconductors",
+      "electrical-measurement",
+      "measurement"
+    ],
+    "skills": [
+      "experiment",
+      "calculation",
+      "explanation"
+    ],
+    "sourcePages": [
+      23,
+      24,
+      25,
+      26
+    ],
+    "prompt": {
+      "fi": "Valovastuksen resistanssi riippuu valaistuksesta. Alkuperäisessä simulaatiossa 5 V:n lähde, sarjavastus, valovastus ja LED muodostavat hämäräkytkimen: LED syttyy valaistuksen vähentyessä. Selvitä toiminnan raja mittauksin ja päättele komponenttien arvot jännitteistä sekä virroista. Käytä simulaation kytkentäkaaviota ja muista erottaa LEDin johtava tila siitä tilasta, jossa se ei johda. Tutki alkuperäisestä LDR-LED-simulaatiosta suurin valaistusvoimakkuus, jolla LED vielä palaa. Määritä LEDin kynnysjännite. Lähdejännite on 5 V ja palavan LEDin kanssa sarjassa olevan vastuksen jännite 2,900 V. Kun valaistus on 540 lx, vastuksen jännite on 4,591 V ja piirin virta 0,675 mA. Laske R₁ ja R_LDR. Miten valovastuksen resistanssi muuttuu valaistuksen kasvaessa alueella, jolla LED ei pala? Perustele havainto piirimallilla.",
+      "en": "An LDR changes resistance with illumination. The original simulation combines a 5 V supply, a series resistor, an LDR and an LED into a dark-activated circuit. Determine its switching point by measurement and infer component values from voltage and current readings. Use the simulated circuit diagram and distinguish the conducting-LED state from the LED-off state. Use the original LDR–LED simulation to find the highest illuminance at which the LED remains on. Determine the LED threshold voltage when the supply is 5 V and the series-resistor voltage while the LED is on is 2.900 V. At 540 lx, the resistor voltage is 4.591 V and circuit current is 0.675 mA. Find R₁ and R_LDR. How does the LDR resistance change with increasing illuminance while the LED is off? Justify using the circuit model."
+    },
+    "parts": [
+      {
+        "label": "4.1",
+        "points": 3,
+        "prompt": {
+          "fi": "Tutki alkuperäisestä LDR-LED-simulaatiosta suurin valaistusvoimakkuus, jolla LED vielä palaa.",
+          "en": "Use the original LDR–LED simulation to find the highest illuminance at which the LED remains on."
+        },
+        "answer": {
+          "fi": "Säädä valaistusta syttymisrajan ympärillä. Simulaatiossa LED palaa 24,3 lx:ssa mutta ei 24,4 lx:ssa. Kokeen lähtötietojen tarkkuuteen sopiva tulos on noin 24 lx.",
+          "en": "Vary illuminance near the switching point. The simulation shows the LED on at 24.3 lx and off at 24.4 lx. A result consistent with the data precision is approximately 24 lx."
+        },
+        "tex": [],
+        "concepts": [
+          "circuits",
+          "semiconductors",
+          "measurement"
+        ]
+      },
+      {
+        "label": "4.2",
+        "points": 3,
+        "prompt": {
+          "fi": "Määritä LEDin kynnysjännite. Lähdejännite on 5 V ja palavan LEDin kanssa sarjassa olevan vastuksen jännite 2,900 V.",
+          "en": "Determine the LED threshold voltage when the supply is 5 V and the series-resistor voltage while the LED is on is 2.900 V."
+        },
+        "answer": {
+          "fi": "Silmukkalain mukaan lähdejännite jakautuu sarjavastuksen ja LEDin yli. LEDin jännite on 5 V − 2,900 V = 2,1 V.",
+          "en": "Kirchhoff’s loop law divides the supply voltage between the series resistor and LED: 5 V − 2.900 V = 2.1 V."
+        },
+        "tex": [
+          "U_{\\mathrm{LED}}=E-U_1=2.1\\,\\mathrm{V}"
+        ],
+        "concepts": [
+          "circuits",
+          "semiconductors"
+        ]
+      },
+      {
+        "label": "4.3",
+        "points": 4,
+        "prompt": {
+          "fi": "Kun valaistus on 540 lx, vastuksen jännite on 4,591 V ja piirin virta 0,675 mA. Laske R₁ ja R_LDR.",
+          "en": "At 540 lx, the resistor voltage is 4.591 V and circuit current is 0.675 mA. Find R₁ and R_LDR."
+        },
+        "answer": {
+          "fi": "LED ei tällöin johda, joten sama virta kulkee sarjavastuksen ja valovastuksen kautta. R₁ = 4,591 V / 0,675 mA ≈ 6,8 kΩ. Valovastuksen jännite on 0,409 V, joten R_LDR ≈ 610 Ω.",
+          "en": "The LED is off, so the same current passes through the series resistor and LDR. R₁ = 4.591 V / 0.675 mA ≈ 6.8 kΩ. The LDR voltage is 0.409 V, giving R_LDR ≈ 610 Ω."
+        },
+        "tex": [
+          "R_1=U_1/I\\approx6.8\\,\\mathrm{k\\Omega}",
+          "R_{\\mathrm{LDR}}=(E-U_1)/I\\approx610\\,\\Omega"
+        ],
+        "concepts": [
+          "circuits",
+          "electrical-measurement"
+        ]
+      },
+      {
+        "label": "4.4",
+        "points": 5,
+        "prompt": {
+          "fi": "Miten valovastuksen resistanssi muuttuu valaistuksen kasvaessa alueella, jolla LED ei pala? Perustele havainto piirimallilla.",
+          "en": "How does the LDR resistance change with increasing illuminance while the LED is off? Justify using the circuit model."
+        },
+        "answer": {
+          "fi": "Simulaatiossa kokonaisvirta kasvaa valaistuksen kasvaessa. Tällöin R_LDR = E/I − R₁ pienenee, koska E ja R₁ ovat vakioita. Tämä vastaa valovastuksen johtavuuden kasvua valaistuksessa.",
+          "en": "The simulated circuit current increases as illuminance increases. Since R_LDR = E/I − R₁ with fixed E and R₁, the LDR resistance decreases; its conductivity increases under stronger illumination."
+        },
+        "tex": [
+          "R_{\\mathrm{LDR}}=E/I-R_1"
+        ],
+        "concepts": [
+          "circuits",
+          "semiconductors"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Aloita LEDin toimintatilasta; päättele sen jälkeen virtojen reitit ja sovella silmukkalakia sekä Ohmin lakia.",
+      "en": "Begin with the LED operating state, determine the current paths, then apply the loop law and Ohm’s law."
+    },
+    "formulas": [
+      "U=RI",
+      "\\sum U=0"
+    ],
+    "pitfall": {
+      "fi": "Älä oleta valovastuksen ja LEDin läpi kulkevaa virtaa samaksi LEDin johtaessa: ne ovat eri haaroissa.",
+      "en": "Do not assume equal LDR and LED currents when the LED conducts: they belong to different branches."
+    },
+    "needsOriginal": true,
+    "mcq": []
+  },
+  {
+    "id": "2022-k-5",
+    "paper": "2022-k",
+    "number": 5,
+    "points": 15,
+    "title": {
+      "fi": "Hissi",
+      "en": "Lift and spring balance"
+    },
+    "primaryBook": 4,
+    "books": [
+      4,
+      5
+    ],
+    "concepts": [
+      "newton",
+      "oscillation"
+    ],
+    "skills": [
+      "diagram",
+      "calculation",
+      "explanation"
+    ],
+    "sourcePages": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "prompt": {
+      "fi": "Jousivaa’asta riippuva puhelin toimii hissin kiihtyvyyden ilmaisimena. Vaa’an mittaama voima on jousen puhelimeen kohdistama tukivaikutus, eikä puhelimen paino muutu hissin kiihtyessä. Vertaa levossa ja liikkeellelähdössä mitattuja arvoja ja käytä samaa massaa molemmissa tilanteissa. Toisessa osassa tarvitaan voiman muutoksen ja jousen lisävenymän välinen yhteys. Puhelimen jousivaa’an lukema on levossa 1,93 N ja liikkeellelähdössä 2,23 N. Määritä hissin kiihtyvyyden suunta ja suuruus. Samassa muutoksessa vaa’an jousi venyy 4,5 cm lisää. Mikä on jousivakio?",
+      "en": "A phone suspended from a spring balance reveals the lift’s acceleration. The balance measures the spring’s supporting force; the phone’s gravitational weight does not change when the lift accelerates. Compare the stationary and start-up readings, using the same mass in both situations. The second part connects the change in supporting force to the additional spring extension. A phone’s spring-balance reading is 1.93 N at rest and 2.23 N during lift start-up. Find the acceleration magnitude and direction. The balance spring stretches an additional 4.5 cm during the same change. Find its spring constant."
+    },
+    "parts": [
+      {
+        "label": "5.1",
+        "points": 8,
+        "prompt": {
+          "fi": "Puhelimen jousivaa’an lukema on levossa 1,93 N ja liikkeellelähdössä 2,23 N. Määritä hissin kiihtyvyyden suunta ja suuruus.",
+          "en": "A phone’s spring-balance reading is 1.93 N at rest and 2.23 N during lift start-up. Find the acceleration magnitude and direction."
+        },
+        "answer": {
+          "fi": "Levossa mg = 1,93 N, joten m ≈ 0,1967 kg. Liikkeellelähdössä ylöspäin vaikuttava jousivoima ylittää painon: ma = 2,23 N − 1,93 N. Kiihtyvyys on 1,52 m/s² ylöspäin. Piirrä puhelimeen vain jousivoima ylös ja paino alas.",
+          "en": "At rest, mg = 1.93 N, so m ≈ 0.1967 kg. During start-up the upward spring force exceeds weight: ma = 2.23 N − 1.93 N. Acceleration is 1.52 m/s² upwards. The phone’s force diagram contains only upward spring force and downward weight."
+        },
+        "tex": [
+          "m=F_1/g",
+          "a=g\\frac{F_2-F_1}{F_1}\\approx1.52\\,\\mathrm{m/s^2}"
+        ],
+        "concepts": [
+          "newton"
+        ]
+      },
+      {
+        "label": "5.2",
+        "points": 7,
+        "prompt": {
+          "fi": "Samassa muutoksessa vaa’an jousi venyy 4,5 cm lisää. Mikä on jousivakio?",
+          "en": "The balance spring stretches an additional 4.5 cm during the same change. Find its spring constant."
+        },
+        "answer": {
+          "fi": "Hooken laki pätee voiman ja venymän muutoksiin: ΔF = kΔx. Käytä lisävenymään voiman lisäystä 0,30 N, älä koko lukemaa 2,23 N. Saat k = 0,30 N / 0,045 m ≈ 6,7 N/m.",
+          "en": "Hooke’s law applies to the changes: ΔF = kΔx. Match the additional stretch with the 0.30 N increase in force, not the total 2.23 N reading. Thus k = 0.30 N / 0.045 m ≈ 6.7 N/m."
+        },
+        "tex": [
+          "k=\\frac{F_2-F_1}{\\Delta x}\\approx6.7\\,\\mathrm{N/m}"
+        ],
+        "concepts": [
+          "newton",
+          "oscillation"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Kirjoita Newtonin toinen laki kahdelle tilanteelle ja vähennä yhtälöt. Samaa erotusajatusta käytetään Hooken laissa.",
+      "en": "Write Newton’s second law for the two states and subtract. Apply the same change-versus-change reasoning to Hooke’s law."
+    },
+    "formulas": [
+      "F_s-mg=ma",
+      "\\Delta F=k\\Delta x"
+    ],
+    "pitfall": {
+      "fi": "Kiihtyvyyden suunta ei yksin määrää nopeuden suuntaa. Tässä kysytään kiihtyvyyttä; hissi voisi myös jarruttaa alaspäin liikkuessaan.",
+      "en": "Acceleration direction alone does not determine velocity direction. The result describes acceleration; a downward-moving lift could have the same acceleration while slowing down."
+    },
+    "needsOriginal": false,
+    "mcq": []
+  },
+  {
+    "id": "2022-k-6",
+    "paper": "2022-k",
+    "number": 6,
+    "points": 15,
+    "title": {
+      "fi": "Itämeren aallot",
+      "en": "Baltic Sea waves"
+    },
+    "primaryBook": 5,
+    "books": [
+      5
+    ],
+    "concepts": [
+      "mechanical-waves",
+      "data-analysis"
+    ],
+    "skills": [
+      "data",
+      "calculation",
+      "mcq",
+      "explanation"
+    ],
+    "sourcePages": [
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "prompt": {
+      "fi": "Itämeren aallokkoa koskeva artikkeli antaa aaltojen korkeuksia, jaksonaikoja ja aallonpituuksia sekä kuvaa pohjan ja rannikon vaikutusta. Kolmessa ensimmäisessä kohdassa vastataan pelkällä lukuarvolla yhdellä merkitsevällä numerolla; neljässä viimeisessä valitaan vaihtoehto. Tutustu alkuperäiseen artikkeliin ennen syvyysrajojen päättelyä, sillä ne perustuvat tekstissä kuvattuun tyypilliseen aallokkoon, eivät merikartan yleisiin tietoihin. Määritä 14 m:n suurinta huipun ja pohjan eroa vastaava amplitudi. Anna lukuarvo yhdellä merkitsevällä numerolla metreinä. Aineiston tyypillisten korkeimpien aaltojen jaksonaika on noin 5 s. Määritä taajuus yhdellä merkitsevällä numerolla. Tyypillisten korkeimpien aaltojen aallonpituus on noin 40 m. Laske etenemisnopeus syvässä vedessä käyttäen edellistä taajuutta. Minkä rajan alle Itämeren tyypillinen syvyys sijoittuu aineiston mukaan? Pisimmät 260 m:n aallot tuntevat pohjan, kun syvyys on alle puolet aallonpituudesta. Minkä rajan yli tyypillisen syvyyden päätellään sijoittuvan, kun tavalliset 40 m:n aallot eivät tunne pohjaa? Mitä aallokon pyyhkäisymatka tarkoittaa? Aallot lähestyvät loivasti madaltuvaa rantaa vinosti. Mikä aallon ominaisuus säilyy?",
+      "en": "A source article describes Baltic wave heights, periods and wavelengths, and the effects of the seabed and coastline. The first three items ask for a numerical value to one significant figure; the last four are multiple choice. Read the original article before drawing depth limits, since these follow from its description of typical waves rather than general chart depths. The seven subparts ask for amplitude, frequency, speed, an upper and lower depth bound, the meaning of fetch and the property conserved as waves approach shore. Give the first three numerical answers to one significant figure; use the original option lists for the remainder."
+    },
+    "parts": [
+      {
+        "label": "6.1",
+        "points": 2,
+        "prompt": {
+          "fi": "Määritä 14 m:n suurinta huipun ja pohjan eroa vastaava amplitudi. Anna lukuarvo yhdellä merkitsevällä numerolla metreinä.",
+          "en": "Find the amplitude corresponding to a greatest crest-to-trough height of 14 m. Give the number in metres to one significant figure."
+        },
+        "answer": {
+          "fi": "Amplitudi on puolet huipun ja pohjan korkeuserosta: 14 m / 2 = 7 m. Vastauskenttään tulee 7.",
+          "en": "Amplitude is half the crest-to-trough height: 14 m / 2 = 7 m. Enter 7."
+        },
+        "tex": [
+          "A=H/2=7\\,\\mathrm{m}"
+        ],
+        "concepts": [
+          "mechanical-waves"
+        ]
+      },
+      {
+        "label": "6.2",
+        "points": 2,
+        "prompt": {
+          "fi": "Aineiston tyypillisten korkeimpien aaltojen jaksonaika on noin 5 s. Määritä taajuus yhdellä merkitsevällä numerolla.",
+          "en": "The typical highest waves in the source have a period near 5 s. Find their frequency to one significant figure."
+        },
+        "answer": {
+          "fi": "Taajuus on jaksonajan käänteisluku, joten f = 1/(5 s) = 0,2 Hz.",
+          "en": "Frequency is the reciprocal of period: f = 1/(5 s) = 0.2 Hz."
+        },
+        "tex": [
+          "f=1/T=0.2\\,\\mathrm{Hz}"
+        ],
+        "concepts": [
+          "mechanical-waves"
+        ]
+      },
+      {
+        "label": "6.3",
+        "points": 2,
+        "prompt": {
+          "fi": "Tyypillisten korkeimpien aaltojen aallonpituus on noin 40 m. Laske etenemisnopeus syvässä vedessä käyttäen edellistä taajuutta.",
+          "en": "The typical highest waves have wavelength near 40 m. Calculate their deep-water speed using the preceding frequency."
+        },
+        "answer": {
+          "fi": "Aaltoyhtälö antaa v = λf = 40 m × 0,2 Hz = 8 m/s.",
+          "en": "The wave relation gives v = λf = 40 m × 0.2 Hz = 8 m/s."
+        },
+        "tex": [
+          "v=\\lambda f=8\\,\\mathrm{m/s}"
+        ],
+        "concepts": [
+          "mechanical-waves"
+        ]
+      },
+      {
+        "label": "6.4",
+        "points": 2,
+        "prompt": {
+          "fi": "Minkä rajan alle Itämeren tyypillinen syvyys sijoittuu aineiston mukaan? Pisimmät 260 m:n aallot tuntevat pohjan, kun syvyys on alle puolet aallonpituudesta.",
+          "en": "Which upper limit for typical Baltic depth follows from the source? The longest 260 m waves feel the bottom when depth is below half their wavelength."
+        },
+        "answer": {
+          "fi": "130 m. Pohjan vaikutuksen raja on λ/2. Pisimmille aalloille se on 260 m / 2 = 130 m.",
+          "en": "130 m. Bottom influence occurs below λ/2; for the longest waves this is 260 m / 2 = 130 m."
+        },
+        "tex": [],
+        "concepts": [
+          "mechanical-waves",
+          "data-analysis"
+        ]
+      },
+      {
+        "label": "6.5",
+        "points": 2,
+        "prompt": {
+          "fi": "Minkä rajan yli tyypillisen syvyyden päätellään sijoittuvan, kun tavalliset 40 m:n aallot eivät tunne pohjaa?",
+          "en": "Which lower depth bound is inferred if typical 40 m waves do not feel the bottom?"
+        },
+        "answer": {
+          "fi": "20 m. Pohjan vaikutus olisi merkittävä alle 40 m / 2 = 20 metrissä. Aineiston tulkinnalla syvyyden on siis oltava yli 20 m.",
+          "en": "20 m. Bottom effects would matter below 40 m / 2 = 20 m. Under the source’s intended interpretation, typical depth therefore exceeds 20 m."
+        },
+        "tex": [],
+        "concepts": [
+          "mechanical-waves",
+          "data-analysis"
+        ]
+      },
+      {
+        "label": "6.6",
+        "points": 2,
+        "prompt": {
+          "fi": "Mitä aallokon pyyhkäisymatka tarkoittaa?",
+          "en": "What is wave fetch?"
+        },
+        "answer": {
+          "fi": "Matka, jolla tuuli on voinut kasvattaa aallokkoa havaintopaikalle asti. Pyyhkäisymatka kuvaa tuulen esteetöntä vaikutusmatkaa veden pinnalla. Pidempi matka sallii suuremman aallokon kehittymisen.",
+          "en": "The distance over which wind can build waves up to the observation point. Fetch is the unobstructed distance over water over which wind acts. Greater fetch permits larger waves to develop."
+        },
+        "tex": [],
+        "concepts": [
+          "mechanical-waves"
+        ]
+      },
+      {
+        "label": "6.7",
+        "points": 3,
+        "prompt": {
+          "fi": "Aallot lähestyvät loivasti madaltuvaa rantaa vinosti. Mikä aallon ominaisuus säilyy?",
+          "en": "Waves approach a gradually shallowing shore obliquely. Which property remains unchanged?"
+        },
+        "answer": {
+          "fi": "Taajuus. Saman lähteen synnyttämien aaltojen taajuus säilyy. Veden madaltuminen muuttaa nopeutta ja aallonpituutta; aalto taittuu ja sen amplitudi voi muuttua.",
+          "en": "Frequency. The source fixes frequency. Shallower water changes speed and wavelength, causes refraction and can change amplitude."
+        },
+        "tex": [],
+        "concepts": [
+          "mechanical-waves"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Erota amplitudi aallonkorkeudesta. Yhdistä jaksonaika, taajuus ja aallonpituus, ja käytä artikkelin pohjavaikutuksen ehtoa syvyysrajoihin.",
+      "en": "Distinguish amplitude from wave height. Connect period, frequency and wavelength, then use the source’s bottom-effect criterion for the depth bounds."
+    },
+    "formulas": [
+      "A=H/2",
+      "f=1/T",
+      "v=\\lambda f"
+    ],
+    "pitfall": {
+      "fi": "Syvyysraja 20 m on aineiston tarkoittama tulkinta tyypillisistä aalloista. Pelkät pisimmät aallot eivät todista alarajaa.",
+      "en": "The 20 m lower bound uses the source’s intended interpretation of typical waves. The longest waves alone do not establish that lower bound."
+    },
+    "needsOriginal": true,
+    "mcq": [
+      {
+        "id": "2022-k-6.4",
+        "label": "6.4",
+        "points": 2,
+        "book": 5,
+        "concepts": [
+          "mechanical-waves",
+          "data-analysis"
+        ],
+        "question": {
+          "fi": "Minkä rajan alle Itämeren tyypillinen syvyys sijoittuu aineiston mukaan? Pisimmät 260 m:n aallot tuntevat pohjan, kun syvyys on alle puolet aallonpituudesta.",
+          "en": "Which upper limit for typical Baltic depth follows from the source? The longest 260 m waves feel the bottom when depth is below half their wavelength."
+        },
+        "options": [
+          {
+            "fi": "10 m",
+            "en": "10 m"
+          },
+          {
+            "fi": "20 m",
+            "en": "20 m"
+          },
+          {
+            "fi": "40 m",
+            "en": "40 m"
+          },
+          {
+            "fi": "80 m",
+            "en": "80 m"
+          },
+          {
+            "fi": "130 m",
+            "en": "130 m"
+          },
+          {
+            "fi": "260 m",
+            "en": "260 m"
+          },
+          {
+            "fi": "520 m",
+            "en": "520 m"
+          },
+          {
+            "fi": "En vastaa",
+            "en": "No answer"
+          }
+        ],
+        "correctIndex": 4,
+        "explanation": {
+          "fi": "Pohjan vaikutuksen raja on λ/2. Pisimmille aalloille se on 260 m / 2 = 130 m.",
+          "en": "Bottom influence occurs below λ/2; for the longest waves this is 260 m / 2 = 130 m."
+        },
+        "needsOriginal": true,
+        "sourcePages": [
+          35
+        ]
+      },
+      {
+        "id": "2022-k-6.5",
+        "label": "6.5",
+        "points": 2,
+        "book": 5,
+        "concepts": [
+          "mechanical-waves",
+          "data-analysis"
+        ],
+        "question": {
+          "fi": "Minkä rajan yli tyypillisen syvyyden päätellään sijoittuvan, kun tavalliset 40 m:n aallot eivät tunne pohjaa?",
+          "en": "Which lower depth bound is inferred if typical 40 m waves do not feel the bottom?"
+        },
+        "options": [
+          {
+            "fi": "10 m",
+            "en": "10 m"
+          },
+          {
+            "fi": "20 m",
+            "en": "20 m"
+          },
+          {
+            "fi": "40 m",
+            "en": "40 m"
+          },
+          {
+            "fi": "80 m",
+            "en": "80 m"
+          },
+          {
+            "fi": "130 m",
+            "en": "130 m"
+          },
+          {
+            "fi": "260 m",
+            "en": "260 m"
+          },
+          {
+            "fi": "520 m",
+            "en": "520 m"
+          },
+          {
+            "fi": "En vastaa",
+            "en": "No answer"
+          }
+        ],
+        "correctIndex": 1,
+        "explanation": {
+          "fi": "Pohjan vaikutus olisi merkittävä alle 40 m / 2 = 20 metrissä. Aineiston tulkinnalla syvyyden on siis oltava yli 20 m.",
+          "en": "Bottom effects would matter below 40 m / 2 = 20 m. Under the source’s intended interpretation, typical depth therefore exceeds 20 m."
+        },
+        "needsOriginal": true,
+        "sourcePages": [
+          36
+        ]
+      },
+      {
+        "id": "2022-k-6.6",
+        "label": "6.6",
+        "points": 2,
+        "book": 5,
+        "concepts": [
+          "mechanical-waves"
+        ],
+        "question": {
+          "fi": "Mitä aallokon pyyhkäisymatka tarkoittaa?",
+          "en": "What is wave fetch?"
+        },
+        "options": [
+          {
+            "fi": "Merialueen leveys havaintopaikalla",
+            "en": "Width of the sea at the observation point"
+          },
+          {
+            "fi": "Matka, jolla tuuli on voinut kasvattaa aallokkoa havaintopaikalle asti",
+            "en": "The distance over which wind can build waves up to the observation point"
+          },
+          {
+            "fi": "Aaltojen vapaa matka havaintopaikalta rantaan",
+            "en": "The unobstructed wave path from observer to shore"
+          },
+          {
+            "fi": "Tuulen nopeuden ja keston tulo",
+            "en": "Wind speed multiplied by duration"
+          },
+          {
+            "fi": "En vastaa",
+            "en": "No answer"
+          }
+        ],
+        "correctIndex": 1,
+        "explanation": {
+          "fi": "Pyyhkäisymatka kuvaa tuulen esteetöntä vaikutusmatkaa veden pinnalla. Pidempi matka sallii suuremman aallokon kehittymisen.",
+          "en": "Fetch is the unobstructed distance over water over which wind acts. Greater fetch permits larger waves to develop."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          36
+        ]
+      },
+      {
+        "id": "2022-k-6.7",
+        "label": "6.7",
+        "points": 3,
+        "book": 5,
+        "concepts": [
+          "mechanical-waves"
+        ],
+        "question": {
+          "fi": "Aallot lähestyvät loivasti madaltuvaa rantaa vinosti. Mikä aallon ominaisuus säilyy?",
+          "en": "Waves approach a gradually shallowing shore obliquely. Which property remains unchanged?"
+        },
+        "options": [
+          {
+            "fi": "Aallonpituus",
+            "en": "Wavelength"
+          },
+          {
+            "fi": "Amplitudi",
+            "en": "Amplitude"
+          },
+          {
+            "fi": "Etenemisnopeus",
+            "en": "Speed"
+          },
+          {
+            "fi": "Etenemissuunta",
+            "en": "Propagation direction"
+          },
+          {
+            "fi": "Taajuus",
+            "en": "Frequency"
+          },
+          {
+            "fi": "En vastaa",
+            "en": "No answer"
+          }
+        ],
+        "correctIndex": 4,
+        "explanation": {
+          "fi": "Saman lähteen synnyttämien aaltojen taajuus säilyy. Veden madaltuminen muuttaa nopeutta ja aallonpituutta; aalto taittuu ja sen amplitudi voi muuttua.",
+          "en": "The source fixes frequency. Shallower water changes speed and wavelength, causes refraction and can change amplitude."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2022-k-7",
+    "paper": "2022-k",
+    "number": 7,
+    "points": 15,
+    "title": {
+      "fi": "Sumukammio",
+      "en": "Cloud chamber"
+    },
+    "primaryBook": 7,
+    "books": [
+      7
+    ],
+    "concepts": [
+      "charged-particles",
+      "magnetic-fields"
+    ],
+    "skills": [
+      "diagram",
+      "calculation",
+      "explanation"
+    ],
+    "sourcePages": [
+      40,
+      41,
+      42
+    ],
+    "prompt": {
+      "fi": "Varatun hiukkasen rata näkyy sumukammiossa yhtenä kaarena ennen ohutta muovikalvoa ja tiukempana kaarena sen jälkeen. Alkuperäinen kuva osoittaa liikesuunnan ja homogeenisen magneettikentän suunnan. Tarkastele magneettista voimaa kohtisuorana nopeutta vastaan ja kalvon aiheuttamaa energian menetystä erillisinä ilmiöinä. Käytä annettuja energiaa ja kaarevuussädettä massan määritykseen, ei hiukkasen tunnistamista ulkomuistista. Sumukammion kenttä on 3,8 mT kuvan tason sisään. Alkeisvarauksen suuruisesti varatun hiukkasen energia on 2,5 keV ja radan säde 45 mm. Päättele kuvasta etumerkki ja laske massa. Miksi hiukkasen on täytynyt kulkea kuvan nuolen eikä vastakkaiseen suuntaan läpäistessään ohuen muovikalvon?",
+      "en": "A charged particle leaves one curved track before a thin plastic foil and a tighter curve after it. The source drawing gives the motion arrow and uniform magnetic-field direction. Treat the perpendicular magnetic force and energy loss in the foil as distinct effects. Use the supplied energy and radius to determine mass rather than merely naming a particle from memory. A cloud chamber has a 3.8 mT field into the page. A particle with charge magnitude e has energy 2.5 keV and radius 45 mm. Infer the sign from the original path and calculate its mass. Why must the particle move in the arrow direction rather than the reverse direction when crossing the thin plastic foil?"
+    },
+    "parts": [
+      {
+        "label": "7.1",
+        "points": 11,
+        "prompt": {
+          "fi": "Sumukammion kenttä on 3,8 mT kuvan tason sisään. Alkeisvarauksen suuruisesti varatun hiukkasen energia on 2,5 keV ja radan säde 45 mm. Päättele kuvasta etumerkki ja laske massa.",
+          "en": "A cloud chamber has a 3.8 mT field into the page. A particle with charge magnitude e has energy 2.5 keV and radius 45 mm. Infer the sign from the original path and calculate its mass."
+        },
+        "answer": {
+          "fi": "Kuvan nuolen mukainen vasemmalle kaartuminen vastaa positiivista varausta. Yhdistä e vB = mv²/r ja E_k = mv²/2. Eliminoimalla nopeus saadaan m = e²B²r²/(2E_k) ≈ 9,4 × 10⁻³¹ kg, lähellä positronin massaa.",
+          "en": "For the indicated motion, the observed leftward curvature corresponds to positive charge. Combine e vB = mv²/r with E_k = mv²/2 to eliminate speed: m = e²B²r²/(2E_k) ≈ 9.4 × 10⁻³¹ kg, close to the positron mass."
+        },
+        "tex": [
+          "|q|vB=mv^2/r",
+          "m=\\frac{q^2B^2r^2}{2E_k}\\approx9.4\\times10^{-31}\\,\\mathrm{kg}"
+        ],
+        "concepts": [
+          "charged-particles",
+          "magnetic-fields"
+        ]
+      },
+      {
+        "label": "7.2",
+        "points": 4,
+        "prompt": {
+          "fi": "Miksi hiukkasen on täytynyt kulkea kuvan nuolen eikä vastakkaiseen suuntaan läpäistessään ohuen muovikalvon?",
+          "en": "Why must the particle move in the arrow direction rather than the reverse direction when crossing the thin plastic foil?"
+        },
+        "answer": {
+          "fi": "Kalvoon siirtyy hiukkasen liike-energiaa, joten hiukkanen hidastuu. Koska r = mv/(|q|B), pienempi säde on kalvon jälkeisellä puolella. Alkuperäisessä kuvassa tämä on kalvon yläpuolella, mikä määrää kulkusuunnan.",
+          "en": "The particle loses kinetic energy to the foil and slows down. Since r = mv/(|q|B), the smaller-radius section must be after the foil. In the source figure this is above the foil, fixing the direction of travel."
+        },
+        "tex": [
+          "r=mv/(|q|B)"
+        ],
+        "concepts": [
+          "charged-particles"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Päättele etumerkki voiman suunnasta; ratkaise massa yhdistämällä ympyräliikkeen ehto ja liike-energia. Kalvon jälkeen pienempi säde tarkoittaa pienempää liikemäärää.",
+      "en": "Determine sign from force direction, then combine circular motion with kinetic energy to solve mass. A smaller post-foil radius means smaller momentum."
+    },
+    "formulas": [
+      "F_B=|q|vB",
+      "E_k=mv^2/2",
+      "r=mv/(|q|B)"
+    ],
+    "pitfall": {
+      "fi": "Magneettikenttä ei yksin pienennä liike-energiaa. Energian menetyksen aiheuttaa vuorovaikutus kalvon kanssa.",
+      "en": "The magnetic field alone does not reduce kinetic energy; interactions with the foil cause the loss."
+    },
+    "needsOriginal": true,
+    "mcq": []
+  },
+  {
+    "id": "2022-k-8",
+    "paper": "2022-k",
+    "number": 8,
+    "points": 15,
+    "title": {
+      "fi": "Boori-neutronikaappaushoito",
+      "en": "Boron neutron-capture therapy"
+    },
+    "primaryBook": 8,
+    "books": [
+      8
+    ],
+    "concepts": [
+      "nuclear-reactions",
+      "radiation-dose",
+      "particles"
+    ],
+    "skills": [
+      "explanation",
+      "data"
+    ],
+    "sourcePages": [
+      43,
+      44
+    ],
+    "prompt": {
+      "fi": "Artikkeli kuvaa booria sisältävää kantaja-ainetta ja neutronisäteilyä hyödyntävää hoitoa. Boori kertyy kohdekudokseen, ja neutronikaappauksen reaktiotuotteet siirtävät energiaa kudokselle. Tehtävässä yhdistyvät reaktioyhtälön säilymislait, hiukkasten erilaiset kantamat ja neutronilähteiden toimintaperiaatteet. Tutustu alkuperäiseen tekstiin kiihdyttimen kohtion ja hiukkaslajin varmistamiseksi. Kirjoita boori-10:n neutronikaappaus välitiloineen litiumytimeen, alfahiukkaseen ja gammakvanttiin. Vertaa alfahiukkasen, litiumytimen ja gammakvantin vaikutusta syöpäsolujen paikalliseen tuhoamiseen. Miten hoitoneutronit saadaan ydinreaktorista ja miten artikkelin kiihdytinpohjainen menetelmä eroaa siitä? Käytä vastauksessasi johdonmukaisia käsitteitä ionisaatiolle, kantamalle ja energian siirtymiselle.",
+      "en": "The article describes treatment using a boron-bearing carrier and a neutron beam. Boron accumulates in target tissue, and capture products deposit energy there. The task combines conservation in nuclear equations, differences in particle range and the operating principles of neutron sources. Read the original text to confirm the accelerator’s target and beam particle. Write the neutron-capture reaction of boron-10 through the intermediate nucleus to lithium, an alpha particle and a gamma photon. Compare the alpha particle, lithium nucleus and gamma photon in local destruction of cancer cells. How are treatment neutrons produced in a reactor, and how does the source’s accelerator-based method differ?"
+    },
+    "parts": [
+      {
+        "label": "8.1",
+        "points": 5,
+        "prompt": {
+          "fi": "Kirjoita boori-10:n neutronikaappaus välitiloineen litiumytimeen, alfahiukkaseen ja gammakvanttiin.",
+          "en": "Write the neutron-capture reaction of boron-10 through the intermediate nucleus to lithium, an alpha particle and a gamma photon."
+        },
+        "answer": {
+          "fi": "Neutronin kaappaus kasvattaa massalukua yhdellä, mutta ei järjestyslukua: ¹⁰₅B + ¹₀n → ¹¹₅B*. Viritystila hajoaa lopulta muotoon ⁷₃Li + ⁴₂He + γ. Molemmilla puolilla massaluku on 11 ja varausluku 5.",
+          "en": "Neutron capture increases mass number by one without changing atomic number: ¹⁰₅B + ¹₀n → ¹¹₅B*. The excited intermediate ultimately yields ⁷₃Li + ⁴₂He + γ. Mass number totals 11 and charge number totals 5 on both sides."
+        },
+        "tex": [
+          "{}^{10}_{5}\\mathrm{B}+{}^{1}_{0}\\mathrm{n}\\rightarrow{}^{11}_{5}\\mathrm{B}^{*}\\rightarrow{}^{7}_{3}\\mathrm{Li}+{}^{4}_{2}\\mathrm{He}+\\gamma"
+        ],
+        "concepts": [
+          "nuclear-reactions"
+        ]
+      },
+      {
+        "label": "8.2",
+        "points": 6,
+        "prompt": {
+          "fi": "Vertaa alfahiukkasen, litiumytimen ja gammakvantin vaikutusta syöpäsolujen paikalliseen tuhoamiseen.",
+          "en": "Compare the alpha particle, lithium nucleus and gamma photon in local destruction of cancer cells."
+        },
+        "answer": {
+          "fi": "Raskaat varatut litium- ja alfahiukkaset ionisoivat tehokkaasti ja luovuttavat energiansa lyhyellä matkalla lähellä boorin sijaintia. Ne voivat siten vaurioittaa kohdesolun rakenteita paikallisesti. Gammakvantti on läpäisevämpi: se voi poistua kasvaimesta ja siirtää energiaa myös terveeseen kudokseen.",
+          "en": "The heavy charged lithium and alpha particles ionise strongly and deposit energy over a short range near the boron. This makes their damage highly local. A gamma photon is more penetrating; it may leave the tumour and deposit energy in healthy tissue."
+        },
+        "tex": [],
+        "concepts": [
+          "radiation-dose",
+          "nuclear-reactions"
+        ]
+      },
+      {
+        "label": "8.3",
+        "points": 4,
+        "prompt": {
+          "fi": "Miten hoitoneutronit saadaan ydinreaktorista ja miten artikkelin kiihdytinpohjainen menetelmä eroaa siitä?",
+          "en": "How are treatment neutrons produced in a reactor, and how does the source’s accelerator-based method differ?"
+        },
+        "answer": {
+          "fi": "Reaktorissa raskaan ytimen neutronin laukaisema fissio vapauttaa useita uusia neutroneita ja ylläpitää ketjureaktiota. Kiihdytinmenetelmässä nopeita protoneita ohjataan litiumkohtioon, jonka ydinreaktiot tuottavat neutroneita. Kiihdytin tuottaa protonien energian ulkoisella sähköenergialla, ja neutronituotto lakkaa, kun hiukkassuihku sammutetaan.",
+          "en": "In a reactor, neutron-induced fission of a heavy nucleus releases additional neutrons in a chain reaction. In the accelerator method, energetic protons strike a lithium target and nuclear reactions release neutrons. Electrical energy supplies the beam energy, and neutron production stops when the beam is turned off."
+        },
+        "tex": [],
+        "concepts": [
+          "nuclear-reactions",
+          "particles"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Tasapainota ydinreaktio ja yhdistä paikallinen annos hiukkasten varaukseen sekä kantamaan. Erota ketjureaktio ulkoisesti syötetystä hiukkassuihkusta.",
+      "en": "Balance the nuclear equation and relate local dose to particle charge and range. Distinguish a chain reaction from an externally powered particle beam."
+    },
+    "formulas": [
+      "\\sum A_{\\mathrm{before}}=\\sum A_{\\mathrm{after}}",
+      "\\sum Z_{\\mathrm{before}}=\\sum Z_{\\mathrm{after}}"
+    ],
+    "pitfall": {
+      "fi": "Gammakvantin suuri läpäisevyys ei tarkoita, ettei se vuorovaikuttaisi tai voisi vaurioittaa tervettä kudosta.",
+      "en": "High gamma penetration does not mean zero interaction or zero damage to healthy tissue."
+    },
+    "needsOriginal": true,
+    "mcq": []
+  },
+  {
+    "id": "2022-k-9",
+    "paper": "2022-k",
+    "number": 9,
+    "points": 20,
+    "title": {
+      "fi": "Maissipellon energiatuotanto",
+      "en": "Energy production from a cornfield"
+    },
+    "primaryBook": 3,
+    "books": [
+      3,
+      4,
+      6
+    ],
+    "concepts": [
+      "thermodynamics",
+      "work-power",
+      "electric-power",
+      "density"
+    ],
+    "skills": [
+      "data",
+      "calculation",
+      "explanation"
+    ],
+    "sourcePages": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "prompt": {
+      "fi": "Maissista valmistettavaa bioetanolia verrataan suoraan aurinkoenergiaan ja aurinkokennoihin. Aineiston viljely-, jalostus- ja lämpöarvot on muunnettava samalle pinta-ala- ja aikaperustalle. Laskelmissa erotetaan aurinkoenergiasta saatava hyötysuhde, ulkoisen prosessienergian nettotuotto ja auton käyttöön jäävä hyötyenergia. Neljännessä kohdassa käytetään sähkömoottorin annettua hyötysuhdetta 89 prosenttia. Maissisato on 7 980 kg/ha, etanolituotto 0,417 L/kg, etanolin tiheys 0,790 kg/L ja lämpöarvo 26,9 MJ/kg. Aurinkoenergiaa tulee 1,46 MWh/m² vuodessa ja etanolienergiasta käytetään 44 %. Laske aurinkoenergiasta hyötyenergiaksi muuntumisen hyötysuhde. Prosessienergiaa kuluu 7 460 kJ jokaista etanolilitraa kohden. Määritä nettotuoton ja prosessienergian suhde prosentteina. Biojätettä saadaan 0,7500 kg/m², sen lämpöarvo on 19,0 MJ/kg ja hyödyntämisaste 85 %. Kuinka moninkertainen olisi 18 % hyötysuhteen aurinkokennojen energia verrattuna etanolin ja biojätteen yhteiseen hyötyenergiaan? Etanoliauton tankki on 65 L ja hyötysuhde 44 %. Sähköauton hyötysuhde on 89 % ja akun energiatiheys 150 Wh/kg. Mikä akun massa antaa saman hyödynnettävän energian?",
+      "en": "Corn-derived bioethanol is compared with incident sunlight and photovoltaic generation. Put agricultural yields, processing values and heating values on a consistent area and time basis. Distinguish sunlight-to-useful-energy efficiency, net return on external process energy, and useful energy available to a car. In the last part, use the given electric-motor efficiency of 89%. Calculate the sunlight-to-useful-energy efficiency, the net return relative to process input, the solar-cell-to-bioenergy comparison and the battery mass giving the same useful energy as a full ethanol tank. All required numerical givens are included in the individual subparts."
+    },
+    "parts": [
+      {
+        "label": "9.1",
+        "points": 6,
+        "prompt": {
+          "fi": "Maissisato on 7 980 kg/ha, etanolituotto 0,417 L/kg, etanolin tiheys 0,790 kg/L ja lämpöarvo 26,9 MJ/kg. Aurinkoenergiaa tulee 1,46 MWh/m² vuodessa ja etanolienergiasta käytetään 44 %. Laske aurinkoenergiasta hyötyenergiaksi muuntumisen hyötysuhde.",
+          "en": "The corn yield is 7 980 kg/ha; ethanol yield 0.417 L/kg, density 0.790 kg/L and heating value 26.9 MJ/kg. Annual sunlight is 1.46 MWh/m² and 44% of ethanol energy is usable. Find sunlight-to-useful-energy efficiency."
+        },
+        "answer": {
+          "fi": "Yksi neliömetri tuottaa 0,7980 × 0,417 × 0,790 ≈ 0,2629 kg etanolia. Hyötyenergia on 0,44 × 0,2629 × 26,9 ≈ 3,112 MJ/m². Aurinkoenergia on 5 256 MJ/m², joten hyötysuhde on 5,9 × 10⁻⁴ eli 0,059 %.",
+          "en": "One square metre yields 0.7980 × 0.417 × 0.790 ≈ 0.2629 kg ethanol. Useful energy is 0.44 × 0.2629 × 26.9 ≈ 3.112 MJ/m². Incident sunlight is 5 256 MJ/m², giving efficiency 5.9 × 10⁻⁴, or 0.059%."
+        },
+        "tex": [
+          "\\eta=\\frac{0.44(0.7980)(0.417)(0.790)(26.9)}{5256}\\approx5.9\\times10^{-4}"
+        ],
+        "concepts": [
+          "thermodynamics",
+          "work-power"
+        ]
+      },
+      {
+        "label": "9.2",
+        "points": 5,
+        "prompt": {
+          "fi": "Prosessienergiaa kuluu 7 460 kJ jokaista etanolilitraa kohden. Määritä nettotuoton ja prosessienergian suhde prosentteina.",
+          "en": "Process energy is 7 460 kJ per litre of ethanol. Find the ratio of net output energy to process energy as a percentage."
+        },
+        "answer": {
+          "fi": "Yhden litran hyödynnettävä energia on 0,790 × 26,9 × 0,44 = 9,35044 MJ. Nettotuotto on tästä vähennetty 7,460 MJ. Tuottosuhde on (9,35044 − 7,460)/7,460 ≈ 25 %.",
+          "en": "Usable energy per litre is 0.790 × 26.9 × 0.44 = 9.35044 MJ. Subtract the 7.460 MJ process input before dividing by that input: the net-return ratio is approximately 25%."
+        },
+        "tex": [
+          "R=\\frac{E_{\\mathrm{useful}}-E_{\\mathrm{process}}}{E_{\\mathrm{process}}}\\approx25\\%"
+        ],
+        "concepts": [
+          "thermodynamics"
+        ]
+      },
+      {
+        "label": "9.3",
+        "points": 4,
+        "prompt": {
+          "fi": "Biojätettä saadaan 0,7500 kg/m², sen lämpöarvo on 19,0 MJ/kg ja hyödyntämisaste 85 %. Kuinka moninkertainen olisi 18 % hyötysuhteen aurinkokennojen energia verrattuna etanolin ja biojätteen yhteiseen hyötyenergiaan?",
+          "en": "Residue yield is 0.7500 kg/m² with heating value 19.0 MJ/kg and utilisation 85%. How many times more useful energy would 18%-efficient solar cells provide than ethanol and residue together?"
+        },
+        "answer": {
+          "fi": "Jätteestä saadaan 0,7500 × 19,0 × 0,85 = 12,1125 MJ/m². Lisää etanolin 3,1115 MJ/m². Kennojen energia on 0,18 × 5 256 MJ/m². Näiden suhde on noin 62, joten kennojen vuosituotto on 62-kertainen.",
+          "en": "Residue provides 0.7500 × 19.0 × 0.85 = 12.1125 MJ/m². Add ethanol’s 3.1115 MJ/m². Solar cells yield 0.18 × 5 256 MJ/m²; dividing gives about 62 times the useful annual energy."
+        },
+        "tex": [
+          "\\frac{E_{\\mathrm{PV}}}{E_{\\mathrm{ethanol}}+E_{\\mathrm{residue}}}\\approx62"
+        ],
+        "concepts": [
+          "thermodynamics",
+          "electric-power"
+        ]
+      },
+      {
+        "label": "9.4",
+        "points": 5,
+        "prompt": {
+          "fi": "Etanoliauton tankki on 65 L ja hyötysuhde 44 %. Sähköauton hyötysuhde on 89 % ja akun energiatiheys 150 Wh/kg. Mikä akun massa antaa saman hyödynnettävän energian?",
+          "en": "An ethanol car has a 65 L tank and 44% efficiency. An electric car is 89% efficient and its battery stores 150 Wh/kg. What battery mass gives the same usable energy?"
+        },
+        "answer": {
+          "fi": "Muunna akun ominaisenergia: 150 Wh/kg = 0,540 MJ/kg. Aseta hyötyenergiat yhtä suuriksi: 0,89 × 0,540 × m = 0,44 × 65 × 0,790 × 26,9. Saat m ≈ 1 265 kg eli noin 1 300 kg.",
+          "en": "Convert battery specific energy: 150 Wh/kg = 0.540 MJ/kg. Equate useful energies: 0.89 × 0.540 × m = 0.44 × 65 × 0.790 × 26.9. This gives m ≈ 1 265 kg, approximately 1 300 kg."
+        },
+        "tex": [
+          "m=\\frac{0.44(65)(0.790)(26.9)}{0.89(0.540)}\\approx1300\\,\\mathrm{kg}"
+        ],
+        "concepts": [
+          "electric-power",
+          "density"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Laske ensin hyötyenergia yhteisellä vertailuperustalla. Vähennä prosessienergia vain nettotuottoa kysyttäessä ja huomioi kummankin ajoneuvon hyötysuhde.",
+      "en": "First calculate useful energy on a shared comparison basis. Subtract process energy when net return is requested and include both vehicles’ efficiencies."
+    },
+    "formulas": [
+      "E=\\eta mH",
+      "1\\,\\mathrm{Wh}=3600\\,\\mathrm{J}"
+    ],
+    "pitfall": {
+      "fi": "Prosenttinen hyötysuhde ja nettotuottoprosentti ovat eri suhdelukuja. Älä sekoita hehtaaria neliömetriin tai Wh:ta jouleen.",
+      "en": "Efficiency percentage and net-return percentage are different ratios. Do not confuse hectares with square metres or watt-hours with joules."
+    },
+    "needsOriginal": true,
+    "mcq": []
+  },
+  {
+    "id": "2022-k-10",
+    "paper": "2022-k",
+    "number": 10,
+    "points": 20,
+    "title": {
+      "fi": "Vierivä lieriö",
+      "en": "Rolling elliptical cylinder"
+    },
+    "primaryBook": 4,
+    "books": [
+      4
+    ],
+    "concepts": [
+      "newton",
+      "friction",
+      "kinematics",
+      "data-analysis"
+    ],
+    "skills": [
+      "diagram",
+      "explanation",
+      "graph",
+      "data",
+      "calculation"
+    ],
+    "sourcePages": [
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "prompt": {
+      "fi": "Elliptisen poikkileikkauksen omaava muovilieriö vierii liukumatta kaltevaa tasoa. Tavallisen ympyrälieriön vakionopeuksista pyörimismallia ei voi soveltaa sellaisenaan: massakeskipiste liikkuu myös pintaan nähden ylös ja alas. Alkuperäinen video, tukivoimakuvaaja ja nopeustaulukko tarvitaan voimasuuntien sekä ajanhetkien lukemiseen ja pitkän ajan kiihtyvyyden sovittamiseen. Piirrä kaltevalla tasolla juuri liikkeelle päästetyn, elliptisen poikkileikkauksen omaavan lieriön voimakuvio alkuperäisen kuvan tilanteessa. Onko liukumatta vierivän lieriön ja tason välinen kitka liuku- vai lepokitkaa? Miksi simuloitu tukivoima vaihtelee paikallisten maksimien ja minimien välillä? Milloin lieriö irtoaa pinnasta tukivoimakuvaajan perusteella? Määritä nopeusaineiston sopivasta kuvaajasta tason suuntaisen kiihtyvyyden pitkän ajan raja-arvo.",
+      "en": "A plastic cylinder with an elliptical cross-section rolls without slipping down an incline. It cannot simply be treated as a circular cylinder: its centre of mass also rises and falls relative to the plane. The original video, normal-force graph and velocity table are needed to read directions and times and to fit the late-time acceleration. Draw the free-body diagram for the elliptical cylinder just released on the incline in the original figure. Is friction between the non-slipping rolling cylinder and plane kinetic or static? Why does the simulated normal force have local maxima and minima? When does the cylinder leave the surface according to the normal-force graph? Use a suitable graph of the speed data to estimate the long-time limiting acceleration down the plane."
+    },
+    "parts": [
+      {
+        "label": "10.1",
+        "points": 4,
+        "prompt": {
+          "fi": "Piirrä kaltevalla tasolla juuri liikkeelle päästetyn, elliptisen poikkileikkauksen omaavan lieriön voimakuvio alkuperäisen kuvan tilanteessa.",
+          "en": "Draw the free-body diagram for the elliptical cylinder just released on the incline in the original figure."
+        },
+        "answer": {
+          "fi": "Piirrä paino massakeskipisteestä pystysuoraan alas sekä tukivoima kosketuspisteestä kohtisuoraan pintaa vastaan. Alkuperäisen asennon lepokitka suuntautuu pintaa pitkin ylämäkeen. Nimeä kaikki kolme voimaa ja niiden aiheuttajat.",
+          "en": "Draw weight vertically downward from the centre of mass and the normal force perpendicular to the incline at contact. In the shown initial orientation, static friction points up the incline. Identify all three forces and their agents."
+        },
+        "tex": [],
+        "concepts": [
+          "newton",
+          "friction"
+        ]
+      },
+      {
+        "label": "10.2",
+        "points": 2,
+        "prompt": {
+          "fi": "Onko liukumatta vierivän lieriön ja tason välinen kitka liuku- vai lepokitkaa?",
+          "en": "Is friction between the non-slipping rolling cylinder and plane kinetic or static?"
+        },
+        "answer": {
+          "fi": "Kitka on lepokitkaa, koska kosketuspiste ei liu’u suhteessa tasoon. Kappaleen massakeskipisteen liike ei tee kosketuksesta liukuvaa.",
+          "en": "It is static friction because the contact point does not slide relative to the plane. Motion of the centre of mass does not by itself imply sliding at contact."
+        },
+        "tex": [],
+        "concepts": [
+          "friction"
+        ]
+      },
+      {
+        "label": "10.3",
+        "points": 5,
+        "prompt": {
+          "fi": "Miksi simuloitu tukivoima vaihtelee paikallisten maksimien ja minimien välillä?",
+          "en": "Why does the simulated normal force have local maxima and minima?"
+        },
+        "answer": {
+          "fi": "Elliptinen muoto saa massakeskipisteen etäisyyden tasosta vaihtelemaan vierimisen mukana. Tason normaalisuuntainen nopeus ja kiihtyvyys siis vaihtelevat. Newtonin lain N − mg cos α = ma_n vuoksi myös tukivoima vaihtelee; se ei ole koko ajan mg cos α.",
+          "en": "The elliptical shape makes the centre-of-mass height above the plane vary during rolling. Its normal velocity and acceleration therefore vary. Newton’s law N − mg cos α = ma_n requires a varying normal force; it is not always mg cos α."
+        },
+        "tex": [
+          "N-mg\\cos\\alpha=ma_n"
+        ],
+        "concepts": [
+          "newton",
+          "kinematics"
+        ]
+      },
+      {
+        "label": "10.4",
+        "points": 4,
+        "prompt": {
+          "fi": "Milloin lieriö irtoaa pinnasta tukivoimakuvaajan perusteella?",
+          "en": "When does the cylinder leave the surface according to the normal-force graph?"
+        },
+        "answer": {
+          "fi": "Pinta voi työntää mutta ei vetää lieriötä. Kosketus päättyy, kun N saavuttaa nollan. Alkuperäisen kuvaajan ensimmäinen tällainen hetki on noin 1,9 s; kuvaajan lukutarkkuudella myös noin 2,0 s on mahdollinen.",
+          "en": "The surface can push but cannot pull the cylinder. Contact ends when N reaches zero. The source graph first reaches this condition at about 1.9 s; graph-reading precision can support about 2.0 s."
+        },
+        "tex": [
+          "N=0"
+        ],
+        "concepts": [
+          "newton",
+          "data-analysis"
+        ]
+      },
+      {
+        "label": "10.5",
+        "points": 5,
+        "prompt": {
+          "fi": "Määritä nopeusaineiston sopivasta kuvaajasta tason suuntaisen kiihtyvyyden pitkän ajan raja-arvo.",
+          "en": "Use a suitable graph of the speed data to estimate the long-time limiting acceleration down the plane."
+        },
+        "answer": {
+          "fi": "Piirrä tason suuntainen nopeus ajan funktiona ja sovita suora kuvaajan loppuosan keskimääräiseen trendiin. Sovitteen kulmakerroin antaa kiihtyvyydeksi noin 0,37 m/s². Sovita trendiin eikä vain yhteen hetkelliseen värähtelyyn.",
+          "en": "Plot the velocity component down the plane against time and fit the late-time overall trend with a straight line. Its slope gives approximately 0.37 m/s². Fit the trend rather than one instantaneous oscillation."
+        },
+        "tex": [
+          "a_{\\parallel}=\\frac{\\mathrm{d}v_{\\parallel}}{\\mathrm{d}t}\\approx0.37\\,\\mathrm{m/s^2}"
+        ],
+        "concepts": [
+          "kinematics",
+          "data-analysis"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Yhdistä geometria massakeskipisteen kiihtyvyyteen, Newtonin lakiin ja kosketusehtoon. Johda kiihtyvyys nopeuskuvaajan trendistä.",
+      "en": "Connect geometry to centre-of-mass acceleration, Newton’s law and the contact condition. Determine acceleration from the velocity graph’s trend."
+    },
+    "formulas": [
+      "\\sum\\vec F=m\\vec a",
+      "a=\\mathrm{d}v/\\mathrm{d}t"
+    ],
+    "pitfall": {
+      "fi": "Älä oleta tukivoimaa vakioksi tai nimeä kitkaa liukukitkaksi pelkän vierimisliikkeen perusteella.",
+      "en": "Do not assume constant normal force or call friction kinetic merely because the object rolls."
+    },
+    "needsOriginal": true,
+    "mcq": []
+  },
+  {
+    "id": "2022-k-11",
+    "paper": "2022-k",
+    "number": 11,
+    "points": 20,
+    "title": {
+      "fi": "Maapallon pinnan lämpösäteily",
+      "en": "Thermal radiation from Earth"
+    },
+    "primaryBook": 7,
+    "books": [
+      7,
+      3
+    ],
+    "concepts": [
+      "radiation-spectrum",
+      "heat-transfer",
+      "data-analysis"
+    ],
+    "skills": [
+      "graph",
+      "data",
+      "calculation",
+      "explanation"
+    ],
+    "sourcePages": [
+      57,
+      58,
+      59,
+      60,
+      61
+    ],
+    "prompt": {
+      "fi": "Satelliittihavainto kuvaa maanpinnasta ja ilmakehästä avaruuteen pääsevää lämpösäteilyä. Spektrin vaaka-akseli on aaltoluku, ei aallonpituus. Vertaa mitattua spektriä mustan kappaleen sovitteeseen ja erota lämpötilasta johtuva kokonaismuoto ilmakehän absorptiokaistoista. Alueellinen kartta puolestaan vaatii säteilyenergian, pilvisyyden ja lämpötilan yhteyksien tulkintaa. Spektrin kuoppa A on aaltolukuvälillä noin 570–770 cm⁻¹. Muunna väli aallonpituuksiksi ja selitä kuoppien A ja B synty. Sovitetun mustan kappaleen spektrin huippu on noin 580 cm⁻¹. Käytä annettua taajuusmuotoista Wienin lakia f_max = αkT/h, α = 2,8214, lämpötilan määritykseen. Selitä yläilmakehästä mitatun pitkäaikaisen lämpösäteilykartan alueellisia eroja.",
+      "en": "A satellite observation describes thermal radiation escaping from Earth’s surface and atmosphere. The spectral horizontal axis is wavenumber, not wavelength. Compare the measured spectrum with a blackbody fit and distinguish the overall temperature-dependent shape from atmospheric absorption bands. A regional map also requires connecting radiation, cloud cover and temperature. Spectral dip A spans roughly 570–770 cm⁻¹. Convert that interval to wavelengths and explain dips A and B. The fitted blackbody spectrum peaks at about 580 cm⁻¹. Use the supplied frequency-form Wien law f_max = αkT/h with α = 2.8214 to find temperature. Explain regional differences in the long-term thermal-radiation map measured above the atmosphere."
+    },
+    "parts": [
+      {
+        "label": "11.1",
+        "points": 6,
+        "prompt": {
+          "fi": "Spektrin kuoppa A on aaltolukuvälillä noin 570–770 cm⁻¹. Muunna väli aallonpituuksiksi ja selitä kuoppien A ja B synty.",
+          "en": "Spectral dip A spans roughly 570–770 cm⁻¹. Convert that interval to wavelengths and explain dips A and B."
+        },
+        "answer": {
+          "fi": "Aallonpituus on aaltoluvun käänteisluku. Suurempi aaltoluku antaa pienemmän aallonpituuden: 770 cm⁻¹ vastaa noin 13 µm ja 570 cm⁻¹ noin 18 µm. Ilmakehän molekyylit absorboivat osan maanpinnan säteilystä niille ominaisilla aallonpituuksilla, joten yläilmakehästä mitattu spektri sisältää kuoppia.",
+          "en": "Wavelength is reciprocal wavenumber. Higher wavenumber gives shorter wavelength: 770 cm⁻¹ corresponds to about 13 µm and 570 cm⁻¹ to about 18 µm. Atmospheric molecules selectively absorb some radiation from the surface, producing dips in the spectrum measured from above."
+        },
+        "tex": [
+          "\\lambda=1/\\widetilde\\nu",
+          "570\\text{–}770\\,\\mathrm{cm^{-1}}\\longleftrightarrow13\\text{–}18\\,\\mathrm{\\mu m}"
+        ],
+        "concepts": [
+          "radiation-spectrum"
+        ]
+      },
+      {
+        "label": "11.2",
+        "points": 8,
+        "prompt": {
+          "fi": "Sovitetun mustan kappaleen spektrin huippu on noin 580 cm⁻¹. Käytä annettua taajuusmuotoista Wienin lakia f_max = αkT/h, α = 2,8214, lämpötilan määritykseen.",
+          "en": "The fitted blackbody spectrum peaks at about 580 cm⁻¹. Use the supplied frequency-form Wien law f_max = αkT/h with α = 2.8214 to find temperature."
+        },
+        "answer": {
+          "fi": "Muunna 580 cm⁻¹ ensin arvoon 58 000 m⁻¹ ja laske f_max = c × 58 000 m⁻¹. Ratkaise T = hf_max/(αk), jolloin T ≈ 296 K eli noin 300 K, noin 23 °C. Käytä juuri annettua spektrimuotoa vastaavaa Wienin vakiota.",
+          "en": "Convert 580 cm⁻¹ to 58 000 m⁻¹ and obtain f_max = c × 58 000 m⁻¹. Then T = hf_max/(αk) ≈ 296 K, about 300 K or 23 °C. Use the Wien constant appropriate to the supplied spectral representation."
+        },
+        "tex": [
+          "T=\\frac{hc\\widetilde\\nu_{\\max}}{\\alpha k}\\approx296\\,\\mathrm{K}"
+        ],
+        "concepts": [
+          "radiation-spectrum",
+          "data-analysis"
+        ]
+      },
+      {
+        "label": "11.3",
+        "points": 6,
+        "prompt": {
+          "fi": "Selitä yläilmakehästä mitatun pitkäaikaisen lämpösäteilykartan alueellisia eroja.",
+          "en": "Explain regional differences in the long-term thermal-radiation map measured above the atmosphere."
+        },
+        "answer": {
+          "fi": "Auringon säteilyn tulokulma ja vuodenaikainen vaihtelu vaikuttavat alueiden lämmitykseen: napa-alueet ovat keskimäärin kylmempiä. Myös pilvisyys, vesihöyry, pinnan lämpötila ja pinnan säteilyominaisuudet muuttavat avaruuteen pääsevää säteilyä. Korkeat kylmät pilvet emittoivat vähemmän lämpösäteilyä avaruuteen kuin lämmin pilvetön pinta.",
+          "en": "Solar incidence angle and seasonal variation affect regional heating, with polar regions generally colder. Cloud cover, water vapour, surface temperature and surface emission properties also affect radiation escaping to space. High cold clouds emit less thermal radiation to space than a warm cloud-free surface."
+        },
+        "tex": [],
+        "concepts": [
+          "radiation-spectrum",
+          "heat-transfer"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Muunna akselisuureet yksiköineen. Käytä annettua huippulakia ja selitä sekä ilmakehän spektrivalikoivuus että alueellinen vaihtelu.",
+      "en": "Convert axis quantities with their units, use the supplied peak law, and explain atmospheric spectral selectivity and regional variation."
+    },
+    "formulas": [
+      "\\lambda=1/\\widetilde\\nu",
+      "f=c\\widetilde\\nu",
+      "f_{\\max}=\\alpha kT/h"
+    ],
+    "pitfall": {
+      "fi": "Älä käytä aallonpituusmuotoisen Wienin lain huippuvakiota taajuus- tai aaltolukuspektrin huippuun. Eri esitystapojen huiput eivät muunnu suoraan toisikseen.",
+      "en": "Do not apply the wavelength-form Wien peak constant to a frequency or wavenumber spectrum. Peaks in different spectral representations do not simply transform into one another."
+    },
+    "needsOriginal": true,
+    "mcq": []
+  },
+  {
+    "id": "2022-s-1",
+    "paper": "2022-s",
+    "number": 1,
+    "points": 20,
+    "title": {
+      "fi": "Fysiikan ilmiöiden monivalinnat",
+      "en": "Multiple-choice physics concepts"
+    },
+    "primaryBook": 0,
+    "books": [
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "concepts": [
+      "newton",
+      "kinematics",
+      "thermodynamics",
+      "heat-transfer",
+      "phase-changes",
+      "electrostatics",
+      "magnetic-fields",
+      "photons",
+      "radioactive-decay",
+      "nuclear-reactions"
+    ],
+    "skills": [
+      "mcq",
+      "explanation"
+    ],
+    "sourcePages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "prompt": {
+      "fi": "Kymmenen kahden pisteen valintaa testaavat käsitteiden erottamista eri fysiikan aloilla. Trampoliinitilanteissa vertaa voima-vastavoimaparia, kääntöpisteen kokonaisvoimaa ja irtoamisen jälkeistä liikettä. Lämpöopissa tulkitse lämpötasapainoa sekä kiehumisen ja muun höyrystymisen eroa. Sähköstaattisen pölyhuiskan toiminta vaatii hankaussähkön ja polarisaation ymmärtämistä; jääkaappimagneetin kysymys kentän etäisyysriippuvuutta. Viimeiset kohdat käsittelevät fotonien energiansiirtoa sekä radioaktiivisen hajoamisen koko systeemin säilymislakeja. Valitse yksi vaihtoehto kuhunkin kohtaan ja perustele harjoitellessasi, miksi muut vaihtoehdot eivät sovi. Tarkat tilanteet sekä kaikki alkuperäisessä järjestyksessä olevat vaihtoehdot löytyvät osatehtävistä.",
+      "en": "Ten two-point choices test conceptual distinctions across physics. For trampoline motion, compare action–reaction forces, net force at a turning point and motion immediately after release. In thermodynamics, interpret thermal equilibrium and the distinction between boiling and vaporisation in general. An electrostatic duster requires understanding charging by rubbing and polarisation; the fridge-magnet question examines field variation with distance. The final items concern photon energy transfer and conservation laws for a complete radioactive-decay system. Choose one option per item and explain during revision why the distractors fail. Full individual situations and options in their original order are supplied in the subparts."
+    },
+    "parts": [
+      {
+        "label": "1.1",
+        "points": 2,
+        "prompt": {
+          "fi": "Lapsi osuu alastulossa trampoliiniin, joka alkaa hidastaa häntä. Mitä voidaan sanoa lapsen ja trampoliinin toisilleen kohdistamista voimista?",
+          "en": "A landing child contacts a trampoline and begins slowing down. How do the forces the child and trampoline exert on each other compare?"
+        },
+        "answer": {
+          "fi": "Voimat ovat yhtä suuret. Voima ja vastavoima ovat yhtä suuret ja vastakkaissuuntaiset ja vaikuttavat eri kappaleisiin. Lapsen kiihtyvyys ei muuta tätä kolmatta Newtonin lakia.",
+          "en": "The forces have equal magnitudes. An action–reaction pair has equal magnitudes and opposite directions, acting on different objects. The child’s acceleration does not change Newton’s third law."
+        },
+        "tex": [],
+        "concepts": [
+          "newton"
+        ]
+      },
+      {
+        "label": "1.2",
+        "points": 2,
+        "prompt": {
+          "fi": "Trampoliini on venynyt eniten ja lapsen liike on kääntymässä ylöspäin. Millainen on trampoliinin lapseen kohdistama voima verrattuna painoon?",
+          "en": "At maximum trampoline extension, the child’s motion is about to reverse upwards. How does the trampoline force compare with the child’s weight?"
+        },
+        "answer": {
+          "fi": "Voima on painoa suurempi. Nopeus käy kääntöpisteessä nollassa mutta kiihtyvyys on ylöspäin. Siksi ylöspäin vaikuttavan tukivoiman täytyy olla painoa suurempi.",
+          "en": "The force is greater than weight. Velocity is momentarily zero at the turning point, but acceleration is upward. The upward supporting force must therefore exceed weight."
+        },
+        "tex": [],
+        "concepts": [
+          "newton"
+        ]
+      },
+      {
+        "label": "1.3",
+        "points": 2,
+        "prompt": {
+          "fi": "Mitä lapsen vauhdille tapahtuu heti, kun hän irtoaa trampoliinista ja nousee ylöspäin?",
+          "en": "What happens to the child’s speed immediately after leaving the trampoline on the upward flight?"
+        },
+        "answer": {
+          "fi": "Vauhti pienenee. Irtoamisen jälkeen painovoima aiheuttaa alaspäin kiihtyvyyden. Ylöspäin liikkuvan lapsen vauhti pienenee heti; koko myöhempää lentoa ei tässä tarkastella.",
+          "en": "Speed decreases. After release, gravity produces downward acceleration. The rising child’s speed immediately decreases; the question concerns the initial upward flight, not the whole later trajectory."
+        },
+        "tex": [],
+        "concepts": [
+          "newton",
+          "kinematics"
+        ]
+      },
+      {
+        "label": "1.4",
+        "points": 2,
+        "prompt": {
+          "fi": "Kaksi kosketuksissa olevaa metallikappaletta eivät siirrä keskenään energiaa lämpönä. Mikä niiden ominaisuuksista on varmasti sama?",
+          "en": "Two metal objects in thermal contact exchange no net heat. Which property must be equal?"
+        },
+        "answer": {
+          "fi": "Lämpötila. Lämpötasapainossa kappaleilla on sama lämpötila. Yhtä suuret massat tai samanlainen materiaali eivät ole tasapainon ehtoja.",
+          "en": "Temperature. Thermal equilibrium means equal temperatures. Equal mass, heat capacity or material is not required."
+        },
+        "tex": [],
+        "concepts": [
+          "thermodynamics",
+          "heat-transfer"
+        ]
+      },
+      {
+        "label": "1.5",
+        "points": 2,
+        "prompt": {
+          "fi": "Mikä erottaa kiehumisen yleisestä nesteen höyrystymisestä?",
+          "en": "What distinguishes boiling from vaporisation in general?"
+        },
+        "answer": {
+          "fi": "Kiehuminen tapahtuu kiehumispisteessä, höyrystymistä tapahtuu myös alempana. Kiehumisessa höyrykuplia muodostuu koko nesteeseen, kun kylläisen höyryn paine vastaa ulkoista painetta. Haihtumista tapahtuu nesteen pinnalta myös kiehumispisteen alapuolella; molemmat ovat höyrystymistä.",
+          "en": "Boiling occurs at the boiling point; vaporisation also occurs below it. Boiling forms vapour bubbles throughout a liquid when saturated vapour pressure matches external pressure. Surface evaporation can occur below the boiling point; both processes are vaporisation."
+        },
+        "tex": [],
+        "concepts": [
+          "phase-changes"
+        ]
+      },
+      {
+        "label": "1.6",
+        "points": 2,
+        "prompt": {
+          "fi": "Miten sähköstaattinen pölyhuiska saa varauksensa tavallisessa käytössä?",
+          "en": "How does an electrostatic duster acquire charge during normal use?"
+        },
+        "answer": {
+          "fi": "Kuitujen hankaus toisiaan ja pintoja vasten varaa huiskan. Kosketuksissa ja irrotuksissa elektronit voivat siirtyä materiaalista toiseen. Hankaus lisää näitä kosketuksia ja saa aikaan varausepätasapainon.",
+          "en": "Friction between fibres and surfaces charges it. Electrons can transfer between materials during contact and separation. Rubbing increases such contacts and produces a charge imbalance."
+        },
+        "tex": [],
+        "concepts": [
+          "electrostatics"
+        ]
+      },
+      {
+        "label": "1.7",
+        "points": 2,
+        "prompt": {
+          "fi": "Miksi sähköstaattinen pölyhuiska vetää puoleensa aluksi neutraalejakin pölyhiukkasia?",
+          "en": "Why can an electrostatic duster attract initially neutral dust particles?"
+        },
+        "answer": {
+          "fi": "Se jakaa hiukkasen varaukset epätasaisesti. Huiskan sähkökenttä polaroi pölyhiukkasen. Lähempänä huiskaa oleva vastakkaismerkkinen varaus vetäytyy vahvemmin kuin kauempana oleva samanmerkkinen varaus hylkii.",
+          "en": "It redistributes charges within each particle. The duster’s electric field polarises the particle. The nearer opposite charge experiences stronger attraction than the repulsion on the farther like charge."
+        },
+        "tex": [],
+        "concepts": [
+          "electrostatics"
+        ]
+      },
+      {
+        "label": "1.8",
+        "points": 2,
+        "prompt": {
+          "fi": "Nappimagneetti pitää jääkaapin ovessa yhden paperin mutta ei kymmenen paperin nippua. Mikä selittää eron parhaiten?",
+          "en": "A fridge magnet holds one paper sheet but not a stack of ten. What best explains the difference?"
+        },
+        "answer": {
+          "fi": "Magneetin kenttä heikkenee nopeasti etäisyyden kasvaessa. Paksumpi paperinippu kasvattaa magneetin ja teräsoven väliä. Kenttä ja vetovoima pienenevät etäisyyden kasvaessa; paperi ja ilma eivät tässä muodosta tehokasta magneettista suojaa.",
+          "en": "The magnetic field decreases rapidly with distance. A thicker stack increases the magnet–steel separation. Field strength and attraction fall with distance; paper and air are not effective magnetic shields here."
+        },
+        "tex": [],
+        "concepts": [
+          "magnetic-fields"
+        ]
+      },
+      {
+        "label": "1.9",
+        "points": 2,
+        "prompt": {
+          "fi": "Auringonvalo lämmittää metallia. Mikä väite kuvaa valon energiansiirtoa parhaiten samassa väliaineessa?",
+          "en": "Sunlight heats a metal. Which statement best describes light-energy transfer within the same medium?"
+        },
+        "answer": {
+          "fi": "Energia siirtyy kvantteina, joiden suuruuden määrää aallonpituus. Fotonin energia on hf, tyhjiössä hc/λ. Samassa väliaineessa aallonpituus määrää taajuuden ja siten kvantin energian. Intensiteetti kuvaa energian siirtymistä pinta-alaa ja aikaa kohti.",
+          "en": "Energy arrives in quanta whose energy is set by wavelength. Photon energy is hf, or hc/λ in vacuum. Within one medium, wavelength determines frequency and therefore photon energy. Intensity describes energy delivered per unit area and time."
+        },
+        "tex": [],
+        "concepts": [
+          "photons"
+        ]
+      },
+      {
+        "label": "1.10",
+        "points": 2,
+        "prompt": {
+          "fi": "Mitkä kokonaisuudet säilyvät eristetyn systeemin radioaktiivisessa hajoamisessa?",
+          "en": "Which total quantities are conserved in radioactive decay of an isolated system?"
+        },
+        "answer": {
+          "fi": "Varaus, energia ja liikemäärä. Kun mukaan otetaan tytärydin, kaikki hiukkaset ja mahdolliset fotonit, kokonaisvaraus, kokonaisenergia ja kokonaisliikemäärä säilyvät. Yhden tuotteen liike-energia ei yksin ole kokonaisenergia.",
+          "en": "Charge, energy and momentum. Including the daughter nucleus, every emitted particle and any photons conserves total charge, total energy and total momentum. One product’s kinetic energy alone is not the total energy."
+        },
+        "tex": [],
+        "concepts": [
+          "radioactive-decay",
+          "nuclear-reactions"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Valitse tarkasteltava kappale tai systeemi ennen voima- ja säilymislakipäätelmiä. Valon energialle käytä fotonimallia, lämmölle lämpötasapainoa.",
+      "en": "Choose the object or system before applying force or conservation arguments. Use the photon model for light energy and thermal equilibrium for heat exchange."
+    },
+    "formulas": [],
+    "pitfall": {
+      "fi": "Kääntöpisteen nollanopeus ei tarkoita nollavoimaa. Neutraalin hiukkasen polarisaatio ei vaadi nettovarauksen syntymistä.",
+      "en": "Zero speed at a turning point does not imply zero force. Polarising a neutral particle does not require creating net charge."
+    },
+    "needsOriginal": false,
+    "mcq": [
+      {
+        "id": "2022-s-1.1",
+        "label": "1.1",
+        "points": 2,
+        "book": 4,
+        "concepts": [
+          "newton"
+        ],
+        "question": {
+          "fi": "Lapsi osuu alastulossa trampoliiniin, joka alkaa hidastaa häntä. Mitä voidaan sanoa lapsen ja trampoliinin toisilleen kohdistamista voimista?",
+          "en": "A landing child contacts a trampoline and begins slowing down. How do the forces the child and trampoline exert on each other compare?"
+        },
+        "options": [
+          {
+            "fi": "Lapsen kohdistama voima on suurempi",
+            "en": "The child exerts the larger force"
+          },
+          {
+            "fi": "Kumpikaan ei kohdista toiseen voimaa",
+            "en": "Neither exerts a force on the other"
+          },
+          {
+            "fi": "Lapsen kohdistama voima on pienempi",
+            "en": "The child exerts the smaller force"
+          },
+          {
+            "fi": "Voimat ovat yhtä suuret",
+            "en": "The forces have equal magnitudes"
+          }
+        ],
+        "correctIndex": 3,
+        "explanation": {
+          "fi": "Voima ja vastavoima ovat yhtä suuret ja vastakkaissuuntaiset ja vaikuttavat eri kappaleisiin. Lapsen kiihtyvyys ei muuta tätä kolmatta Newtonin lakia.",
+          "en": "An action–reaction pair has equal magnitudes and opposite directions, acting on different objects. The child’s acceleration does not change Newton’s third law."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          4
+        ]
+      },
+      {
+        "id": "2022-s-1.2",
+        "label": "1.2",
+        "points": 2,
+        "book": 4,
+        "concepts": [
+          "newton"
+        ],
+        "question": {
+          "fi": "Trampoliini on venynyt eniten ja lapsen liike on kääntymässä ylöspäin. Millainen on trampoliinin lapseen kohdistama voima verrattuna painoon?",
+          "en": "At maximum trampoline extension, the child’s motion is about to reverse upwards. How does the trampoline force compare with the child’s weight?"
+        },
+        "options": [
+          {
+            "fi": "Voima on nolla",
+            "en": "The force is zero"
+          },
+          {
+            "fi": "Voima on painon suuruinen",
+            "en": "The force equals weight"
+          },
+          {
+            "fi": "Voima on painoa suurempi",
+            "en": "The force is greater than weight"
+          },
+          {
+            "fi": "Voima on painoa pienempi",
+            "en": "The force is less than weight"
+          }
+        ],
+        "correctIndex": 2,
+        "explanation": {
+          "fi": "Nopeus käy kääntöpisteessä nollassa mutta kiihtyvyys on ylöspäin. Siksi ylöspäin vaikuttavan tukivoiman täytyy olla painoa suurempi.",
+          "en": "Velocity is momentarily zero at the turning point, but acceleration is upward. The upward supporting force must therefore exceed weight."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          4
+        ]
+      },
+      {
+        "id": "2022-s-1.3",
+        "label": "1.3",
+        "points": 2,
+        "book": 4,
+        "concepts": [
+          "newton",
+          "kinematics"
+        ],
+        "question": {
+          "fi": "Mitä lapsen vauhdille tapahtuu heti, kun hän irtoaa trampoliinista ja nousee ylöspäin?",
+          "en": "What happens to the child’s speed immediately after leaving the trampoline on the upward flight?"
+        },
+        "options": [
+          {
+            "fi": "Vauhti pienenee",
+            "en": "Speed decreases"
+          },
+          {
+            "fi": "Vauhti pysyy vakiona",
+            "en": "Speed stays constant"
+          },
+          {
+            "fi": "Vauhti kasvaa ensin ja sitten pienenee",
+            "en": "Speed first increases and then decreases"
+          },
+          {
+            "fi": "Vauhti pysyy ensin vakiona ja sitten pienenee",
+            "en": "Speed first stays constant and then decreases"
+          }
+        ],
+        "correctIndex": 0,
+        "explanation": {
+          "fi": "Irtoamisen jälkeen painovoima aiheuttaa alaspäin kiihtyvyyden. Ylöspäin liikkuvan lapsen vauhti pienenee heti; koko myöhempää lentoa ei tässä tarkastella.",
+          "en": "After release, gravity produces downward acceleration. The rising child’s speed immediately decreases; the question concerns the initial upward flight, not the whole later trajectory."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          5
+        ]
+      },
+      {
+        "id": "2022-s-1.4",
+        "label": "1.4",
+        "points": 2,
+        "book": 3,
+        "concepts": [
+          "thermodynamics",
+          "heat-transfer"
+        ],
+        "question": {
+          "fi": "Kaksi kosketuksissa olevaa metallikappaletta eivät siirrä keskenään energiaa lämpönä. Mikä niiden ominaisuuksista on varmasti sama?",
+          "en": "Two metal objects in thermal contact exchange no net heat. Which property must be equal?"
+        },
+        "options": [
+          {
+            "fi": "Massa",
+            "en": "Mass"
+          },
+          {
+            "fi": "Lämpökapasiteetti",
+            "en": "Heat capacity"
+          },
+          {
+            "fi": "Materiaali",
+            "en": "Material"
+          },
+          {
+            "fi": "Lämpötila",
+            "en": "Temperature"
+          }
+        ],
+        "correctIndex": 3,
+        "explanation": {
+          "fi": "Lämpötasapainossa kappaleilla on sama lämpötila. Yhtä suuret massat tai samanlainen materiaali eivät ole tasapainon ehtoja.",
+          "en": "Thermal equilibrium means equal temperatures. Equal mass, heat capacity or material is not required."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          5
+        ]
+      },
+      {
+        "id": "2022-s-1.5",
+        "label": "1.5",
+        "points": 2,
+        "book": 3,
+        "concepts": [
+          "phase-changes"
+        ],
+        "question": {
+          "fi": "Mikä erottaa kiehumisen yleisestä nesteen höyrystymisestä?",
+          "en": "What distinguishes boiling from vaporisation in general?"
+        },
+        "options": [
+          {
+            "fi": "Kiehuminen tapahtuu kiehumispisteessä, höyrystymistä tapahtuu myös alempana",
+            "en": "Boiling occurs at the boiling point; vaporisation also occurs below it"
+          },
+          {
+            "fi": "Kiehuminen voi tapahtua missä tahansa paineessa, höyrystyminen vain alle 1 013,25 hPa:ssa",
+            "en": "Boiling can occur at any pressure, but vaporisation only below 1 013.25 hPa"
+          },
+          {
+            "fi": "Ne ovat saman ilmiön täysin samat nimitykset",
+            "en": "They are exactly equivalent terms"
+          },
+          {
+            "fi": "Höyrystynyt vesi tiivistyy heti, kiehunut jää kaasuksi",
+            "en": "Vaporised water immediately condenses, whereas boiled water stays gaseous"
+          }
+        ],
+        "correctIndex": 0,
+        "explanation": {
+          "fi": "Kiehumisessa höyrykuplia muodostuu koko nesteeseen, kun kylläisen höyryn paine vastaa ulkoista painetta. Haihtumista tapahtuu nesteen pinnalta myös kiehumispisteen alapuolella; molemmat ovat höyrystymistä.",
+          "en": "Boiling forms vapour bubbles throughout a liquid when saturated vapour pressure matches external pressure. Surface evaporation can occur below the boiling point; both processes are vaporisation."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          5
+        ]
+      },
+      {
+        "id": "2022-s-1.6",
+        "label": "1.6",
+        "points": 2,
+        "book": 6,
+        "concepts": [
+          "electrostatics"
+        ],
+        "question": {
+          "fi": "Miten sähköstaattinen pölyhuiska saa varauksensa tavallisessa käytössä?",
+          "en": "How does an electrostatic duster acquire charge during normal use?"
+        },
+        "options": [
+          {
+            "fi": "Liike Maan magneettikentässä indusoi varauksen",
+            "en": "Motion through Earth’s magnetic field induces the charge"
+          },
+          {
+            "fi": "Huiskan paristo varaa sen",
+            "en": "A battery charges the duster"
+          },
+          {
+            "fi": "Pysyvä varaus annetaan valmistuksessa",
+            "en": "It receives permanent charge during manufacture"
+          },
+          {
+            "fi": "Kuitujen hankaus toisiaan ja pintoja vasten varaa huiskan",
+            "en": "Friction between fibres and surfaces charges it"
+          }
+        ],
+        "correctIndex": 3,
+        "explanation": {
+          "fi": "Kosketuksissa ja irrotuksissa elektronit voivat siirtyä materiaalista toiseen. Hankaus lisää näitä kosketuksia ja saa aikaan varausepätasapainon.",
+          "en": "Electrons can transfer between materials during contact and separation. Rubbing increases such contacts and produces a charge imbalance."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          6
+        ]
+      },
+      {
+        "id": "2022-s-1.7",
+        "label": "1.7",
+        "points": 2,
+        "book": 6,
+        "concepts": [
+          "electrostatics"
+        ],
+        "question": {
+          "fi": "Miksi sähköstaattinen pölyhuiska vetää puoleensa aluksi neutraalejakin pölyhiukkasia?",
+          "en": "Why can an electrostatic duster attract initially neutral dust particles?"
+        },
+        "options": [
+          {
+            "fi": "Se jakaa hiukkasen varaukset epätasaisesti",
+            "en": "It redistributes charges within each particle"
+          },
+          {
+            "fi": "Huiskassa ja pölyssä on samanmerkkinen varaus",
+            "en": "Duster and dust carry like charges"
+          },
+          {
+            "fi": "Huiskan magneettikenttä vetää pölyä",
+            "en": "Its magnetic field attracts the dust"
+          },
+          {
+            "fi": "Huiskan suurempi massa aiheuttaa hallitsevan vetovoiman",
+            "en": "Its greater mass produces the dominant attraction"
+          }
+        ],
+        "correctIndex": 0,
+        "explanation": {
+          "fi": "Huiskan sähkökenttä polaroi pölyhiukkasen. Lähempänä huiskaa oleva vastakkaismerkkinen varaus vetäytyy vahvemmin kuin kauempana oleva samanmerkkinen varaus hylkii.",
+          "en": "The duster’s electric field polarises the particle. The nearer opposite charge experiences stronger attraction than the repulsion on the farther like charge."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          6
+        ]
+      },
+      {
+        "id": "2022-s-1.8",
+        "label": "1.8",
+        "points": 2,
+        "book": 7,
+        "concepts": [
+          "magnetic-fields"
+        ],
+        "question": {
+          "fi": "Nappimagneetti pitää jääkaapin ovessa yhden paperin mutta ei kymmenen paperin nippua. Mikä selittää eron parhaiten?",
+          "en": "A fridge magnet holds one paper sheet but not a stack of ten. What best explains the difference?"
+        },
+        "options": [
+          {
+            "fi": "Paperi vaimentaa kentän voimakkaasti",
+            "en": "Paper strongly shields the field"
+          },
+          {
+            "fi": "Magneetin kenttä heikkenee nopeasti etäisyyden kasvaessa",
+            "en": "The magnetic field decreases rapidly with distance"
+          },
+          {
+            "fi": "Kenttä hajaantuu paperin ja ilman rajalla",
+            "en": "The field spreads at the paper–air boundaries"
+          },
+          {
+            "fi": "Arkkien välinen ilma vaimentaa kentän voimakkaasti",
+            "en": "Air between sheets strongly shields the field"
+          }
+        ],
+        "correctIndex": 1,
+        "explanation": {
+          "fi": "Paksumpi paperinippu kasvattaa magneetin ja teräsoven väliä. Kenttä ja vetovoima pienenevät etäisyyden kasvaessa; paperi ja ilma eivät tässä muodosta tehokasta magneettista suojaa.",
+          "en": "A thicker stack increases the magnet–steel separation. Field strength and attraction fall with distance; paper and air are not effective magnetic shields here."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          6
+        ]
+      },
+      {
+        "id": "2022-s-1.9",
+        "label": "1.9",
+        "points": 2,
+        "book": 8,
+        "concepts": [
+          "photons"
+        ],
+        "question": {
+          "fi": "Auringonvalo lämmittää metallia. Mikä väite kuvaa valon energiansiirtoa parhaiten samassa väliaineessa?",
+          "en": "Sunlight heats a metal. Which statement best describes light-energy transfer within the same medium?"
+        },
+        "options": [
+          {
+            "fi": "Energia siirtyy kvantteina, joiden suuruuden määrää intensiteetti",
+            "en": "Energy arrives in quanta whose energy is set by intensity"
+          },
+          {
+            "fi": "Energia siirtyy jatkuvasti intensiteetin ja aallonpituuden määräämänä",
+            "en": "Energy arrives continuously, set by intensity and wavelength"
+          },
+          {
+            "fi": "Energia siirtyy kvantteina, joiden suuruuden määrää etenemisnopeus",
+            "en": "Energy arrives in quanta whose energy is set by propagation speed"
+          },
+          {
+            "fi": "Energia siirtyy kvantteina, joiden suuruuden määrää aallonpituus",
+            "en": "Energy arrives in quanta whose energy is set by wavelength"
+          }
+        ],
+        "correctIndex": 3,
+        "explanation": {
+          "fi": "Fotonin energia on hf, tyhjiössä hc/λ. Samassa väliaineessa aallonpituus määrää taajuuden ja siten kvantin energian. Intensiteetti kuvaa energian siirtymistä pinta-alaa ja aikaa kohti.",
+          "en": "Photon energy is hf, or hc/λ in vacuum. Within one medium, wavelength determines frequency and therefore photon energy. Intensity describes energy delivered per unit area and time."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          7
+        ]
+      },
+      {
+        "id": "2022-s-1.10",
+        "label": "1.10",
+        "points": 2,
+        "book": 8,
+        "concepts": [
+          "radioactive-decay",
+          "nuclear-reactions"
+        ],
+        "question": {
+          "fi": "Mitkä kokonaisuudet säilyvät eristetyn systeemin radioaktiivisessa hajoamisessa?",
+          "en": "Which total quantities are conserved in radioactive decay of an isolated system?"
+        },
+        "options": [
+          {
+            "fi": "Varaus, energia ja liikemäärä",
+            "en": "Charge, energy and momentum"
+          },
+          {
+            "fi": "Vain varaus ja energia",
+            "en": "Only charge and energy"
+          },
+          {
+            "fi": "Vain varaus",
+            "en": "Only charge"
+          },
+          {
+            "fi": "Vain energia ja liikemäärä",
+            "en": "Only energy and momentum"
+          }
+        ],
+        "correctIndex": 0,
+        "explanation": {
+          "fi": "Kun mukaan otetaan tytärydin, kaikki hiukkaset ja mahdolliset fotonit, kokonaisvaraus, kokonaisenergia ja kokonaisliikemäärä säilyvät. Yhden tuotteen liike-energia ei yksin ole kokonaisenergia.",
+          "en": "Including the daughter nucleus, every emitted particle and any photons conserves total charge, total energy and total momentum. One product’s kinetic energy alone is not the total energy."
+        },
+        "needsOriginal": false,
+        "sourcePages": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2022-s-2",
+    "paper": "2022-s",
+    "number": 2,
+    "points": 15,
+    "title": {
+      "fi": "Astronautin hyppy",
+      "en": "An astronaut’s jump"
+    },
+    "primaryBook": 4,
+    "books": [
+      4,
+      5
+    ],
+    "concepts": [
+      "kinematics",
+      "gravitation",
+      "data-analysis"
+    ],
+    "skills": [
+      "graph",
+      "data",
+      "calculation",
+      "explanation"
+    ],
+    "sourcePages": [
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "prompt": {
+      "fi": "Apollo 16 -astronautin lähes pystysuorasta hypystä on määritetty repun yläosan korkeus ajan funktiona. Valmiin videon havainnot on muutettava fysikaaliseksi malliksi sovitteen avulla. Mittauskohdan korkeus sisältää myös astronautin ja repun korkeuden: sovitteen vakiotermi ei ole hypyn nousukorkeus. Alkuperäinen mittausaineisto tarvitaan kuvaajan itsenäiseen tuottamiseen ja sovitteen vertailuun. Piirrä John Youngin repun yläosan etäisyys Kuun pinnasta ajan funktiona mittauspisteinä ja sovita fysikaalisesti perusteltu malli. Nimeä liikkeen malli. Milloin astronautin korkeus on sovitteen mukaan suurimmillaan? Määritä aineistosta Kuun pinnan putoamiskiihtyvyys.",
+      "en": "The height of an Apollo 16 astronaut’s backpack top has been extracted from a nearly vertical jump video. Convert the observations into a physical model by fitting them. The measured height includes the astronaut and backpack, so the constant term is not the jump height. The original dataset is required to generate the graph independently and compare the fitted coefficients. Plot John Young’s backpack-top distance above the Moon against time and fit a physically justified model. Name the motion model. At what time does the fitted motion reach maximum height? Determine lunar surface gravitational acceleration from the data."
+    },
+    "parts": [
+      {
+        "label": "2.1",
+        "points": 7,
+        "prompt": {
+          "fi": "Piirrä John Youngin repun yläosan etäisyys Kuun pinnasta ajan funktiona mittauspisteinä ja sovita fysikaalisesti perusteltu malli. Nimeä liikkeen malli.",
+          "en": "Plot John Young’s backpack-top distance above the Moon against time and fit a physically justified model. Name the motion model."
+        },
+        "answer": {
+          "fi": "Kuun lähellä pintaa gravitaatiovoima on hypyn aikana likimain vakio eikä ilmanvastusta ole. Liike on tasaisesti kiihtyvää. Sovita koko lentovaiheen aineistoon y = At² + Bt + C; esimerkkisovite antaa A ≈ −0,8672 m/s² ja B ≈ 1,3139 m/s. Näytä pisteet, sovite ja akseleiden yksiköt.",
+          "en": "Near the lunar surface, gravity is effectively constant over the jump and there is no air drag. The motion is uniformly accelerated. Fit y = At² + Bt + C to the full flight dataset; an example fit gives A ≈ −0.8672 m/s² and B ≈ 1.3139 m/s. Show the points, fit and axis units."
+        },
+        "tex": [
+          "y(t)=At^2+Bt+C"
+        ],
+        "concepts": [
+          "kinematics",
+          "data-analysis"
+        ]
+      },
+      {
+        "label": "2.2",
+        "points": 2,
+        "prompt": {
+          "fi": "Milloin astronautin korkeus on sovitteen mukaan suurimmillaan?",
+          "en": "At what time does the fitted motion reach maximum height?"
+        },
+        "answer": {
+          "fi": "Huipussa sovitteen derivaatta on nolla: 2At + B = 0. Siis t = −B/(2A) ≈ 0,76 s. Käytä sovitteen huippua, älä vain korkeinta yksittäistä mittauspistettä.",
+          "en": "At the peak, the fitted derivative vanishes: 2At + B = 0. Therefore t = −B/(2A) ≈ 0.76 s. Use the fitted maximum rather than the single highest measured point."
+        },
+        "tex": [
+          "t_{\\max}=-B/(2A)\\approx0.76\\,\\mathrm{s}"
+        ],
+        "concepts": [
+          "kinematics",
+          "data-analysis"
+        ]
+      },
+      {
+        "label": "2.3",
+        "points": 6,
+        "prompt": {
+          "fi": "Määritä aineistosta Kuun pinnan putoamiskiihtyvyys.",
+          "en": "Determine lunar surface gravitational acceleration from the data."
+        },
+        "answer": {
+          "fi": "Paikkamallissa y = y₀ + v₀t + ½at² toisen asteen kerroin on a/2. Näin a = 2A ≈ −1,7344 m/s², kun ylös on positiivinen suunta. Putoamiskiihtyvyyden suuruus on noin 1,7 m/s².",
+          "en": "In y = y₀ + v₀t + ½at², the quadratic coefficient equals a/2. Thus a = 2A ≈ −1.7344 m/s² for upward-positive coordinates. The gravitational acceleration magnitude is about 1.7 m/s²."
+        },
+        "tex": [
+          "a=2A",
+          "g_{\\mathrm{Moon}}=|2A|\\approx1.7\\,\\mathrm{m/s^2}"
+        ],
+        "concepts": [
+          "kinematics",
+          "gravitation"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Perustele paraabelimalli vakiokiihtyvyydellä. Huippuaika seuraa ensimmäisestä derivaatasta ja kiihtyvyys toisen asteen kertoimesta.",
+      "en": "Justify the parabola with constant acceleration. Peak time follows from the first derivative, and acceleration from twice the quadratic coefficient."
+    },
+    "formulas": [
+      "y=y_0+v_0t+\\tfrac12at^2",
+      "v=\\mathrm{d}y/\\mathrm{d}t"
+    ],
+    "pitfall": {
+      "fi": "Toisen asteen kerroin ei ole suoraan kiihtyvyys: se on puolet kiihtyvyydestä.",
+      "en": "The quadratic coefficient is not acceleration itself; it is half the acceleration."
+    },
+    "needsOriginal": true,
+    "mcq": []
+  },
+  {
+    "id": "2022-s-3",
+    "paper": "2022-s",
+    "number": 3,
+    "points": 15,
+    "title": {
+      "fi": "Vastapainohissi",
+      "en": "Counterweight lift"
+    },
+    "primaryBook": 4,
+    "books": [
+      4
+    ],
+    "concepts": [
+      "newton",
+      "kinematics",
+      "work-power"
+    ],
+    "skills": [
+      "diagram",
+      "calculation",
+      "explanation"
+    ],
+    "sourcePages": [
+      19,
+      20,
+      21,
+      22
+    ],
+    "prompt": {
+      "fi": "Hissi ja vastapaino on yhdistetty vaijerilla moottorin vetopyörän kautta. Vaijeri ei luista, joten kappaleiden nopeuksien ja kiihtyvyyksien suuruudet ovat samat, mutta suunnat vastakkaiset. Moottori tuottaa sekä potentiaalienergian että liike-energian kasvun vaatiman tehon. Tarkastele molempia kappaleita omilla voimakuvioillaan ennen koko mekanismin tehotarkastelua. Hissikori kuormineen on 830 kg ja vastapaino 670 kg. Kori kiihtyy ylöspäin levosta nopeuteen 1,6 m/s ajassa 1,2 s. Määritä vaijerin molempiin kappaleisiin kohdistamat voimat. Laske hissin nopeus ja moottorin mekaaninen teho 0,80 s:n kuluttua lähdöstä.",
+      "en": "A lift and counterweight are joined by a cable over a motor-driven traction wheel. No slipping means equal speed and acceleration magnitudes but opposite directions for the two bodies. The motor supplies the increases in both gravitational potential energy and kinetic energy. Draw separate free-body diagrams before considering the complete mechanism’s power. The loaded lift is 830 kg and counterweight 670 kg. The lift accelerates upwards from rest to 1.6 m/s in 1.2 s. Determine the cable forces on both bodies. Find lift speed and motor mechanical power 0.80 s after starting."
+    },
+    "parts": [
+      {
+        "label": "3.1",
+        "points": 9,
+        "prompt": {
+          "fi": "Hissikori kuormineen on 830 kg ja vastapaino 670 kg. Kori kiihtyy ylöspäin levosta nopeuteen 1,6 m/s ajassa 1,2 s. Määritä vaijerin molempiin kappaleisiin kohdistamat voimat.",
+          "en": "The loaded lift is 830 kg and counterweight 670 kg. The lift accelerates upwards from rest to 1.6 m/s in 1.2 s. Determine the cable forces on both bodies."
+        },
+        "answer": {
+          "fi": "Kiihtyvyyden suuruus on 1,6/1,2 ≈ 1,333 m/s². Korille T_h − m_hg = m_ha, joten T_h ≈ 9,2 kN. Vastapaino kiihtyy alas: m_vg − T_v = m_va, joten T_v ≈ 5,7 kN. Vetopyörän moottori sallii eri jännitysvoimat puolille.",
+          "en": "Acceleration magnitude is 1.6/1.2 ≈ 1.333 m/s². For the lift, T_h − m_hg = m_ha gives T_h ≈ 9.2 kN. The counterweight accelerates downwards: m_vg − T_v = m_va gives T_v ≈ 5.7 kN. The driven traction wheel permits different tensions on its two sides."
+        },
+        "tex": [
+          "a=\\Delta v/\\Delta t",
+          "T_h=m_h(g+a)\\approx9.2\\,\\mathrm{kN}",
+          "T_v=m_v(g-a)\\approx5.7\\,\\mathrm{kN}"
+        ],
+        "concepts": [
+          "newton",
+          "kinematics"
+        ]
+      },
+      {
+        "label": "3.2",
+        "points": 6,
+        "prompt": {
+          "fi": "Laske hissin nopeus ja moottorin mekaaninen teho 0,80 s:n kuluttua lähdöstä.",
+          "en": "Find lift speed and motor mechanical power 0.80 s after starting."
+        },
+        "answer": {
+          "fi": "Vakion kiihtyvyyden aikana v = at ≈ 1,07 m/s eli 1,1 m/s. Moottorin tarvittava kehävoima on jännitysten erotus T_h − T_v ≈ 3 570 N. Hetkellinen teho on (T_h − T_v)v ≈ 3,8 kW.",
+          "en": "During constant acceleration, v = at ≈ 1.07 m/s, or 1.1 m/s. The motor’s required tangential driving force is the tension difference T_h − T_v ≈ 3 570 N. Instantaneous power is (T_h − T_v)v ≈ 3.8 kW."
+        },
+        "tex": [
+          "v=at\\approx1.07\\,\\mathrm{m/s}",
+          "P=(T_h-T_v)v\\approx3.8\\,\\mathrm{kW}"
+        ],
+        "concepts": [
+          "work-power",
+          "kinematics"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Ratkaise ensin yhteinen kiihtyvyys ja kummankin puolen jännitysvoima. Moottorin kehävoima on niiden erotus.",
+      "en": "First determine the shared acceleration and the two tensions. Their difference gives the motor’s tangential driving force."
+    },
+    "formulas": [
+      "\\sum F=ma",
+      "P=Fv"
+    ],
+    "pitfall": {
+      "fi": "Älä käytä tässä kitkattoman vapaasti pyörivän väkipyörän oletusta, jonka mukaan molemmat jännitysvoimat ovat samat.",
+      "en": "Do not apply the equal-tension assumption of an ideal freely rotating pulley to this motor-driven traction wheel."
+    },
+    "needsOriginal": false,
+    "mcq": []
+  },
+  {
+    "id": "2022-s-4",
+    "paper": "2022-s",
+    "number": 4,
+    "points": 15,
+    "title": {
+      "fi": "Kirurginen polttolaite",
+      "en": "Electrosurgical device"
+    },
+    "primaryBook": 7,
+    "books": [
+      3,
+      6,
+      7
+    ],
+    "concepts": [
+      "calorimetry",
+      "phase-changes",
+      "electric-power",
+      "alternating-current"
+    ],
+    "skills": [
+      "calculation",
+      "explanation"
+    ],
+    "sourcePages": [
+      23,
+      24,
+      25
+    ],
+    "prompt": {
+      "fi": "Korkeataajuuksinen sähkövirta lämmittää kudosta, jonka oletetaan käyttäytyvän vastuksen tavoin. Tehtävässä yhdistetään lämpömäärä, olomuodon muutos ja vaihtovirran teho. Laitteen ilmoitettu 58 W tarkoittaa keskimääräistä tehoa, ja 0,45 A on tehollinen virta. Nesteen lämpenemiseen ja höyrystymiseen osallistuvat eri massat, joten energiat on laskettava erillisinä vaiheina. 58 W:n polttolaite lämmittää 1,1 g kudosnestettä 37 °C:sta 100 °C:een ja höyrystää siitä 0,40 g. Oleta neste vedeksi. Kuinka kauan toimenpide kestää? Sinimuotoisen virran tehollinen arvo on 0,45 A. Kudoksen oletetaan olevan resistiivinen. Mikä on jännitteen huippuarvo? Määritä saman kudosalueen resistanssi 58 W:n tehon ja 0,45 A:n tehollisen virran perusteella.",
+      "en": "High-frequency current heats tissue that is modelled as a resistor. Combine calorimetry, a phase change and AC power. The device’s 58 W rating is mean power, and 0.45 A is RMS current. Different masses take part in heating and vaporisation, so calculate their energy requirements separately. A 58 W surgical device heats 1.1 g of tissue fluid from 37 °C to 100 °C and vaporises 0.40 g of it. Treat it as water. How long does this take? The sinusoidal current has RMS value 0.45 A and the tissue is assumed resistive. Find peak voltage. Determine the tissue resistance from the 58 W power and 0.45 A RMS current."
+    },
+    "parts": [
+      {
+        "label": "4.1",
+        "points": 7,
+        "prompt": {
+          "fi": "58 W:n polttolaite lämmittää 1,1 g kudosnestettä 37 °C:sta 100 °C:een ja höyrystää siitä 0,40 g. Oleta neste vedeksi. Kuinka kauan toimenpide kestää?",
+          "en": "A 58 W surgical device heats 1.1 g of tissue fluid from 37 °C to 100 °C and vaporises 0.40 g of it. Treat it as water. How long does this take?"
+        },
+        "answer": {
+          "fi": "Energiaan sisältyvät koko 1,1 g:n lämpeneminen ja vain 0,40 g:n höyrystyminen. Q = 4190 × 0,0011 × 63 + 2,260 × 10⁶ × 0,00040 ≈ 1 194 J. Kun lämpöhäviöt jätetään huomiotta, t = Q/P ≈ 21 s.",
+          "en": "Include heating all 1.1 g and vaporising only 0.40 g: Q = 4190 × 0.0011 × 63 + 2.260 × 10⁶ × 0.00040 ≈ 1 194 J. Neglecting heat losses gives t = Q/P ≈ 21 s."
+        },
+        "tex": [
+          "t=\\frac{cm\\Delta T+L_vm_v}{P}\\approx21\\,\\mathrm{s}"
+        ],
+        "concepts": [
+          "calorimetry",
+          "phase-changes",
+          "electric-power"
+        ]
+      },
+      {
+        "label": "4.2",
+        "points": 5,
+        "prompt": {
+          "fi": "Sinimuotoisen virran tehollinen arvo on 0,45 A. Kudoksen oletetaan olevan resistiivinen. Mikä on jännitteen huippuarvo?",
+          "en": "The sinusoidal current has RMS value 0.45 A and the tissue is assumed resistive. Find peak voltage."
+        },
+        "answer": {
+          "fi": "Resistiivisellä kuormalla keskimääräinen teho on U_eff I_eff, joten U_eff = 58/0,45 ≈ 128,9 V. Siniaallolle huippuarvo on √2 kertaa tehollinen arvo: u₀ ≈ 182 V eli noin 180 V.",
+          "en": "For a resistive load, mean power is U_rms I_rms, so U_rms = 58/0.45 ≈ 128.9 V. A sinusoid’s peak is √2 times its RMS value, giving u₀ ≈ 182 V, approximately 180 V."
+        },
+        "tex": [
+          "U_{\\mathrm{rms}}=P/I_{\\mathrm{rms}}",
+          "u_0=\\sqrt2 U_{\\mathrm{rms}}\\approx180\\,\\mathrm{V}"
+        ],
+        "concepts": [
+          "alternating-current"
+        ]
+      },
+      {
+        "label": "4.3",
+        "points": 3,
+        "prompt": {
+          "fi": "Määritä saman kudosalueen resistanssi 58 W:n tehon ja 0,45 A:n tehollisen virran perusteella.",
+          "en": "Determine the tissue resistance from the 58 W power and 0.45 A RMS current."
+        },
+        "answer": {
+          "fi": "Joulen lain tehollisilla arvoilla P = I_eff²R. Siksi R = 58/(0,45²) ≈ 286 Ω eli noin 290 Ω.",
+          "en": "Using RMS quantities in Joule’s law, P = I_rms²R. Hence R = 58/(0.45²) ≈ 286 Ω, or about 290 Ω."
+        },
+        "tex": [
+          "R=P/I_{\\mathrm{rms}}^2\\approx290\\,\\Omega"
+        ],
+        "concepts": [
+          "alternating-current",
+          "electric-power"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Ratkaise lämpöenergia ja aika ensin. Käytä sähköisessä osassa keskenään yhteensopivia tehollisia arvoja ennen huippuarvoon muuntamista.",
+      "en": "First find thermal energy and heating time. In the electrical part, use consistent RMS quantities before converting voltage to its peak."
+    },
+    "formulas": [
+      "Q=cm\\Delta T+L_vm_v",
+      "P=U_{\\mathrm{rms}}I_{\\mathrm{rms}}=I_{\\mathrm{rms}}^2R"
+    ],
+    "pitfall": {
+      "fi": "Älä höyrystä laskussa koko 1,1 g:n massaa tai käytä huippuvirtaa keskimääräisen tehon kaavassa.",
+      "en": "Do not vaporise the full 1.1 g in the calculation or use peak current in the mean-power formula."
+    },
+    "needsOriginal": false,
+    "mcq": []
+  },
+  {
+    "id": "2022-s-5",
+    "paper": "2022-s",
+    "number": 5,
+    "points": 15,
+    "title": {
+      "fi": "Varatut kuulat",
+      "en": "Charged spheres"
+    },
+    "primaryBook": 6,
+    "books": [
+      6
+    ],
+    "concepts": [
+      "electrostatics"
+    ],
+    "skills": [
+      "explanation",
+      "calculation"
+    ],
+    "sourcePages": [
+      26,
+      27,
+      28,
+      29
+    ],
+    "prompt": {
+      "fi": "Kaksi identtistä pientä metallikuulaa pidetään samalla etäisyydellä toisistaan ennen kosketusta ja sen jälkeen. Voiman suuruus säilyy, mutta sen luonne vaihtuu vetävästä hylkiväksi. Mallinna kuulat pistevarauksina, säilytä niiden yhteinen varaus ja huomioi, että identtisille johtaville kuulille jää kosketuksen jälkeen sama varaus. Voiman mittaus ei yksin kerro kokonaisvarauksen etumerkkiä. Kaksi samanlaista varattua alumiinikuulaa vetää toisiaan puoleensa ennen kosketusta ja hylkii kosketuksen jälkeen yhtä suurin voimin. Selitä muutos. Kuulien etäisyys on ennen kosketusta ja sen jälkeen 0,10 m. Voiman suuruus on molemmissa tilanteissa 1,0 N. Määritä mahdolliset alkuperäiset varaukset.",
+      "en": "Two identical small metal spheres are held at the same separation before and after contact. Force magnitude is unchanged, but attraction becomes repulsion. Model them as point charges, conserve their combined charge, and share charge equally after contact between the identical conductors. The force measurement alone cannot determine the sign of the total charge. Two identical charged aluminium spheres attract before touching and repel afterwards with equal force magnitudes. Explain the change. The separation is 0.10 m before and after contact, and each force magnitude is 1.0 N. Find the possible initial charges."
+    },
+    "parts": [
+      {
+        "label": "5.1",
+        "points": 7,
+        "prompt": {
+          "fi": "Kaksi samanlaista varattua alumiinikuulaa vetää toisiaan puoleensa ennen kosketusta ja hylkii kosketuksen jälkeen yhtä suurin voimin. Selitä muutos.",
+          "en": "Two identical charged aluminium spheres attract before touching and repel afterwards with equal force magnitudes. Explain the change."
+        },
+        "answer": {
+          "fi": "Alussa kuulat ovat erimerkkisesti varautuneet. Kosketuksessa johtavien ja samanlaisten kuulien kokonaisvaraus jakautuu puoliksi. Jäljelle jää sama, nollasta poikkeava varaus kummallekin, joten ne hylkivät. Alkuperäiset varaukset eivät siis voineet olla itseisarvoiltaan samat.",
+          "en": "Initially the charges have opposite signs. On contact, the conserved total charge is shared equally between identical conducting spheres. Each retains the same nonzero sign and the spheres repel. The initial charge magnitudes therefore could not have been equal."
+        },
+        "tex": [
+          "q=(q_1+q_2)/2"
+        ],
+        "concepts": [
+          "electrostatics"
+        ]
+      },
+      {
+        "label": "5.2",
+        "points": 8,
+        "prompt": {
+          "fi": "Kuulien etäisyys on ennen kosketusta ja sen jälkeen 0,10 m. Voiman suuruus on molemmissa tilanteissa 1,0 N. Määritä mahdolliset alkuperäiset varaukset.",
+          "en": "The separation is 0.10 m before and after contact, and each force magnitude is 1.0 N. Find the possible initial charges."
+        },
+        "answer": {
+          "fi": "Kirjoita q₁q₂ = −Fr²/k sekä ((q₁ + q₂)/2)² = Fr²/k. Niistä saadaan vastakkaismerkkiset varaukset noin +2,5 µC ja −0,44 µC tai −2,5 µC ja +0,44 µC. Kuulien nimien vaihtaminen antaa samat fysikaaliset vaihtoehdot.",
+          "en": "Use q₁q₂ = −Fr²/k and ((q₁ + q₂)/2)² = Fr²/k. Solving gives approximately +2.5 µC and −0.44 µC, or −2.5 µC and +0.44 µC. Swapping sphere labels does not create a different physical case."
+        },
+        "tex": [
+          "q_1q_2=-Fr^2/k",
+          "\\left(\\frac{q_1+q_2}{2}\\right)^2=Fr^2/k"
+        ],
+        "concepts": [
+          "electrostatics"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Yhdistä Coulombin laki ennen kosketusta ja sen jälkeen varauksen säilymiseen. Ratkaise myös kokonaisvarauksen molemmat mahdolliset etumerkit.",
+      "en": "Combine Coulomb’s law before and after contact with charge conservation. Retain both possible signs of the total charge."
+    },
+    "formulas": [
+      "F=k|q_1q_2|/r^2",
+      "q_1+q_2=2q"
+    ],
+    "pitfall": {
+      "fi": "Voimien yhtä suuri suuruus ei tarkoita yhtä suuria alkuvarauksia. Varausten yksikkö on coulombi, ei newton.",
+      "en": "Equal force magnitudes do not imply equal initial charge magnitudes. Charge is measured in coulombs, not newtons."
+    },
+    "needsOriginal": false,
+    "mcq": []
+  },
+  {
+    "id": "2022-s-6",
+    "paper": "2022-s",
+    "number": 6,
+    "points": 15,
+    "title": {
+      "fi": "Sähkömagneettinen induktio",
+      "en": "Electromagnetic induction"
+    },
+    "primaryBook": 7,
+    "books": [
+      7
+    ],
+    "concepts": [
+      "induction",
+      "alternating-current"
+    ],
+    "skills": [
+      "mcq",
+      "graph",
+      "explanation",
+      "diagram"
+    ],
+    "sourcePages": [
+      30,
+      31,
+      32
+    ],
+    "prompt": {
+      "fi": "Viisi tilannetta kuvaavat samanlaisen neliösilmukan liikettä tai magneettikentän muutosta. Silmukan resistanssi oletetaan vakioksi ja itseinduktio sivuutetaan. Valitse jokaiseen tilanteeseen alkuperäisen kuva-aineiston virtakäyrä A–H. Sama käyrä voi sopia useaan kohtaan tai olla sopimatta yhteenkään. Tutki aina silmukan läpi kulkevaa vuota ja sen muutosnopeutta, älä pelkästään kentän olemassaoloa. Silmukka pyörii vakiokulmanopeudella; pyörimisakseli on kohtisuorassa magneettikenttää vastaan. Valitse alkuperäisen aineiston virtakuvaaja A–H. Silmukka pyörii vakiokulmanopeudella kentän suuntaisen akselin ympäri. Valitse virtakuvaaja A–H. Kenttäalueella levossa ollut silmukka päästetään putoamaan alkuperäisen nuolen suuntaan ulos kentästä. Valitse virtakuvaaja A–H. Silmukka pysyy paikallaan, mutta magneettikenttä häviää äkillisesti. Valitse virtakuvaaja A–H. Silmukka on paikallaan ja magneettivuon tiheys kasvaa ja pienenee vuorotellen tasaisesti. Valitse virtakuvaaja A–H.",
+      "en": "Five situations change either a square loop’s motion or its magnetic field. Assume constant resistance and neglect self-inductance. Match each situation to an original current graph A–H. A graph may be used more than once or not at all. Examine magnetic flux through the loop and its rate of change rather than simply whether a field exists. The cases are rotation around a transverse axis, rotation around a field-parallel axis, accelerated exit from the finite field region, sudden field removal and alternating linear ramps of field strength. Read the original curve sheet before making the five selections."
+    },
+    "parts": [
+      {
+        "label": "6.1",
+        "points": 3,
+        "prompt": {
+          "fi": "Silmukka pyörii vakiokulmanopeudella; pyörimisakseli on kohtisuorassa magneettikenttää vastaan. Valitse alkuperäisen aineiston virtakuvaaja A–H.",
+          "en": "A loop rotates at constant angular speed about an axis perpendicular to the magnetic field. Choose the original current graph A–H."
+        },
+        "answer": {
+          "fi": "A. Kuvaaja A. Silmukan läpi kulkeva magneettivuo muuttuu sinimuotoisesti, joten sen aikaderivaatta ja indusoitunut virta ovat myös sinimuotoisia.",
+          "en": "A. Graph A. The loop’s magnetic flux varies sinusoidally, so its time derivative and induced current are also sinusoidal."
+        },
+        "tex": [],
+        "concepts": [
+          "induction",
+          "alternating-current"
+        ]
+      },
+      {
+        "label": "6.2",
+        "points": 3,
+        "prompt": {
+          "fi": "Silmukka pyörii vakiokulmanopeudella kentän suuntaisen akselin ympäri. Valitse virtakuvaaja A–H.",
+          "en": "A loop rotates at constant angular speed about an axis parallel to the field. Choose current graph A–H."
+        },
+        "answer": {
+          "fi": "H. Kuvaaja H. Pyöriminen ei muuta pinnan normaalin ja kentän välistä kulmaa eikä vuota. Siksi indusoitunut jännite ja virta ovat nollia.",
+          "en": "H. Graph H. Rotation leaves the surface-normal-to-field angle and flux unchanged. Induced emf and current are therefore zero."
+        },
+        "tex": [],
+        "concepts": [
+          "induction",
+          "alternating-current"
+        ]
+      },
+      {
+        "label": "6.3",
+        "points": 3,
+        "prompt": {
+          "fi": "Kenttäalueella levossa ollut silmukka päästetään putoamaan alkuperäisen nuolen suuntaan ulos kentästä. Valitse virtakuvaaja A–H.",
+          "en": "A loop initially at rest in the field is released to fall out of the field in the indicated direction. Choose current graph A–H."
+        },
+        "answer": {
+          "fi": "F. Kuvaaja F. Virtaa ei synny silmukan ollessa kokonaan kentässä. Rajan ylityksessä muuttuva pinta-ala aiheuttaa virran, jonka suuruus kasvaa putoamisnopeuden mukana. Täysin ulkona virta palaa nollaan.",
+          "en": "F. Graph F. No current flows while the entire loop remains in the field. Crossing the boundary changes the enclosed area and produces current that grows with falling speed. It returns to zero once the loop is entirely outside."
+        },
+        "tex": [],
+        "concepts": [
+          "induction",
+          "alternating-current"
+        ]
+      },
+      {
+        "label": "6.4",
+        "points": 3,
+        "prompt": {
+          "fi": "Silmukka pysyy paikallaan, mutta magneettikenttä häviää äkillisesti. Valitse virtakuvaaja A–H.",
+          "en": "The loop is stationary while the magnetic field suddenly disappears. Choose current graph A–H."
+        },
+        "answer": {
+          "fi": "G. Kuvaaja G. Nopea vuon muutos tuottaa lyhyen virtapulssin. Ennen muutosta ja sen jälkeen vuo ei muutu, joten virta on nolla tehtävän resistiivisessä mallissa.",
+          "en": "G. Graph G. A rapid flux change produces a brief current pulse. Before and after the change, constant flux gives zero current in the task’s resistive model."
+        },
+        "tex": [],
+        "concepts": [
+          "induction",
+          "alternating-current"
+        ]
+      },
+      {
+        "label": "6.5",
+        "points": 3,
+        "prompt": {
+          "fi": "Silmukka on paikallaan ja magneettivuon tiheys kasvaa ja pienenee vuorotellen tasaisesti. Valitse virtakuvaaja A–H.",
+          "en": "The loop is stationary and the magnetic flux density alternately increases and decreases at a constant rate. Choose current graph A–H."
+        },
+        "answer": {
+          "fi": "C. Kuvaaja C. Vakio dB/dt antaa vakion indusoituneen virran. Muutoksen suunnan vaihtuessa virran etumerkki vaihtuu, joten virtakäyrä on kanttimuotoinen.",
+          "en": "C. Graph C. Constant dB/dt gives constant induced current. Reversing the slope reverses the current sign, producing a square-wave pattern."
+        },
+        "tex": [],
+        "concepts": [
+          "induction",
+          "alternating-current"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Luonnostele ensin vuo ajan funktiona; virtakäyrä on sen negatiivisen derivaatan muotoinen. Liike tasaisessa kentässä ei yksin takaa induktiota.",
+      "en": "Sketch flux against time first; current follows its negative derivative. Motion within a uniform field does not automatically imply induction."
+    },
+    "formulas": [
+      "\\Phi=BA\\cos\\theta",
+      "e=-\\frac{\\mathrm{d}\\Phi}{\\mathrm{d}t}",
+      "i=e/R"
+    ],
+    "pitfall": {
+      "fi": "A–H ovat alkuperäisten kuvien tunnuksia, eivät yleisiä käyrätyyppien nimiä. Alkuperäinen kuva-aineisto tarvitaan valinnan tekemiseen.",
+      "en": "A–H refer to the original graphs, not universal names for curve types. The original graph sheet is essential for answering."
+    },
+    "needsOriginal": true,
+    "mcq": [
+      {
+        "id": "2022-s-6.1",
+        "label": "6.1",
+        "points": 3,
+        "book": 7,
+        "concepts": [
+          "induction",
+          "alternating-current"
+        ],
+        "question": {
+          "fi": "Silmukka pyörii vakiokulmanopeudella; pyörimisakseli on kohtisuorassa magneettikenttää vastaan. Valitse alkuperäisen aineiston virtakuvaaja A–H.",
+          "en": "A loop rotates at constant angular speed about an axis perpendicular to the magnetic field. Choose the original current graph A–H."
+        },
+        "options": [
+          {
+            "fi": "A",
+            "en": "A"
+          },
+          {
+            "fi": "B",
+            "en": "B"
+          },
+          {
+            "fi": "C",
+            "en": "C"
+          },
+          {
+            "fi": "D",
+            "en": "D"
+          },
+          {
+            "fi": "E",
+            "en": "E"
+          },
+          {
+            "fi": "F",
+            "en": "F"
+          },
+          {
+            "fi": "G",
+            "en": "G"
+          },
+          {
+            "fi": "H",
+            "en": "H"
+          }
+        ],
+        "correctIndex": 0,
+        "explanation": {
+          "fi": "Kuvaaja A. Silmukan läpi kulkeva magneettivuo muuttuu sinimuotoisesti, joten sen aikaderivaatta ja indusoitunut virta ovat myös sinimuotoisia.",
+          "en": "Graph A. The loop’s magnetic flux varies sinusoidally, so its time derivative and induced current are also sinusoidal."
+        },
+        "needsOriginal": true,
+        "sourcePages": [
+          30
+        ]
+      },
+      {
+        "id": "2022-s-6.2",
+        "label": "6.2",
+        "points": 3,
+        "book": 7,
+        "concepts": [
+          "induction",
+          "alternating-current"
+        ],
+        "question": {
+          "fi": "Silmukka pyörii vakiokulmanopeudella kentän suuntaisen akselin ympäri. Valitse virtakuvaaja A–H.",
+          "en": "A loop rotates at constant angular speed about an axis parallel to the field. Choose current graph A–H."
+        },
+        "options": [
+          {
+            "fi": "A",
+            "en": "A"
+          },
+          {
+            "fi": "B",
+            "en": "B"
+          },
+          {
+            "fi": "C",
+            "en": "C"
+          },
+          {
+            "fi": "D",
+            "en": "D"
+          },
+          {
+            "fi": "E",
+            "en": "E"
+          },
+          {
+            "fi": "F",
+            "en": "F"
+          },
+          {
+            "fi": "G",
+            "en": "G"
+          },
+          {
+            "fi": "H",
+            "en": "H"
+          }
+        ],
+        "correctIndex": 7,
+        "explanation": {
+          "fi": "Kuvaaja H. Pyöriminen ei muuta pinnan normaalin ja kentän välistä kulmaa eikä vuota. Siksi indusoitunut jännite ja virta ovat nollia.",
+          "en": "Graph H. Rotation leaves the surface-normal-to-field angle and flux unchanged. Induced emf and current are therefore zero."
+        },
+        "needsOriginal": true,
+        "sourcePages": [
+          30
+        ]
+      },
+      {
+        "id": "2022-s-6.3",
+        "label": "6.3",
+        "points": 3,
+        "book": 7,
+        "concepts": [
+          "induction",
+          "alternating-current"
+        ],
+        "question": {
+          "fi": "Kenttäalueella levossa ollut silmukka päästetään putoamaan alkuperäisen nuolen suuntaan ulos kentästä. Valitse virtakuvaaja A–H.",
+          "en": "A loop initially at rest in the field is released to fall out of the field in the indicated direction. Choose current graph A–H."
+        },
+        "options": [
+          {
+            "fi": "A",
+            "en": "A"
+          },
+          {
+            "fi": "B",
+            "en": "B"
+          },
+          {
+            "fi": "C",
+            "en": "C"
+          },
+          {
+            "fi": "D",
+            "en": "D"
+          },
+          {
+            "fi": "E",
+            "en": "E"
+          },
+          {
+            "fi": "F",
+            "en": "F"
+          },
+          {
+            "fi": "G",
+            "en": "G"
+          },
+          {
+            "fi": "H",
+            "en": "H"
+          }
+        ],
+        "correctIndex": 5,
+        "explanation": {
+          "fi": "Kuvaaja F. Virtaa ei synny silmukan ollessa kokonaan kentässä. Rajan ylityksessä muuttuva pinta-ala aiheuttaa virran, jonka suuruus kasvaa putoamisnopeuden mukana. Täysin ulkona virta palaa nollaan.",
+          "en": "Graph F. No current flows while the entire loop remains in the field. Crossing the boundary changes the enclosed area and produces current that grows with falling speed. It returns to zero once the loop is entirely outside."
+        },
+        "needsOriginal": true,
+        "sourcePages": [
+          30
+        ]
+      },
+      {
+        "id": "2022-s-6.4",
+        "label": "6.4",
+        "points": 3,
+        "book": 7,
+        "concepts": [
+          "induction",
+          "alternating-current"
+        ],
+        "question": {
+          "fi": "Silmukka pysyy paikallaan, mutta magneettikenttä häviää äkillisesti. Valitse virtakuvaaja A–H.",
+          "en": "The loop is stationary while the magnetic field suddenly disappears. Choose current graph A–H."
+        },
+        "options": [
+          {
+            "fi": "A",
+            "en": "A"
+          },
+          {
+            "fi": "B",
+            "en": "B"
+          },
+          {
+            "fi": "C",
+            "en": "C"
+          },
+          {
+            "fi": "D",
+            "en": "D"
+          },
+          {
+            "fi": "E",
+            "en": "E"
+          },
+          {
+            "fi": "F",
+            "en": "F"
+          },
+          {
+            "fi": "G",
+            "en": "G"
+          },
+          {
+            "fi": "H",
+            "en": "H"
+          }
+        ],
+        "correctIndex": 6,
+        "explanation": {
+          "fi": "Kuvaaja G. Nopea vuon muutos tuottaa lyhyen virtapulssin. Ennen muutosta ja sen jälkeen vuo ei muutu, joten virta on nolla tehtävän resistiivisessä mallissa.",
+          "en": "Graph G. A rapid flux change produces a brief current pulse. Before and after the change, constant flux gives zero current in the task’s resistive model."
+        },
+        "needsOriginal": true,
+        "sourcePages": [
+          31
+        ]
+      },
+      {
+        "id": "2022-s-6.5",
+        "label": "6.5",
+        "points": 3,
+        "book": 7,
+        "concepts": [
+          "induction",
+          "alternating-current"
+        ],
+        "question": {
+          "fi": "Silmukka on paikallaan ja magneettivuon tiheys kasvaa ja pienenee vuorotellen tasaisesti. Valitse virtakuvaaja A–H.",
+          "en": "The loop is stationary and the magnetic flux density alternately increases and decreases at a constant rate. Choose current graph A–H."
+        },
+        "options": [
+          {
+            "fi": "A",
+            "en": "A"
+          },
+          {
+            "fi": "B",
+            "en": "B"
+          },
+          {
+            "fi": "C",
+            "en": "C"
+          },
+          {
+            "fi": "D",
+            "en": "D"
+          },
+          {
+            "fi": "E",
+            "en": "E"
+          },
+          {
+            "fi": "F",
+            "en": "F"
+          },
+          {
+            "fi": "G",
+            "en": "G"
+          },
+          {
+            "fi": "H",
+            "en": "H"
+          }
+        ],
+        "correctIndex": 2,
+        "explanation": {
+          "fi": "Kuvaaja C. Vakio dB/dt antaa vakion indusoituneen virran. Muutoksen suunnan vaihtuessa virran etumerkki vaihtuu, joten virtakäyrä on kanttimuotoinen.",
+          "en": "Graph C. Constant dB/dt gives constant induced current. Reversing the slope reverses the current sign, producing a square-wave pattern."
+        },
+        "needsOriginal": true,
+        "sourcePages": [
+          31
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2022-s-7",
+    "paper": "2022-s",
+    "number": 7,
+    "points": 15,
+    "title": {
+      "fi": "Peltipurkkipuhelin",
+      "en": "Tin-can telephone"
+    },
+    "primaryBook": 5,
+    "books": [
+      5
+    ],
+    "concepts": [
+      "mechanical-waves",
+      "sound"
+    ],
+    "skills": [
+      "calculation",
+      "explanation"
+    ],
+    "sourcePages": [
+      33,
+      34,
+      35,
+      36
+    ],
+    "prompt": {
+      "fi": "Kaksi peltipurkkia yhdistetään 75 metrin kireällä messinkilangalla. Mallissa liitoshäviöt ovat pieniä, ja langassa ääni vaimenee eksponentiaalisesti absorption takia. Ilmassa vertailuäänen oletetaan leviävän palloaaltomaisesti ilman absorptiota. Erota siis etenemisnopeuden vertailu vaimenemisen vertailusta ja muunna desibelit tarvittaessa intensiteeteiksi ennen fysikaalisten mallien käyttöä. Millaisena mekaanisena aaltona ääni etenee kireässä messinkilangassa tässä peltipurkkipuhelimessa? Langan pituus on 75 m, kimmokerroin 10,5 × 10¹⁰ N/m² ja tiheys 8,4 × 10³ kg/m³. Kuinka paljon aiemmin ääni saapuu lankaa pitkin kuin ilmassa nopeudella 343 m/s? Lähteen intensiteettitaso on 72 dB 7,0 cm:n etäisyydellä suusta. Langassa I = I₁ exp(−αx), α = 0,086 m⁻¹. Vertaa vastaanottajan tasoa 75 m:n langan päässä ja saman matkan päässä ilmassa ilman absorptiota.",
+      "en": "Two tin cans are joined by 75 metres of taut brass wire. Coupling losses are assumed small, and sound in the wire undergoes exponential absorption. The reference sound in air spreads spherically without absorption. Keep the speed comparison separate from attenuation, and convert decibel levels to intensities when applying physical models. What type of mechanical wave carries sound along the taut brass wire of this tin-can telephone? The wire is 75 m long, with Young’s modulus 10.5 × 10¹⁰ N/m² and density 8.4 × 10³ kg/m³. How much earlier does sound arrive through it than through air at 343 m/s? Source level is 72 dB at 7.0 cm from the mouth. Wire intensity follows I = I₁ exp(−αx), with α = 0.086 m⁻¹. Compare the receiver level after 75 m of wire and after 75 m in air without absorption."
+    },
+    "parts": [
+      {
+        "label": "7.1",
+        "points": 2,
+        "prompt": {
+          "fi": "Millaisena mekaanisena aaltona ääni etenee kireässä messinkilangassa tässä peltipurkkipuhelimessa?",
+          "en": "What type of mechanical wave carries sound along the taut brass wire of this tin-can telephone?"
+        },
+        "answer": {
+          "fi": "Ääni etenee pitkittäisenä aaltona: langan aineosaset värähtelevät etenemissuunnan suuntaisesti. Purkin pohjan liike tuottaa lankaan pituussuuntaisia puristuksia ja venymiä.",
+          "en": "It propagates as a longitudinal wave: wire particles oscillate parallel to propagation. The can bottom drives longitudinal compression and extension of the wire."
+        },
+        "tex": [],
+        "concepts": [
+          "mechanical-waves",
+          "sound"
+        ]
+      },
+      {
+        "label": "7.2",
+        "points": 4,
+        "prompt": {
+          "fi": "Langan pituus on 75 m, kimmokerroin 10,5 × 10¹⁰ N/m² ja tiheys 8,4 × 10³ kg/m³. Kuinka paljon aiemmin ääni saapuu lankaa pitkin kuin ilmassa nopeudella 343 m/s?",
+          "en": "The wire is 75 m long, with Young’s modulus 10.5 × 10¹⁰ N/m² and density 8.4 × 10³ kg/m³. How much earlier does sound arrive through it than through air at 343 m/s?"
+        },
+        "answer": {
+          "fi": "Annettu nopeusmalli antaa v = √(E/ρ) ≈ 3 536 m/s. Matka-aika langassa on 75/v ≈ 0,0212 s ja ilmassa 75/343 ≈ 0,2187 s. Erotus on noin 0,20 s langan hyväksi.",
+          "en": "The supplied model gives v = √(E/ρ) ≈ 3 536 m/s. Transit time is 75/v ≈ 0.0212 s in the wire and 75/343 ≈ 0.2187 s in air. Arrival through the wire is earlier by about 0.20 s."
+        },
+        "tex": [
+          "v=\\sqrt{E/\\rho}",
+          "\\Delta t=75/343-75/\\sqrt{E/\\rho}\\approx0.20\\,\\mathrm{s}"
+        ],
+        "concepts": [
+          "mechanical-waves",
+          "sound"
+        ]
+      },
+      {
+        "label": "7.3",
+        "points": 9,
+        "prompt": {
+          "fi": "Lähteen intensiteettitaso on 72 dB 7,0 cm:n etäisyydellä suusta. Langassa I = I₁ exp(−αx), α = 0,086 m⁻¹. Vertaa vastaanottajan tasoa 75 m:n langan päässä ja saman matkan päässä ilmassa ilman absorptiota.",
+          "en": "Source level is 72 dB at 7.0 cm from the mouth. Wire intensity follows I = I₁ exp(−αx), with α = 0.086 m⁻¹. Compare the receiver level after 75 m of wire and after 75 m in air without absorption."
+        },
+        "answer": {
+          "fi": "Langassa tason muutos on −10αx/ln 10, joten L_lanka ≈ 72 − 28,0 = 44 dB. Ilmassa palloaallon intensiteetti pienenee suhteessa 1/r²: L_ilma = 72 + 20 log10(0,070/75) ≈ 11 dB. Langassa ääni on siis noin 33 dB voimakkaampi annetulla ideaalilla liitosmallilla.",
+          "en": "The wire changes level by −10αx/ln 10, giving L_wire ≈ 72 − 28.0 = 44 dB. For spherical spreading in air, intensity varies as 1/r²: L_air = 72 + 20 log10(0.070/75) ≈ 11 dB. The idealised wire connection therefore delivers a level about 33 dB higher."
+        },
+        "tex": [
+          "L_{\\mathrm{wire}}=L_1-\\frac{10\\alpha x}{\\ln10}\\approx44\\,\\mathrm{dB}",
+          "L_{\\mathrm{air}}=L_1+20\\log_{10}(r_1/r_2)\\approx11\\,\\mathrm{dB}"
+        ],
+        "concepts": [
+          "sound",
+          "mechanical-waves"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Laske matka-ajat kummassakin aineessa. Sovella langassa absorptiota ja ilmassa geometrista leviämistä; muunna lopuksi intensiteetit tasoiksi.",
+      "en": "Calculate transit times in each medium. Use absorption in the wire and geometrical spreading in air, then express the resulting intensities as levels."
+    },
+    "formulas": [
+      "v=\\sqrt{E/\\rho}",
+      "I=I_1e^{-\\alpha x}",
+      "L=10\\log_{10}(I/I_0)"
+    ],
+    "pitfall": {
+      "fi": "Äänen energia etenee langassa pitkittäisaaltona tässä mallissa; älä käytä poikittaisen jännitetyn langan nopeutta √(T/μ).",
+      "en": "The model uses a longitudinal elastic wave in the wire; do not substitute the transverse-string speed √(T/μ)."
+    },
+    "needsOriginal": false,
+    "mcq": []
+  },
+  {
+    "id": "2022-s-8",
+    "paper": "2022-s",
+    "number": 8,
+    "points": 15,
+    "title": {
+      "fi": "Hiiliajoitus",
+      "en": "Radiocarbon dating"
+    },
+    "primaryBook": 8,
+    "books": [
+      8
+    ],
+    "concepts": [
+      "nuclear-reactions",
+      "radioactive-decay"
+    ],
+    "skills": [
+      "explanation",
+      "calculation"
+    ],
+    "sourcePages": [
+      37,
+      38,
+      39
+    ],
+    "prompt": {
+      "fi": "Kivikautisesta asuinpaikasta löydetystä luusta mitataan hiilen isotooppisuhde massaspektrometrillä. Radioaktiivinen hiili-14 vähenee kuoleman jälkeen, mutta hiili-13 pysyy vakaana. Tehtävässä annetaan ilmakehän osuudet koko hiilestä, kun taas mitattu suhde vertaa kahta eri isotooppia suoraan. Muunna nämä samaan vertailumuotoon ennen eksponentiaalisen hajoamislain soveltamista. Kirjoita hiili-14:n syntyreaktio typpi-14:n neutronikaappauksesta ja sen beetamiinushajoaminen. Selitä radiohiiliajoituksen periaate orgaaniselle näytteelle. Puoliintumisaika on 5 730 vuotta. Ilmakehässä hiili-14:n osuus on 1,2 × 10⁻¹² ja hiili-13:n 1,1 %. Näytteen N₁₄/N₁₃ = 3,5 × 10⁻¹¹. Arvioi ikä.",
+      "en": "A bone found at a Stone Age site is analysed by isotope-ratio mass spectrometry. Radioactive carbon-14 decreases after death, while carbon-13 remains stable. Atmospheric abundances are given as fractions of all carbon, but the measured quantity directly compares two isotopes. Convert them to the same ratio before applying exponential decay. Write the production of carbon-14 by neutron interaction with nitrogen-14 and its beta-minus decay. Explain the principle of radiocarbon dating an organic sample. The half-life is 5 730 years. Atmospheric carbon-14 fraction is 1.2 × 10⁻¹² and carbon-13 fraction 1.1%. A sample has N₁₄/N₁₃ = 3.5 × 10⁻¹¹. Estimate its age."
+    },
+    "parts": [
+      {
+        "label": "8.1",
+        "points": 4,
+        "prompt": {
+          "fi": "Kirjoita hiili-14:n syntyreaktio typpi-14:n neutronikaappauksesta ja sen beetamiinushajoaminen.",
+          "en": "Write the production of carbon-14 by neutron interaction with nitrogen-14 and its beta-minus decay."
+        },
+        "answer": {
+          "fi": "Syntyreaktio on ¹⁴₇N + ¹₀n → ¹⁴₆C + ¹₁p. Hajoamisessa ¹⁴₆C → ¹⁴₇N + e⁻ + antineutriino. Tarkista massaluvun, sähkövarauksen ja leptoniluvun säilyminen.",
+          "en": "Production is ¹⁴₇N + ¹₀n → ¹⁴₆C + ¹₁p. Decay is ¹⁴₆C → ¹⁴₇N + e⁻ + an electron antineutrino. Check conservation of mass number, charge and lepton number."
+        },
+        "tex": [
+          "{}^{14}_{7}\\mathrm N+{}^{1}_{0}\\mathrm n\\rightarrow{}^{14}_{6}\\mathrm C+{}^{1}_{1}\\mathrm p",
+          "{}^{14}_{6}\\mathrm C\\rightarrow{}^{14}_{7}\\mathrm N+e^-+\\bar\\nu_e"
+        ],
+        "concepts": [
+          "nuclear-reactions",
+          "radioactive-decay"
+        ]
+      },
+      {
+        "label": "8.2",
+        "points": 4,
+        "prompt": {
+          "fi": "Selitä radiohiiliajoituksen periaate orgaaniselle näytteelle.",
+          "en": "Explain the principle of radiocarbon dating an organic sample."
+        },
+        "answer": {
+          "fi": "Elävä eliö vaihtaa hiiltä ympäristön kanssa ja ylläpitää likimain ympäristön isotooppisuhdetta. Kuoleman jälkeen hiilenvaihto lakkaa: pysyvien isotooppien määrä säilyy, mutta hiili-14 vähenee hajoamislain mukaan. Nykyisen ja oletetun alkuperäisen isotooppisuhteen avulla saadaan kuolemasta kulunut aika. Todellisessa ajoituksessa alkuperäisen suhteen vaihtelu kalibroidaan.",
+          "en": "A living organism exchanges carbon with its surroundings and approximately maintains the environmental isotope ratio. After death, exchange stops: stable isotopes remain while carbon-14 decays. Comparing the current ratio with the assumed initial ratio gives the elapsed time since death. Real dating also calibrates historical variation in the initial ratio."
+        },
+        "tex": [
+          "N=N_0e^{-\\lambda t}"
+        ],
+        "concepts": [
+          "radioactive-decay"
+        ]
+      },
+      {
+        "label": "8.3",
+        "points": 7,
+        "prompt": {
+          "fi": "Puoliintumisaika on 5 730 vuotta. Ilmakehässä hiili-14:n osuus on 1,2 × 10⁻¹² ja hiili-13:n 1,1 %. Näytteen N₁₄/N₁₃ = 3,5 × 10⁻¹¹. Arvioi ikä.",
+          "en": "The half-life is 5 730 years. Atmospheric carbon-14 fraction is 1.2 × 10⁻¹² and carbon-13 fraction 1.1%. A sample has N₁₄/N₁₃ = 3.5 × 10⁻¹¹. Estimate its age."
+        },
+        "answer": {
+          "fi": "Alkuperäinen suhde on R₀ = 1,2 × 10⁻¹² / 0,011 ≈ 1,091 × 10⁻¹⁰. Nykyisen suhteen osuus alkuperäisestä on R/R₀ ≈ 0,3208. Hajoamislaki antaa t = −(5730/ln 2) ln(0,3208) ≈ 9 400 vuotta.",
+          "en": "The initial ratio is R₀ = 1.2 × 10⁻¹² / 0.011 ≈ 1.091 × 10⁻¹⁰. The remaining fraction is R/R₀ ≈ 0.3208. The decay law gives t = −(5730/ln 2) ln(0.3208) ≈ 9 400 years."
+        },
+        "tex": [
+          "R_0=\\frac{1.2\\times10^{-12}}{0.011}",
+          "t=-\\frac{T_{1/2}}{\\ln2}\\ln(R/R_0)\\approx9400\\,\\mathrm a"
+        ],
+        "concepts": [
+          "radioactive-decay"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Muodosta oikea alkuperäinen isotooppisuhde ja käytä stabiilia isotooppia muuttumattomana vertailuna.",
+      "en": "Construct the correct initial isotope ratio and use the stable isotope as an unchanged reference."
+    },
+    "formulas": [
+      "\\lambda=\\ln2/T_{1/2}",
+      "R=R_0e^{-\\lambda t}"
+    ],
+    "pitfall": {
+      "fi": "Älä vertaa suoraan lukua 3,5 × 10⁻¹¹ hiili-14:n koko hiilestä laskettuun osuuteen 1,2 × 10⁻¹².",
+      "en": "Do not directly compare 3.5 × 10⁻¹¹ with the 1.2 × 10⁻¹² fraction of carbon-14 in all carbon."
+    },
+    "needsOriginal": false,
+    "mcq": []
+  },
+  {
+    "id": "2022-s-9",
+    "paper": "2022-s",
+    "number": 9,
+    "points": 20,
+    "title": {
+      "fi": "Diodi",
+      "en": "Diode measurement"
+    },
+    "primaryBook": 6,
+    "books": [
+      6
+    ],
+    "concepts": [
+      "semiconductors",
+      "circuits",
+      "electrical-measurement",
+      "experimental-method",
+      "data-analysis"
+    ],
+    "skills": [
+      "experiment",
+      "diagram",
+      "explanation",
+      "graph"
+    ],
+    "sourcePages": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "prompt": {
+      "fi": "Tehtävässä sähkökomponenttia ei saa korvata vakioresistanssilla. Käytettävissä on vain yksi jännitemittari, ei virtamittaria, mutta tunnettu sarjavastus mahdollistaa virran päättelyn jännitteestä. Mittaussuunnitelman tulee kertoa, miten päästö- ja estosuunta saadaan mitatuiksi samoilla välineillä sekä miten havainnot esitetään kuvaajana. Tarkastele lähteen rajallisen jännitealueen vaikutusta mahdollisiin johtopäätöksiin. Kuvaile diodin toimintaa virtapiirissä ja nimeä kaksi sovellusta. Suunnittele tuntemattoman diodin I(U)-ominaiskäyrän mittaus johtimilla, yhdellä jännitemittarilla, 0–5 V:n säädettävällä lähteellä ja tunnetuilla vastuksilla. Kuvaile kytkennät, mittaussarja ja odotettu käyrä.",
+      "en": "The diode must not be replaced by a constant resistor. Only one voltmeter and no ammeter are available, but a known series resistor allows current to be inferred from voltage. Explain how to measure forward and reverse bias with the available equipment and how to display the observations as a graph. Consider what the limited supply-voltage range allows you to conclude. Describe diode behaviour in a circuit and name two applications. Design an I–V measurement of an unknown diode using wires, one voltmeter, a variable 0–5 V supply and known resistors. Describe circuit connections, measurements and the expected curve."
+    },
+    "parts": [
+      {
+        "label": "9.1",
+        "points": 6,
+        "prompt": {
+          "fi": "Kuvaile diodin toimintaa virtapiirissä ja nimeä kaksi sovellusta.",
+          "en": "Describe diode behaviour in a circuit and name two applications."
+        },
+        "answer": {
+          "fi": "Diodi johtaa virtaa pääasiassa päästösuuntaan. Riittävän päästöjännitteen jälkeen virta kasvaa voimakkaasti, joten ominaiskäyrä ei ole suora. Estosuunnassa virta on pieni ennen mahdollista läpilyöntiä. Sovelluksia ovat esimerkiksi vaihtovirran tasasuuntaus ja LED-valaistus; myös valodiodit ja jännitesuojaukset ovat esimerkkejä.",
+          "en": "A diode conducts mainly in its forward direction. Forward current rises sharply as the voltage increases, so its characteristic is not linear. Reverse current remains small before possible breakdown. Applications include AC rectification and LED lighting; photodiodes and voltage protection are further examples."
+        },
+        "tex": [],
+        "concepts": [
+          "semiconductors",
+          "circuits"
+        ]
+      },
+      {
+        "label": "9.2",
+        "points": 14,
+        "prompt": {
+          "fi": "Suunnittele tuntemattoman diodin I(U)-ominaiskäyrän mittaus johtimilla, yhdellä jännitemittarilla, 0–5 V:n säädettävällä lähteellä ja tunnetuilla vastuksilla. Kuvaile kytkennät, mittaussarja ja odotettu käyrä.",
+          "en": "Design an I–V measurement of an unknown diode using wires, one voltmeter, a variable 0–5 V supply and known resistors. Describe circuit connections, measurements and the expected curve."
+        },
+        "answer": {
+          "fi": "Kytke lähde, sopiva virtaa rajoittava tunnettu vastus ja diodi sarjaan. Mittaa samalla lähdeasetuksella vastuksen jännite U_R ja diodin jännite U_D vuorotellen samalla mittarilla; virta on I = U_R/R. Vaihtele lähdejännitettä ja kirjaa useita pareja (U_D, I), erityisesti päästöhaaran jyrkän muutoksen lähellä. Käännä diodi estosuunnan mittauksia varten ja merkitse nämä pisteet sovitun etumerkkisäännön mukaan negatiiviselle puolelle. Piirrä I pystyakselille ja U_D vaaka-akselille. Odota pientä estosuuntaista virtaa ja nopeasti nousevaa päästöhaaraa; 5 V ei välttämättä riitä estosuuntaiseen läpilyöntiin.",
+          "en": "Connect the source, an appropriate known current-limiting resistor and the diode in series. At each fixed supply setting, use the single voltmeter successively across the resistor and diode; compute current from I = U_R/R. Vary the source and record many (U_D, I) pairs, with closer spacing near the steep forward rise. Reverse the diode for reverse-bias measurements and assign negative voltage and current consistently. Plot I vertically against U_D horizontally. Expect a small reverse current and a steep forward branch; a 5 V source may not reach reverse breakdown."
+        },
+        "tex": [
+          "I=U_R/R",
+          "U_D=U_{\\mathrm{supply}}-U_R"
+        ],
+        "concepts": [
+          "semiconductors",
+          "electrical-measurement",
+          "experimental-method",
+          "data-analysis"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Ratkaise puuttuva virtamittaus tunnetun vastuksen avulla. Mittaa aina diodin oma napajännite ja toista riittävän monessa pisteessä.",
+      "en": "Replace the missing ammeter with a known resistor and voltage readings. Determine the diode’s own terminal voltage and repeat over enough operating points."
+    },
+    "formulas": [
+      "I=U_R/R",
+      "U_{\\mathrm{supply}}=U_R+U_D"
+    ],
+    "pitfall": {
+      "fi": "Lähdejännite ei ole sama kuin diodin jännite sarjavastuksen ollessa mukana. Älä piirrä diodille Ohmin lain suoraa.",
+      "en": "Supply voltage is not diode voltage when a series resistor is present. Do not draw an ohmic straight line for the diode."
+    },
+    "needsOriginal": false,
+    "mcq": []
+  },
+  {
+    "id": "2022-s-10",
+    "paper": "2022-s",
+    "number": 10,
+    "points": 20,
+    "title": {
+      "fi": "Saippuakuplat",
+      "en": "Soap bubbles"
+    },
+    "primaryBook": 7,
+    "books": [
+      7,
+      3,
+      4
+    ],
+    "concepts": [
+      "interference",
+      "refraction",
+      "phase-changes",
+      "gases",
+      "density",
+      "pressure",
+      "newton"
+    ],
+    "skills": [
+      "explanation",
+      "calculation"
+    ],
+    "sourcePages": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "prompt": {
+      "fi": "Saippuakupla yhdistää optiikan ja lämpöopin. Ensin selitetään kalvon kahdesta pinnasta heijastuneen valon interferenssi ja ohenevan kalvon värien muutos. Sen jälkeen pohditaan kalvon kestävyyttä ja arvioidaan leijuvan kuplan paksuus nosteen avulla. Paksuuslaskussa käytetään annettua kaasukoostumusta, normaalipainetta, likimain samaa painetta kuplan sisällä ja ulkona sekä kalvon ohuutta suhteessa säteeseen. Selitä saippuakuplasta heijastuneen valon eri värit. Miksi värit haalistuvat ja lähes häviävät juuri ennen kuplan puhkeamista? Miksi kupla puhkeaa ja miksi samasta nestemäärästä tehty suurempi kupla puhkeaa tyypillisesti nopeammin? Kuplan säde on 5,0 cm, sisälämpötila 26 °C, ulkolämpötila 21 °C ja saippuaveden tiheys 1,0 × 10³ kg/m³. Ilma on 79 % N₂ ja 21 % O₂. Kupla leijuu. Arvioi kalvon paksuus normaalipaineessa.",
+      "en": "A soap bubble connects optics with thermal physics. First explain interference between reflections from the two film surfaces and the colour change as the film thins. Then discuss film stability and estimate a floating bubble’s thickness using buoyancy. The estimate assumes the stated air composition, normal atmospheric pressure, approximately equal inner and outer pressures, and a film much thinner than the radius. Explain the colours in light reflected from a soap bubble. Why do colours fade and almost disappear before the bubble bursts? Why does the bubble burst, and why does a larger bubble made from the same amount of liquid generally burst sooner? A bubble of radius 5.0 cm floats with inside temperature 26 °C and outside temperature 21 °C. Film density is 1.0 × 10³ kg/m³ and air is 79% N₂, 21% O₂. Estimate film thickness at normal atmospheric pressure."
+    },
+    "parts": [
+      {
+        "label": "10.1",
+        "points": 5,
+        "prompt": {
+          "fi": "Selitä saippuakuplasta heijastuneen valon eri värit.",
+          "en": "Explain the colours in light reflected from a soap bubble."
+        },
+        "answer": {
+          "fi": "Valoa heijastuu kalvon ulko- ja sisäpinnasta. Säteiden optinen matkaero ja toisessa heijastuksessa tapahtuva π:n vaihesiirto saavat ne interferoimaan. Eri paksuudet ja katselukulmat vahvistavat eri aallonpituuksia. Lähellä kohtisuoraa tulokulmaa vahvistuksen ehto on 2nd = (m + ½)λ₀, kun vain toisessa heijastuksessa on vaihekääntö.",
+          "en": "Light reflects from the outer and inner film surfaces. Optical path difference and a π phase reversal at one reflection produce interference. Different thicknesses and viewing angles favour different wavelengths. Near normal incidence, constructive reflected interference is 2nd = (m + ½)λ₀ when exactly one reflection reverses phase."
+        },
+        "tex": [
+          "2nd=(m+\\tfrac12)\\lambda_0"
+        ],
+        "concepts": [
+          "interference",
+          "refraction"
+        ]
+      },
+      {
+        "label": "10.2",
+        "points": 3,
+        "prompt": {
+          "fi": "Miksi värit haalistuvat ja lähes häviävät juuri ennen kuplan puhkeamista?",
+          "en": "Why do colours fade and almost disappear before the bubble bursts?"
+        },
+        "answer": {
+          "fi": "Nesteen poistuessa ja haihtuessa kalvo ohenee. Kun kalvo on hyvin ohut verrattuna näkyvän valon aallonpituuksiin, pintojen heijastukset ovat lähes vastakkaisvaiheisia kaikilla näkyvillä aallonpituuksilla ja kumoavat toisiaan. Värikäs vahvistus katoaa; interferenssi ei itsessään lakkaa.",
+          "en": "Drainage and evaporation thin the film. When it becomes very thin compared with visible wavelengths, the two reflected contributions are nearly out of phase across the visible range and largely cancel. Coloured enhancement disappears; interference itself does not cease."
+        },
+        "tex": [],
+        "concepts": [
+          "interference",
+          "phase-changes"
+        ]
+      },
+      {
+        "label": "10.3",
+        "points": 4,
+        "prompt": {
+          "fi": "Miksi kupla puhkeaa ja miksi samasta nestemäärästä tehty suurempi kupla puhkeaa tyypillisesti nopeammin?",
+          "en": "Why does the bubble burst, and why does a larger bubble made from the same amount of liquid generally burst sooner?"
+        },
+        "answer": {
+          "fi": "Haihtuminen ja nesteen valuminen ohentavat kalvoa, kunnes paikallinen kohta ei enää säily vakaana ja pintajännitys vetää nesteen pois reiän ympäriltä. Samalla nestemäärällä suurempi pinta-ala tarkoittaa alun perin ohuempaa kalvoa. Suurempi pinta-ala myös lisää haihtumista, joten rikkoutuminen alkaa herkemmin.",
+          "en": "Evaporation and drainage thin the film until a local region becomes unstable, after which surface tension pulls liquid away from the hole. The same liquid volume spread over a larger area begins as a thinner film. Greater area also increases evaporation, so rupture typically occurs sooner."
+        },
+        "tex": [],
+        "concepts": [
+          "phase-changes"
+        ]
+      },
+      {
+        "label": "10.4",
+        "points": 8,
+        "prompt": {
+          "fi": "Kuplan säde on 5,0 cm, sisälämpötila 26 °C, ulkolämpötila 21 °C ja saippuaveden tiheys 1,0 × 10³ kg/m³. Ilma on 79 % N₂ ja 21 % O₂. Kupla leijuu. Arvioi kalvon paksuus normaalipaineessa.",
+          "en": "A bubble of radius 5.0 cm floats with inside temperature 26 °C and outside temperature 21 °C. Film density is 1.0 × 10³ kg/m³ and air is 79% N₂, 21% O₂. Estimate film thickness at normal atmospheric pressure."
+        },
+        "answer": {
+          "fi": "Ilman moolimassa on 0,79 × 2M_N + 0,21 × 2M_O ≈ 28,86 g/mol. Ideaalikaasumalli antaa tiheydet noin 1,1955 ja 1,1755 kg/m³ ulko- ja sisäilmalle. Ohuen kalvon mallissa noste tasapainottaa sisäilman ja kalvon painon: (ρ_u − ρ_s)(4πr³/3) = ρ_v(4πr²d). Siis d = (ρ_u − ρ_s)r/(3ρ_v) ≈ 3,3 × 10⁻⁷ m eli 330 nm.",
+          "en": "The air molar mass is 0.79 × 2M_N + 0.21 × 2M_O ≈ 28.86 g/mol. Ideal-gas densities are about 1.1955 and 1.1755 kg/m³ outside and inside. For a thin film, buoyancy balances the inner-air and film weights: (ρ_out − ρ_in)(4πr³/3) = ρ_film(4πr²d). Thus d = (ρ_out − ρ_in)r/(3ρ_film) ≈ 3.3 × 10⁻⁷ m, or 330 nm."
+        },
+        "tex": [
+          "\\rho=pM/(RT)",
+          "d=\\frac{(\\rho_{\\mathrm{out}}-\\rho_{\\mathrm{in}})r}{3\\rho_{\\mathrm{film}}}\\approx330\\,\\mathrm{nm}"
+        ],
+        "concepts": [
+          "gases",
+          "density",
+          "pressure",
+          "newton"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Käsittele ensin aaltojen vaihe-ero. Paksuuslaskussa ratkaise ilman tiheydet ja tasapainota noste sekä kaikki painot.",
+      "en": "First analyse optical phase difference. For thickness, obtain both air densities and balance buoyancy against all weights."
+    },
+    "formulas": [
+      "2nd=(m+\\tfrac12)\\lambda_0",
+      "\\rho=pM/(RT)",
+      "F_b=\\rho_{\\mathrm{out}}Vg"
+    ],
+    "pitfall": {
+      "fi": "Älä väitä interferenssin lakkaavan ohuessa kalvossa: värit katoavat lähes täydellisen vaimennuksen vuoksi. Muista typpi- ja happikaasun kaksiatomisuus.",
+      "en": "Do not say interference stops in a thin film: colours vanish because of near cancellation. Remember that nitrogen and oxygen gas molecules are diatomic."
+    },
+    "needsOriginal": false,
+    "mcq": []
+  },
+  {
+    "id": "2022-s-11",
+    "paper": "2022-s",
+    "number": 11,
+    "points": 20,
+    "title": {
+      "fi": "Juoman jäähdyttäminen",
+      "en": "Cooling a drink"
+    },
+    "primaryBook": 3,
+    "books": [
+      3
+    ],
+    "concepts": [
+      "heat-transfer",
+      "calorimetry",
+      "phase-changes",
+      "density"
+    ],
+    "skills": [
+      "data",
+      "explanation",
+      "calculation"
+    ],
+    "sourcePages": [
+      57,
+      58,
+      59,
+      60
+    ],
+    "prompt": {
+      "fi": "Artikkeli vertailee juomien jäähdytystä jääkaapissa, märän kääreen avulla ja jääkylvyssä sekä esittää höyrystymiseen perustuvan ajatuskokeen. Vertaa jokaisessa tapauksessa sitä, mistä energia poistuu, mikä siirtää lämpöä ja mikä ylläpitää siirtymisen edellytyksiä. Viimeisessä osassa höyryn pieni tiheys tekee tarvittavasta tilavuudesta yllättävän suuren, vaikka höyrystyvä nestemassa on pieni. Artikkelin juomat jäähtyvät jääkaapissa eri tahtiin metallitölkissä, lasipullossa ja muovipullossa. Selitä erot. Miksi märkä paperikääre tehostaa jäähdytystä artikkelin parvekekokeessa enemmän kuin jääkaappikokeessa? Miksi jääkylpy viilentää nopeasti ja miten lisätty suola voi nopeuttaa viilenemistä? Litra veden kaltaista olutta jäähdytetään 25 °C:sta 9 °C:een putkessa, jonka säde on 6 cm. Kantta nostamalla syntyvä tila täyttyy kylläisellä höyryllä. Kun ρ_h(9 °C) = 8,82 g/m³ ja r = 2,260 MJ/kg, arvioi putken kokonaiskorkeus.",
+      "en": "The article compares refrigerator cooling, wet wraps and ice baths, then proposes an evaporation-based thought experiment. For each case identify the energy source, heat-transfer mechanism and conditions sustaining that transfer. In the last part, low vapour density requires a surprisingly large volume even though only a small fraction of the liquid evaporates. The article’s drinks cool at different rates in a metal can, glass bottle and plastic bottle. Explain why. Why does a wet-paper wrap enhance cooling more on the balcony than in the refrigerator in the source experiment? Why does an ice bath cool drinks rapidly, and how can added salt make cooling faster? One litre of water-like beer cools from 25 °C to 9 °C in a tube of radius 6 cm. Raising a lid creates space for saturated vapour. With ρ_vapour(9 °C) = 8.82 g/m³ and latent heat 2.260 MJ/kg, estimate total tube height."
+    },
+    "parts": [
+      {
+        "label": "11.1",
+        "points": 4,
+        "prompt": {
+          "fi": "Artikkelin juomat jäähtyvät jääkaapissa eri tahtiin metallitölkissä, lasipullossa ja muovipullossa. Selitä erot.",
+          "en": "The article’s drinks cool at different rates in a metal can, glass bottle and plastic bottle. Explain why."
+        },
+        "answer": {
+          "fi": "Kuorimateriaalin lämmönjohtavuus ja paksuus vaikuttavat lämmön siirtymiseen; ohut metalli siirtää lämpöä tehokkaammin kuin tavallinen lasi- tai muoviseinä. Myös juoman massa, tavoitelämpötila ja pinta-alan suhde tilavuuteen vaikuttavat. Suurempi nestemäärä vaatii enemmän poistettavaa energiaa, ja pienempi pinta-ala/tilavuus-suhde yleensä hidastaa jäähtymistä.",
+          "en": "Wall conductivity and thickness affect heat transfer; a thin metal wall transfers heat more effectively than typical glass or plastic walls. Drink mass, target temperature and area-to-volume ratio also matter. More liquid requires more energy removal, and a smaller area-to-volume ratio generally slows cooling."
+        },
+        "tex": [],
+        "concepts": [
+          "heat-transfer",
+          "calorimetry"
+        ]
+      },
+      {
+        "label": "11.2",
+        "points": 4,
+        "prompt": {
+          "fi": "Miksi märkä paperikääre tehostaa jäähdytystä artikkelin parvekekokeessa enemmän kuin jääkaappikokeessa?",
+          "en": "Why does a wet-paper wrap enhance cooling more on the balcony than in the refrigerator in the source experiment?"
+        },
+        "answer": {
+          "fi": "Paperista haihtuva vesi sitoo höyrystymislämpöä ja alentaa kääreen lämpötilaa. Tuuli kuljettaa kostunutta ilmaa pois ja auttaa haihtumista; kostea, heikosti vaihtuva ilma vähentää sitä. Ilman huomattavaa haihtumista märkä kääre voi vain lisätä lämpövastusta, joten selitys riippuu kokeiden ilmankierrosta ja kosteudesta.",
+          "en": "Evaporation from the paper absorbs latent heat and cools the wrap. Airflow removes moist air and promotes evaporation, whereas humid stagnant air suppresses it. Without substantial evaporation, the wrap can merely add thermal resistance, so the comparison depends on the experiments’ ventilation and humidity."
+        },
+        "tex": [],
+        "concepts": [
+          "phase-changes",
+          "heat-transfer"
+        ]
+      },
+      {
+        "label": "11.3",
+        "points": 4,
+        "prompt": {
+          "fi": "Miksi jääkylpy viilentää nopeasti ja miten lisätty suola voi nopeuttaa viilenemistä?",
+          "en": "Why does an ice bath cool drinks rapidly, and how can added salt make cooling faster?"
+        },
+        "answer": {
+          "fi": "Juoman ja kylmän veden suuri lämpötilaero sekä veden tehokas lämmönsiirto antavat nopean jäähtymisen. Sulava jää vastaanottaa lämpöä. Suola laskee veden jäätymispistettä, jolloin jää-vesiseos voi pysyä nestemäisenä ja tasapainottua alle 0 °C:een. Kylmempi kylpy kasvattaa lämpötilaeroa ja jäähdytystehoa.",
+          "en": "A large temperature difference and effective heat transfer through water cool the drink rapidly. Melting ice absorbs heat. Salt lowers the freezing point, allowing an ice–water mixture to equilibrate below 0 °C while remaining partly liquid. The colder bath increases the temperature difference and heat-transfer rate."
+        },
+        "tex": [],
+        "concepts": [
+          "phase-changes",
+          "heat-transfer"
+        ]
+      },
+      {
+        "label": "11.4",
+        "points": 8,
+        "prompt": {
+          "fi": "Litra veden kaltaista olutta jäähdytetään 25 °C:sta 9 °C:een putkessa, jonka säde on 6 cm. Kantta nostamalla syntyvä tila täyttyy kylläisellä höyryllä. Kun ρ_h(9 °C) = 8,82 g/m³ ja r = 2,260 MJ/kg, arvioi putken kokonaiskorkeus.",
+          "en": "One litre of water-like beer cools from 25 °C to 9 °C in a tube of radius 6 cm. Raising a lid creates space for saturated vapour. With ρ_vapour(9 °C) = 8.82 g/m³ and latent heat 2.260 MJ/kg, estimate total tube height."
+        },
+        "answer": {
+          "fi": "Nesteestä poistettava lämpö on Q = 1,0 kg × 4190 J/(kg K) × 16 K = 67 040 J. Höyrystettävä massa on Q/r ≈ 0,0297 kg. Kylläinen höyry tarvitsee tilavuuden V_h = m_h/ρ_h ≈ 3,36 m³. Höyrypatsaan korkeus on V_h/(πR²) ≈ 297 m; lisää nesteen noin 0,088 m:n alkukorkeus. Kokonaiskorkeus on noin 300 m.",
+          "en": "Required cooling energy is Q = 1.0 kg × 4190 J/(kg K) × 16 K = 67 040 J. The evaporated mass is Q/r ≈ 0.0297 kg. Saturated vapour occupies V_v = m_v/ρ_v ≈ 3.36 m³. Vapour-column height is V_v/(πR²) ≈ 297 m; add the initial liquid height of about 0.088 m. Total tube height is approximately 300 m."
+        },
+        "tex": [
+          "cm\\Delta T=L_v\\rho_v\\pi R^2\\Delta h",
+          "h=\\frac{V_{\\mathrm{liquid}}}{\\pi R^2}+\\frac{cm\\Delta T}{L_v\\rho_v\\pi R^2}\\approx300\\,\\mathrm m"
+        ],
+        "concepts": [
+          "calorimetry",
+          "phase-changes",
+          "density"
+        ]
+      }
+    ],
+    "solution": {
+      "fi": "Perustele laadulliset erot lämmönsiirron, haihtumisen ja faasitasapainon avulla. Määrällisessä osassa yhdistä jäähtymisenergia höyrymäärään ja putken geometriaan.",
+      "en": "Explain qualitative differences using heat transfer, evaporation and phase equilibrium. Quantitatively connect cooling energy to vapour mass and tube geometry."
+    },
+    "formulas": [
+      "Q=cm\\Delta T",
+      "Q=L_vm_v",
+      "m_v=\\rho_vV_v"
+    ],
+    "pitfall": {
+      "fi": "Pelkkä märkyys ei takaa haihtumisjäähdytystä. Putkitehtävässä käytä höyryn, älä nesteen, tiheyttä kaasutilavuuden laskuun.",
+      "en": "Wetness alone does not guarantee evaporative cooling. In the tube calculation use vapour density, not liquid density, to obtain gas volume."
+    },
+    "needsOriginal": true,
+    "mcq": []
+  }
+]

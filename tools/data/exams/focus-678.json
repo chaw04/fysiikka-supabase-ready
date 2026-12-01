@@ -1,0 +1,946 @@
+[
+  {
+    "id": "focus-circuit-nodes",
+    "book": 6,
+    "concepts": [
+      "circuits",
+      "electric-power"
+    ],
+    "lessonIds": [
+      "fy6-kirchhoff",
+      "fy6-networks",
+      "fy6-sources"
+    ],
+    "title": {
+      "fi": "Tunnista solmut ennen kytkentäkaavaa",
+      "en": "Identify nodes before choosing a circuit rule"
+    },
+    "lead": {
+      "fi": "Sarja- ja rinnankytkentä määräytyvät johtavista yhteyksistä, eivät piirroksen ulkonäöstä.",
+      "en": "Series and parallel relationships follow conducting connections, not the drawing’s appearance."
+    },
+    "body": {
+      "fi": "Merkitse ensin kaikki ihanteellisella johtimella yhdistetyt pisteet samaksi solmuksi. Kaksi vastusta on rinnan, jos niiden molemmat päät liittyvät samoihin kahteen solmuun. Sarjassa kulkee sama virta vain silloin, kun komponenttien välissä ei ole haarautuvaa reittiä. Piirroksen johtimia saa taivuttaa muuttamatta sähköisiä yhteyksiä. Näin monimutkaiselta näyttävä silta tai mutkitteleva johdin voidaan piirtää selkeämmäksi ennen laskemista.\n\nKirchhoffin virtalaki perustuu varauksen säilymiseen solmussa. Jännitelaki yhdistää potentiaalin muutokset suljetulla kierroksella. Ideaalisen pariston napojen välissä oleva vastus säilyttää pariston jännitteen, vaikka rinnalle lisätään uusi haara. Todellisessa paristossa kokonaisvirran kasvu voi pienentää napajännitettä sisäisen resistanssin vuoksi. Siksi oikeaan tulokseen tarvitaan sekä kytkennän topologia että perusteltu lähdemalli.\n\nEsitä vastauksessa käyttämäsi solmut ja virtasuunnat. Negatiivinen laskettu virta kertoo, että todellinen suunta on valitsemaasi vastakkainen; se ei yksin tarkoita virhettä. Vertaa lopuksi jokaisen komponentin tehoa ja jännitettä alkuperäiseen kysymykseen. Jos tehtävän sanamuoto mahdollistaa useamman tulkinnan, nimeä tulkintasi ja kerro, mikä komponentti pysyy lähteen napojen välissä. Tarkista myös, ovatko kaikki lampun kirkkauden vertailussa käytetyt vastukset todella samoissa toimintapisteissä.",
+      "en": "First mark every point joined by ideal wire as the same node. Two resistors are parallel when both ends connect to the same two nodes. Series components carry the same current only when there is no branching path between them. Bending a wire in a drawing does not alter the electrical connection. A complicated bridge or winding wire can therefore be redrawn clearly before calculation.\n\nKirchhoff’s current law follows charge conservation at a node. The voltage law combines potential changes around a closed loop. A resistor remaining directly across an ideal battery keeps the battery voltage when another branch is added. For a real battery, greater total current can reduce terminal voltage because of internal resistance. Both topology and a justified source model are therefore necessary.\n\nShow your nodes and chosen current directions. A negative calculated current means the physical direction opposes your choice; it is not automatically an error. Compare each component’s power and voltage with what the task actually asks. Where wording allows several interpretations, state yours and identify which component remains across the source."
+    },
+    "steps": [
+      {
+        "fi": "Merkitse solmut ja piirrä kytkentä tarvittaessa uudelleen.",
+        "en": "Label nodes and redraw the circuit if useful."
+      },
+      {
+        "fi": "Kirjoita virta- ja jännitetaseet ennen sijoittamista.",
+        "en": "Write current and voltage balances before substitution."
+      },
+      {
+        "fi": "Tarkista lähdemalli ja vertaa komponenttien tehoja.",
+        "en": "Check the source model and compare component powers."
+      }
+    ],
+    "pitfall": {
+      "fi": "Älä päättele sarjakytkentää siitä, että vastukset on piirretty lähekkäin.",
+      "en": "Resistors drawn next to each other are not necessarily in series."
+    },
+    "equations": [
+      "\\sum I_{\\text{Tulo}}=\\sum I_{\\text{Lähtö}}",
+      "U_{AB}=V_A-V_B",
+      "P=UI=RI^2=\\frac{U^2}{R}"
+    ],
+    "figure": "circuits",
+    "equationSource": {
+      "document": "fy6 kooste.pdf",
+      "pages": "22–23, 26, 32, 38, 43–45, 48"
+    },
+    "equationNote": {
+      "fi": "Kirjaa samaan silmukkaan kuuluvat potentiaalin nousut ja laskut. Tehon kaksi viimeistä lauseketta koskevat resistiivistä komponenttia.",
+      "en": "Trace potential rises and drops around the same loop. The last two power expressions apply to a resistive component."
+    }
+  },
+  {
+    "id": "focus-meter-loading",
+    "book": 6,
+    "concepts": [
+      "electrical-measurement",
+      "circuits",
+      "electric-power"
+    ],
+    "lessonIds": [
+      "fy6-current",
+      "fy6-resistance",
+      "fy6-resistivity"
+    ],
+    "title": {
+      "fi": "Mittari muuttaa joskus mitattavaa piiriä",
+      "en": "A meter can change the circuit it measures"
+    },
+    "lead": {
+      "fi": "Virta- ja jännitemittarin sisäiset resistanssit kuuluvat malliin, jos niiden vaikutusta ei voi sivuuttaa.",
+      "en": "Include meter resistances when their loading cannot be neglected."
+    },
+    "body": {
+      "fi": "Virtamittari kytketään sarjaan sen haaran kanssa, jonka virtaa mitataan. Ihanteellisen virtamittarin resistanssi on nolla, mutta todellinen mittari aiheuttaa pienen jännitehäviön. Jännitemittari kytketään tutkittavan komponentin rinnalle. Ihanteellinen jännitemittari ei ota virtaa; todellinen mittari muodostaa uuden rinnanhaaran. Kytkentäpaikka ratkaisee, näkyykö lukemassa yhden haaran virta vai koko lähteen antama virta.\n\nMittausalueen laajennuksessa virtamittarin ohitusvastus johtaa osan kokonaisvirrasta mittarin ohi. Jännitemittarin sarjavastus puolestaan jakaa kokonaisjännitteen mittarin kanssa. Ratkaise nämä yhteydet samoilla Kirchhoffin laeilla kuin muutkin piirit. Alkuperäinen mittariasteikko kuvaa mittarihaaran virtaa. Uudelle alueelle valmiiksi kalibroitu asteikko näyttää kokonaisvirran. Jos ohitusvastuksen virta on yhdeksänkertainen mittarihaaran virtaan verrattuna, kokonaisvirta on kymmenkertainen alkuperäiseen mittarilukemaan verrattuna.\n\nAnturin tai hehkulampun resistanssi voi muuttua lämpötilan mukana. Tällöin yhden toimintapisteen suhde U/I ei kuvaa koko käyrää vakioresistanssina. Lue molemmat arvot samasta mittauspisteestä ja laske teho niiden tulona. Selvitä myös kuvaajan akselijärjestys: I–U-kuvaajan kulmakerroin ei ole resistanssi. Mallin arvioinnissa vertaa mittarin sisäistä resistanssia tutkittavan komponentin resistanssiin sekä arvioi, kuinka paljon mittarin lisääminen muuttaa alkuperäistä piiriä.",
+      "en": "An ammeter is inserted in series with the branch whose current is required. Its ideal resistance is zero, but a real meter creates a small voltage drop. A voltmeter is connected across the component. An ideal voltmeter takes no current; a real meter introduces an additional parallel branch. Placement determines whether its reading refers to one branch or to the source’s total current.\n\nTo extend an ammeter range, a shunt carries part of the total current around the meter. A series resistor extends a voltage range by sharing the total voltage. Derive these relationships with Kirchhoff’s laws rather than treating range conversion as a separate rule. The original meter scale refers to its own branch current. A scale already calibrated for the extended range shows total current. For example, if the shunt carries nine times the meter-branch current, total current is ten times the reading on the original scale.\n\nA sensor or filament lamp can change resistance as it warms. The ratio U/I at one operating point then does not describe the whole curve as a fixed resistance. Read both quantities at the same point and calculate power from their product. Check axis order: the slope of an I-versus-U graph is not resistance."
+    },
+    "steps": [
+      {
+        "fi": "Piirrä mittarin sisäinen resistanssi ja tunnista sen haara.",
+        "en": "Draw meter resistance and identify its branch."
+      },
+      {
+        "fi": "Ratkaise mittarin ja ohitus- tai sarjavastuksen yhteiset suureet.",
+        "en": "Find the quantities shared with the shunt or series resistor."
+      },
+      {
+        "fi": "Lue toimintapiste ja arvioi mittauksen kuormittava vaikutus.",
+        "en": "Read the operating point and assess loading."
+      }
+    ],
+    "pitfall": {
+      "fi": "Älä kytke pienen resistanssin virtamittaria suoraan jännitelähteen napojen väliin.",
+      "en": "Do not connect a low-resistance ammeter directly across a voltage source."
+    },
+    "equations": [
+      "I_1=I_2+I_3",
+      "U=RI",
+      "R=\\frac{U}{I}"
+    ],
+    "equationSource": {
+      "document": "fy6 kooste.pdf",
+      "pages": "20, 22, 25, 28–30, 43–45"
+    },
+    "equationNote": {
+      "fi": "Valitse I₁ kokonaisvirraksi, I₂ mittarihaaran ja I₃ ohitusvastuksen virraksi. Molemmilla rinnakkaisilla haaroilla on sama jännite.",
+      "en": "Let I₁ denote total current, I₂ the meter-branch current and I₃ the shunt current. Both parallel branches have the same voltage."
+    }
+  },
+  {
+    "id": "focus-capacitor-energy",
+    "book": 6,
+    "concepts": [
+      "capacitors",
+      "circuits",
+      "electric-power",
+      "data-analysis"
+    ],
+    "lessonIds": [
+      "fy6-capacitance",
+      "fy6-discharge"
+    ],
+    "title": {
+      "fi": "Kondensaattorin energia riippuu reunaehdosta",
+      "en": "Capacitor energy depends on the constraint"
+    },
+    "lead": {
+      "fi": "Sama geometrian muutos antaa eri tuloksen, jos varaus tai jännite pysyy vakiona.",
+      "en": "The same geometry change has different consequences at fixed charge and fixed voltage."
+    },
+    "body": {
+      "fi": "Kondensaattorin kapasitanssi yhdistää varauksen ja jännitteen. Lineaarisen kondensaattorin energia voidaan kirjoittaa kolmella yhtäpitävällä tavalla, mutta laskussa käytettävä muoto valitaan tunnetun reunaehdon mukaan. Irrotetussa ihanteellisessa kondensaattorissa varaus säilyy. Ideaaliseen jännitelähteeseen kytketyssä kondensaattorissa jännite pysyy vakiona, ja lähde voi siirtää varausta levyille tai pois niiltä.\n\nKun levyjen etäisyyttä muutetaan, kapasitanssi muuttuu. Tällöin pelkkä kondensaattorin energian muutos ei välttämättä ole koko systeemin energian muutos: lähde ja mekaaninen työ voivat osallistua taseeseen. Puoleen pienenevä jännite merkitsee samalla kapasitanssilla energian pienentymistä neljäsosaan. Varaus ja energia eivät siis ole toisiinsa aina suoraan verrannollisia.\n\nVirtakäyrän suunnattu pinta-ala antaa varauksen muutoksen. Käytä ajan ja virran yhteensopivia yksiköitä, myös silloin, kun aineisto ilmoitetaan milliampeeritunteina. Yksinkertaisessa RC-purkauksessa jännite pienenee eksponentiaalisesti. Aikavakio ei ole täydellisen tyhjenemisen kesto eikä yksi puoliintumisaika. Ilmoita, mitä alkuarvon osuutta tarkastelet, ja tarkista, pysyvätkö resistanssi ja kapasitanssi mittauksen aikana vakioina. Rajatilanteiden tarkastelu auttaa huomaamaan väärän reunaehdon ennen numeerista laskua.",
+      "en": "Capacitance connects stored charge and voltage. A linear capacitor’s energy has three equivalent forms, but choose the one matching the known constraint. Charge stays constant on a disconnected ideal capacitor. A capacitor connected to an ideal voltage source instead has constant voltage, while the source can move charge onto or off its plates.\n\nChanging plate separation changes capacitance. The capacitor’s energy change alone is then not necessarily the whole system’s energy change: the source and mechanical work can contribute. Halving voltage at fixed capacitance reduces stored energy to one quarter. Charge and energy are therefore not generally directly proportional.\n\nThe signed area under a current-time curve gives charge change. Keep current and time units compatible, including datasets expressed in milliampere-hours. In a simple RC discharge, voltage falls exponentially. The time constant is neither a finite emptying time nor one half-life. State which fraction of the initial value is being considered and check that resistance and capacitance remain constant during the measurement."
+    },
+    "steps": [
+      {
+        "fi": "Päättele, säilyykö Q vai U ja onko lähde kytkettynä.",
+        "en": "Determine whether Q or U is fixed and whether the source remains connected."
+      },
+      {
+        "fi": "Muodosta tarvittaessa koko systeemin energiatase.",
+        "en": "Write the whole-system energy balance when needed."
+      },
+      {
+        "fi": "Tarkista integraalin yksiköt ja eksponentin dimensiottomuus.",
+        "en": "Check integration units and a dimensionless exponent."
+      }
+    ],
+    "pitfall": {
+      "fi": "Ampeeritunti on varausta; se ei yksin ole energian määrä.",
+      "en": "An ampere-hour measures charge; it is not by itself an amount of energy."
+    },
+    "equations": [
+      "Q=CU",
+      "E_c=\\frac12 QU=\\frac12 CU^2=\\frac{Q^2}{2C}",
+      "U(t)=U_0e^{-kt},\\qquad k=\\frac{1}{RC}"
+    ],
+    "equationSource": {
+      "document": "fy6 kooste.pdf",
+      "pages": "19, 53–55, 57–58"
+    },
+    "equationNote": {
+      "fi": "R on purkausreitin resistanssi. Ajassa RC jännite pienenee osuuteen 1/e eli noin 37 prosenttiin alkuarvostaan.",
+      "en": "R is the discharge-path resistance. After a time RC, the voltage has fallen to 1/e, about 37% of its initial value."
+    }
+  },
+  {
+    "id": "focus-electric-field-force",
+    "book": 6,
+    "concepts": [
+      "electrostatics",
+      "newton",
+      "charged-particles"
+    ],
+    "lessonIds": [
+      "fy6-charge",
+      "fy6-field",
+      "fy6-potential",
+      "fy6-materials"
+    ],
+    "title": {
+      "fi": "Kentän suunta ja varauksen merkki erotetaan",
+      "en": "Separate field direction from charge sign"
+    },
+    "lead": {
+      "fi": "Voima ratkaisee tasapainon; potentiaaliero yhdistää sähkökentän energiamenetelmään.",
+      "en": "Force determines equilibrium; potential difference connects the field with energy reasoning."
+    },
+    "body": {
+      "fi": "Sähkökentän suunta määritellään positiiviseen testivaraukseen kohdistuvan voiman avulla. Negatiiviseen hiukkaseen kohdistuva sähköinen voima osoittaa kenttää vastaan. Kenttä ei vaihda suuntaa siksi, että tutkimuskohteeksi vaihdetaan erimerkkinen varaus. Kenttäviivat kuvaavat kenttää, eivät yleisesti hiukkasen rataa. Homogeenisessa kentässä sivusuunnassa liikkuva hiukkanen voi kulkea paraabelirataa.\n\nPölyhiukkasen tai öljypisaran tasapainossa sähköinen voima voi kumota painon. Piirrä voimat ja päättele tarvittava suunta ennen varauksen etumerkin ratkaisemista. Noste voidaan huomioida, jos väliaineen ja pisaran tiheyksien ero ei oikeuta sen sivuuttamista. Coulombin voimassa käytä varausten välistä etäisyyttä ja tarkista kappaleiden geometria; langan pituus ei automaattisesti ole varausten välimatka.\n\nPotentiaalienergian muutos on varaus kertaa potentiaalin muutos. Kentän työ on tämän muutoksen vastaluku. Potentiaali, potentiaalienergia ja jännite ovat eri suureita, vaikka ne liittyvät läheisesti toisiinsa. Anna elektronivoltista jouleen muuntaessasi myös oikea fysikaalinen merkitys. Yksinkertainen E = U/d vaatii homogeenisen kentän ja sen suuntaan mitatun levyvälin; se ei ole jokaisen sähkökentän yleiskaava.",
+      "en": "Electric-field direction is defined by the force on a positive test charge. A negative particle feels electric force opposite to the field. The field does not reverse simply because the test particle’s sign changes. Field lines describe the field, not generally the particle’s trajectory. A particle entering a uniform field sideways can follow a parabola.\n\nFor a dust particle or oil drop in equilibrium, electric force can balance weight. Draw the forces and determine the required direction before finding charge sign. Include buoyancy unless the fluid and drop densities justify neglecting it. In Coulomb’s law use the separation between charges and inspect the geometry; string length is not automatically charge separation.\n\nElectrical potential-energy change equals charge times potential change. Work by the field is the negative of that change. Potential, potential energy and voltage are distinct quantities. When converting electron-volts to joules, retain their physical meanings. The simple E = U/d relation requires a uniform field and separation measured along it; it is not a universal formula for every electric field."
+    },
+    "steps": [
+      {
+        "fi": "Piirrä kenttä ja kaikki hiukkaseen kohdistuvat voimat.",
+        "en": "Draw the field and every force acting on the particle."
+      },
+      {
+        "fi": "Ratkaise varauksen merkki suunnista ja suuruus tasapainosta.",
+        "en": "Find charge sign from directions and magnitude from equilibrium."
+      },
+      {
+        "fi": "Käytä energiataseessa potentiaalieron oikeaa etumerkkiä.",
+        "en": "Use the correct potential-difference sign in the energy balance."
+      }
+    ],
+    "pitfall": {
+      "fi": "Negatiivisen varauksen voima ei osoita positiivisen testivarauksen määrittelemään kentän suuntaan.",
+      "en": "A negative charge does not feel force along the field direction defined for a positive test charge."
+    },
+    "equations": [
+      "\\overline F_{\\mathrm{s}}=q\\overline E",
+      "U_{AB}=V_A-V_B",
+      "W=qU_{AB}=E_{\\mathrm{p,A}}-E_{\\mathrm{p,B}}",
+      "E=\\frac{U}{d}"
+    ],
+    "equationSource": {
+      "document": "fy6 kooste.pdf",
+      "pages": "6, 9–12"
+    },
+    "equationNote": {
+      "fi": "W on sähkökentän tekemä työ siirryttäessä pisteestä A pisteeseen B. Viimeisessä kaavassa E ja U ovat suuruuksia ja d on yhdensuuntaisten levyjen kohtisuora välimatka tasaisen kentän alueella.",
+      "en": "W is the work done by the electric field from A to B. In the last expression E and U are magnitudes, and d is the perpendicular plate spacing in the uniform region."
+    }
+  },
+  {
+    "id": "focus-diode-threshold",
+    "book": 6,
+    "concepts": [
+      "semiconductors",
+      "circuits",
+      "electrical-measurement",
+      "photons"
+    ],
+    "lessonIds": [
+      "fy6-diode"
+    ],
+    "title": {
+      "fi": "Diodin toimintapiste ei ole vakioresistanssi",
+      "en": "A diode operating point is not a fixed resistance"
+    },
+    "lead": {
+      "fi": "Lue käyrää, ratkaise virtapiiri ja nimeä LEDin energiayhteyden approksimaatio.",
+      "en": "Read the curve, solve the circuit and state the approximation behind the LED energy relation."
+    },
+    "body": {
+      "fi": "Diodin virta riippuu voimakkaasti jännitteestä, napaisuudesta ja lämpötilasta. Sen I–U-käyrä ei yleensä ole suora, joten yhdestä pisteestä laskettu U/I ei ole koko toiminnan vakioresistanssi. Sarjavastus rajoittaa virtaa. Toimintapisteen on toteutettava sekä lähteen jännitetase että diodin mitattu ominaiskäyrä. Virta- ja jännitemittarit kytketään tutkittavan suureen mukaisesti.\n\nLEDissä sähköinen energia voi muuttua valoksi ja lämmöksi. LEDin mitatusta kynnysjännitteestä voi arvioida fotonin energiaa FY8:n mallilla. Kynnysjännitteen määrittely riippuu valitusta mittaus- tai sovitusmenetelmästä. Sen epävarmuus vaikuttaa esimerkiksi Planckin vakion arvioon. Erivärisille diodeille ei pidä käyttää samaa yleispätevää kynnysjännitettä.\n\nAurinkokennossa puolestaan fotonin energia ja fotonien määrä vaikuttavat eri tavoin vasteeseen. Pienen energian fotoni ei välttämättä synnytä varauksenkuljettajia, ja suuren energian ylimäärä voi muuttua lämmöksi. Kaikki saapuva säteily ei muutu sähköenergiaksi: heijastuminen, läpäisy, lämpeneminen ja rekombinaatio ovat eri mekanismeja. Esitä kokeessa mittausalue, valittu toimintapiste sekä menetelmän rajoitukset. Piirrä vain havainnot osoittava käyrä ja perustele mahdollinen lineaarinen sovitus erikseen.",
+      "en": "Diode current depends strongly on voltage, polarity and temperature. Its I–U curve is generally not straight, so U/I at one point is not a fixed resistance for its whole operation. A series resistor limits current. The operating point must satisfy both the source’s voltage balance and the diode’s measured characteristic. Connect current and voltage meters according to the quantity being measured.\n\nIn an LED, electrical input becomes light and heat. An LED’s measured threshold voltage gives an approximate photon energy in the linked FY8 model. The threshold definition depends on the measurement or fitting method. Its uncertainty affects quantities such as an estimate of Planck’s constant. Different-colour LEDs do not share one universal threshold.\n\nFor a solar cell, photon energy and photon number affect response differently. A low-energy photon may fail to generate carriers, while excess energy from a higher-energy photon may become heat. Incident radiation is not all converted to electricity: reflection, transmission, thermalisation and recombination are different mechanisms. State the measurement range, operating point and limits of the chosen model."
+    },
+    "steps": [
+      {
+        "fi": "Tarkista napaisuus ja mittareiden kytkentä.",
+        "en": "Check polarity and meter placement."
+      },
+      {
+        "fi": "Etsi käyrän ja virtapiirin ehtojen yhteinen toimintapiste.",
+        "en": "Find the operating point satisfying the curve and circuit constraints."
+      },
+      {
+        "fi": "Perustele kynnysjännitteen määrittely ja arvioi sen epävarmuus.",
+        "en": "Justify the threshold definition and assess its uncertainty."
+      }
+    ],
+    "pitfall": {
+      "fi": "Suora sovitus mielivaltaiseen käyrän kohtaan ei yksin tee kynnysjännitteestä tarkkaa luonnonvakiota.",
+      "en": "A straight fit to an arbitrary part of the curve does not make the threshold a precise fundamental constant."
+    },
+    "equations": [
+      "U=RI"
+    ],
+    "equationSource": {
+      "document": "fy6 kooste.pdf",
+      "pages": "28, 32, 43, 63–65"
+    },
+    "equationNote": {
+      "fi": "Laske sarjavastuksen jännitehäviö vastuksen virrasta. Lähteen jännite jakautuu vastukselle ja diodille. Lue diodin virta ja jännite sen ominaiskäyrän samasta pisteestä. LEDin fotonienergian arvio yhdistää tehtävään FY8:n sisältöä.",
+      "en": "Use the resistor current to find its voltage drop. The source voltage is shared between the resistor and diode. Read diode voltage and current at the same point on its characteristic. Estimating LED photon energy connects this task with FY8."
+    }
+  },
+  {
+    "id": "focus-electric-power-protection",
+    "book": 6,
+    "concepts": [
+      "electric-power",
+      "circuits",
+      "electrical-measurement",
+      "alternating-current"
+    ],
+    "lessonIds": [
+      "fy6-power",
+      "fy6-batteries",
+      "fy6-safety"
+    ],
+    "title": {
+      "fi": "Energia, teho ja suojauslaitteen tehtävä",
+      "en": "Energy, power and the job of a protective device"
+    },
+    "lead": {
+      "fi": "Erottele kulutettu energia, hetkellinen teho ja vian laji ennen laskua tai laitevalintaa.",
+      "en": "Separate consumed energy, instantaneous power and fault type before calculating or choosing a device."
+    },
+    "body": {
+      "fi": "Sähköteho kuvaa energiansiirron nopeutta. Aineiston teho voi muuttua ajan mukana, jolloin energia saadaan käyrän pinta-alasta eikä yhden huippuarvon ja koko ajan tulona. Akun milliampeerituntimäärä kertoo varauksesta. Energia vaatii lisäksi jännitteen tai sen vaihtelun tuntemisen. Latauskäyrän kulmakertoimen yksikkö on luettava tarkasti: milliampeeritunti minuutissa voidaan muuntaa virraksi vasta aikayksiköt huomioiden.\n\nVastuksen lämpeneminen liittyy sen pätötehoon. Vaihtovirtapiirissä jännitteen ja virran tehollisarvojen tulo ei yleisesti ole keskimääräinen pätöteho, jos vaihe-ero on merkittävä. Energiankulutusmittaus voi olla perustellumpi kuin pelkkä virran ja jännitteen kertolasku. Laitteen nimellisteho ja kuormaan todella siirtyvä hyödyllinen teho ovat eri tietoja.\n\nJohdonsuojakatkaisija suojaa ylivirralta, kun taas vikavirtasuojan toiminta perustuu meno- ja paluuvirtojen erotukseen. Ylijännite ja vaihekatkos ovat jälleen erilaisia vikatilanteita. Lue laukaisukäyrästä myös aikaväli ja toleranssialue; logaritmisella akselilla yhtä pitkät välit eivät tarkoita samoja lukuarvojen erotuksia. Suojausraja on tehtävässä annettu ehto, ei lupa päätellä koko asennuksen turvallisuutta yhden luvun perusteella. Perustele aina, mihin ilmiöön valittu suojaus tarkastelussa kohdistuu.",
+      "en": "Electrical power is the rate of energy transfer. When measured power changes with time, energy is graph area rather than peak power multiplied by the entire duration. A battery rating in milliampere-hours describes charge. Energy additionally requires voltage or its variation. Read a charging-curve slope carefully: milliampere-hours per minute become current only after the time units are reconciled.\n\nResistive heating is associated with active power. In an ac circuit, rms voltage times rms current is not generally mean active power when phase difference matters. Measuring energy may be better justified than simply multiplying current and voltage. A device’s rated input power and useful power actually delivered to a load are different quantities.\n\nA circuit breaker protects against overcurrent, whereas a residual-current device responds to an imbalance between outgoing and returning current. Overvoltage and phase loss are different fault cases again. Read both time and tolerance bands from a trip curve; equal distances on a logarithmic axis do not represent equal numerical differences. A task’s comparison limit does not by itself establish an installation’s overall safety."
+    },
+    "steps": [
+      {
+        "fi": "Muunna varaus, aika ja jännite yhteensopiviin yksiköihin.",
+        "en": "Convert charge, time and voltage to compatible units."
+      },
+      {
+        "fi": "Laske energia mitatusta tehosta tai perustellusta mallista.",
+        "en": "Find energy from measured power or a justified model."
+      },
+      {
+        "fi": "Yhdistä suojauslaite nimenomaan tarkasteltavaan vikaan.",
+        "en": "Match the protective device to the specific fault."
+      }
+    ],
+    "pitfall": {
+      "fi": "Loisteho itsessään ei ole sama asia kuin oikosulku tai vikavirta.",
+      "en": "Reactive power itself is not a short circuit or leakage-current fault."
+    },
+    "equations": [
+      "I=\\frac{\\Delta Q}{\\Delta t}",
+      "P=UI",
+      "E=Pt=UIt",
+      "1\\,\\mathrm{kWh}=3.6\\,\\mathrm{MJ}"
+    ],
+    "equationSource": {
+      "document": "fy6 kooste.pdf",
+      "pages": "19, 38–40, 66–67"
+    },
+    "equationNote": {
+      "fi": "Käytä teholle tasavirtapiirin jännitettä ja virtaa. Tulomuoto E = Pt edellyttää vakiotehoa tai kyseisen aikavälin keskitehoa. Muuttuvalla teholla kokonaisenergia saadaan teho–aika-kuvaajan pinta-alasta. Vaihtovirran tehollisarvot ja vaihe-ero tulevat vastaan FY7:ssä.",
+      "en": "Use the DC voltage and current for the power relation. E = Pt uses constant power or the mean power over that interval. For varying power, use the area on the power–time graph. AC effective values and phase differences connect with FY7."
+    }
+  },
+  {
+    "id": "focus-flux-slope",
+    "book": 7,
+    "concepts": [
+      "induction",
+      "magnetic-fields",
+      "data-analysis"
+    ],
+    "lessonIds": [
+      "fy7-flux",
+      "fy7-rates",
+      "fy7-faraday",
+      "fy7-motional-emf"
+    ],
+    "title": {
+      "fi": "Induktiojännite kertoo vuon muutoksesta",
+      "en": "Induced emf measures changing flux"
+    },
+    "lead": {
+      "fi": "Magneettivuon suuri arvo ja suuri muutosnopeus ovat eri asioita.",
+      "en": "Large magnetic flux and a large rate of flux change are different things."
+    },
+    "body": {
+      "fi": "Magneettivuo yhdistää kentän, tarkasteltavan pinta-alan ja pinnan suunnan. Tasaisessa kentässä kulma mitataan kentän ja valitun pintanormaalin väliltä. Jos käytät pinnan tason ja kentän välistä kulmaa, trigonometrinen muoto muuttuu. Vuon etumerkki on sidottu valittuun normaaliin, joten pelkkä positiivinen pinta-alan suuruus ei vielä määrää vuon merkkiä.\n\nFaradayn lain mukaan lähdejännite riippuu vuon muutosnopeudesta. Vakio, suuri vuo ei synnytä tämän lain mukaista jännitettä. Vuokäyrän vaakasuoralla osalla jännite on nolla, ja suoralla nousevalla tai laskevalla osalla se on vakio valitun merkkisopimuksen mukaan. Sileän vuokäyrän maksimi voi siksi osua induktiojännitteen nollakohtaan. Tarkista kuvaajan akselien suureet ennen vaiheiden vertaamista.\n\nKierrosluvun käsittely vaatii tarkan suuremääritelmän. Yhden kierroksen vuo kerrotaan kierrosluvulla, mutta koko käämin vuokytkentä voi jo sisältää saman tekijän. Sitä ei kerrota uudelleen. Muutos voi syntyä kentän voimakkuudesta, pinta-alasta tai kääntymisestä; nimeä tehtävän tilanteessa todella muuttuva tekijä. Kun lasket virtaa jännitteestä, tarvitset lisäksi suljetun virtareitin ja perustellun kuormamallin. Mahdollinen käämin oma induktanssi voi tehdä jännitteen ja virran yhteydestä pelkkää Ohmin lakia monimutkaisemman.",
+      "en": "Magnetic flux combines field, surface area and surface orientation. In a uniform field, the standard angle is between the field and the chosen surface normal. Using the angle between the field and the surface plane changes the trigonometric form. Flux sign refers to the selected normal, so positive area magnitude alone does not determine that sign.\n\nFaraday’s law makes emf depend on the rate of flux change. Large constant flux produces no emf by this mechanism. A flat flux-time segment gives zero emf; a straight rising or falling segment gives constant emf under a consistent sign convention. A smooth flux maximum can therefore coincide with an emf zero. Check axis quantities before comparing phases.\n\nTurn count requires a precise definition. Single-turn flux must be multiplied by the number of turns, but total flux linkage may already include that factor. Do not multiply it again. Change may arise from field strength, area or orientation; identify what actually changes. Finding current additionally requires a closed path and a justified load model."
+    },
+    "steps": [
+      {
+        "fi": "Määritä pintanormaali ja vuon etumerkki.",
+        "en": "Define the surface normal and flux sign."
+      },
+      {
+        "fi": "Lue vuon muutosnopeus kuvaajan kulmakertoimesta.",
+        "en": "Read flux change rate from the graph slope."
+      },
+      {
+        "fi": "Tarkista, sisältyykö kierrosluku jo käytettyyn suureeseen.",
+        "en": "Check whether turn count is already included."
+      }
+    ],
+    "pitfall": {
+      "fi": "Vuon maksimi ei ole automaattisesti induktiojännitteen maksimi.",
+      "en": "Maximum flux is not automatically maximum induced emf."
+    },
+    "equations": [
+      "\\Phi=AB\\cos\\theta",
+      "\\Psi=N\\Phi",
+      "e=-\\frac{d\\Psi}{dt}=-N\\frac{d\\Phi}{dt}"
+    ],
+    "figure": "flux"
+  },
+  {
+    "id": "focus-lenz-energy",
+    "book": 7,
+    "concepts": [
+      "induction",
+      "magnetic-fields",
+      "mechanical-energy",
+      "circuits"
+    ],
+    "lessonIds": [
+      "fy7-lenz",
+      "fy7-eddy-currents",
+      "fy7-motional-emf"
+    ],
+    "title": {
+      "fi": "Lenzin laki ja jarrutusvoima samaan selitykseen",
+      "en": "Connect Lenz’s law with magnetic braking"
+    },
+    "lead": {
+      "fi": "Indusoitunut vaikutus vastustaa vuon muutosta, ei aina alkuperäistä kenttää.",
+      "en": "The induced effect opposes changing flux, not always the original field."
+    },
+    "body": {
+      "fi": "Päättele ensin ulkoisen magneettivuon suunta ja sen muutos. Jos ulkoinen vuo kasvaa, indusoituneen virran kenttä pyrkii vastustamaan kasvua. Jos ulkoinen vuo pienenee, kenttä pyrkii ylläpitämään sitä. Näin indusoitunut kenttä voi olla alkuperäiseen kenttään nähden joko saman- tai vastakkaissuuntainen. Vasta tämän jälkeen oikean käden säännöllä päätellään virran kiertosuunta.\n\nMagneetin ja suljetun johtimen suhteellinen liike voi synnyttää virtaa sekä liikkeeseen nähden jarruttavan voiman. Vakionopeuden ylläpito vaatii ulkoista työtä. Vastuksellisessa piirissä mekaanista energiaa siirtyy sisäenergiaksi. Lenzin lain suunnan voi tarkistaa energian säilymisestä: laite ei saa ilman energianlähdettä jatkuvasti kiihdyttää itseään ja samalla lämmittää vastusta. Käämin varastoitunut energia on huomioitava, jos transienttia ei voi sivuuttaa.\n\nAvoimen johtimen päihin voi syntyä jännite ilman jatkuvaa virtapiirivirtaa. Siksi avoimen sauvan ja vastukseen suljetun silmukan energiakuvaukset eivät ole samat. Pyörrevirta tarvitsee paikallisen suljetun reitin johtavassa aineessa, eikä sen synty edellytä ferromagneettista materiaalia. Rautasydämen laminointi katkaisee suuria virtareittejä ja vähentää häviöitä. Selitä tehtävässä erikseen muuttuva vuo, virta, voima ja energian päätyminen; pelkkä lain nimi ei kuvaa koko syy-seurausketjua.",
+      "en": "First determine the direction of external flux and how it changes. If that flux grows, the induced current’s field opposes its increase. If it decreases, the induced field tends to maintain it. The induced field may therefore be parallel or opposite to the original field. Only then use the right-hand rule to determine current orientation.\n\nRelative motion between a magnet and a closed conductor can generate current and magnetic drag. Maintaining constant speed requires external work. In a resistive circuit, mechanical energy becomes internal energy. Energy conservation provides a direction check: without an energy source, the apparatus cannot keep accelerating itself while also heating a resistor. Include stored magnetic energy when a transient cannot be neglected.\n\nAn open conductor can develop voltage without sustained circuit current, so its energy description differs from that of a closed resistive loop. Eddy currents require local closed paths in conducting material but do not require ferromagnetism. Laminating a core interrupts large current paths and reduces losses. Explain changing flux, current, force and energy destination separately rather than merely naming the law."
+    },
+    "steps": [
+      {
+        "fi": "Päättele alkuperäisen vuon muutos, ei vain kentän suunta.",
+        "en": "Determine external flux change, not just field direction."
+      },
+      {
+        "fi": "Johda indusoitunut kenttä ja virran kiertosuunta.",
+        "en": "Infer induced field and current orientation."
+      },
+      {
+        "fi": "Tarkista jarrutus ja energiavirta valitussa systeemissä.",
+        "en": "Check magnetic drag and energy flow in the chosen system."
+      }
+    ],
+    "pitfall": {
+      "fi": "Tasainen tasavirta ei ylläpidä induktiovaikutusta vain siksi, että käämin kenttä on suuri.",
+      "en": "Steady dc does not sustain induction merely because the coil field is strong."
+    },
+    "equations": [
+      "P_R=I^2R",
+      "P_{\\mathrm{mechanical}}=Fv",
+      "|e|=B\\ell v"
+    ]
+  },
+  {
+    "id": "focus-particle-path",
+    "book": 7,
+    "concepts": [
+      "charged-particles",
+      "magnetic-fields",
+      "electrostatics"
+    ],
+    "lessonIds": [
+      "fy7-magnetic-force",
+      "fy7-charged-motion",
+      "fy7-electric-motion",
+      "fy7-selectors"
+    ],
+    "title": {
+      "fi": "Kentänsuuntainen ja kohtisuora liike erotellaan",
+      "en": "Separate motion parallel and perpendicular to a field"
+    },
+    "lead": {
+      "fi": "Magneettinen voima kääntää nopeutta; sähkökenttä voi muuttaa hiukkasen liike-energiaa.",
+      "en": "Magnetic force turns velocity; an electric field can change kinetic energy."
+    },
+    "body": {
+      "fi": "Magneettinen voima on hiukkasen nopeutta vastaan kohtisuorassa. Se ei yksin tee työtä eikä muuta hiukkasen vauhtia. Homogeenisessa kentässä kohtisuora nopeuskomponentti tuottaa ympyräliikkeen ja kentänsuuntainen komponentti säilyy muuttumattomana, kun muut voimat puuttuvat. Näiden yhdistelmä on ruuvirata. Varauksen etumerkki määrää kaartumissuunnan, mutta säde kirjoitetaan varauksen itseisarvolla.\n\nJos samansuuntainen sähkökenttä kiihdyttää hiukkasta magneettikentän suunnassa, ruuviradan nousu voi muuttua ajan mukana. Silloin vakionousuinen havainnekuva ei vastaa koko liikettä. Säteen vertailu kahden hiukkasen välillä vaatii tiedon niiden nopeuksista tai energioista: suurempi massa ei yksin takaa suurempaa sädettä kaikissa tilanteissa. Ei-relativistisen mallin pätevyys pitää tarkistaa suurilla energioilla.\n\nNopeusvalitsimessa sähköinen ja magneettinen voima kumoavat toisensa valitulle nopeudelle. Erillinen analysoiva magneetti puolestaan taivuttaa hiukkasen rataa. Näiden alueiden kentät ovat eri suureita ja voivat olla erisuuruisia. Johda ensin valittu nopeus ja vasta sitten massan ja varauksen suhde säteestä. Kiihtytysjännitteessä energian merkki riippuu varauksen ja potentiaalieron merkeistä; hiukkasen saama liike-energia on positiivinen vain kiihdyttävässä tilanteessa. Piirrä jokaisessa kenttäalueessa oma voimakuvionsa.",
+      "en": "Magnetic force is perpendicular to particle velocity. Acting alone, it does no work and does not change speed. In a uniform field, the perpendicular velocity component produces circular motion while the parallel component remains unchanged when other forces are absent. Together they form a helix. Charge sign determines bending direction, while radius uses charge magnitude.\n\nIf a parallel electric field accelerates the particle along the magnetic field, the helix pitch can change with time. A constant-pitch sketch then fails to represent the entire motion. Comparing radii between particles requires their speeds or energies: larger mass alone does not guarantee larger radius in every situation. Check the nonrelativistic approximation at high energies.\n\nIn a velocity selector, electric and magnetic forces cancel for a selected speed. A separate analysing magnet bends the trajectory. These regions have distinct fields that need not be equal. Find the selected speed first, then use radius to determine mass-to-charge ratio. For acceleration through a potential difference, charge and voltage signs determine the energy transfer."
+    },
+    "steps": [
+      {
+        "fi": "Jaa nopeus kentänsuuntaiseen ja kohtisuoraan osaan.",
+        "en": "Resolve velocity into parallel and perpendicular components."
+      },
+      {
+        "fi": "Päättele voiman suunta varauksen etumerkin avulla.",
+        "en": "Use charge sign to determine force direction."
+      },
+      {
+        "fi": "Pidä valitsimen ja analysoijan kentät erillisinä.",
+        "en": "Keep selector and analyser fields distinct."
+      }
+    ],
+    "pitfall": {
+      "fi": "Yhtä suuret aallonpituudet tai säteet eivät yksin tarkoita hiukkasille samoja nopeuksia tai energioita.",
+      "en": "Equal wavelengths or radii do not by themselves mean equal speeds or energies."
+    },
+    "equations": [
+      "\\vec F=q(\\vec E+\\vec v\\times\\vec B)",
+      "r=\\frac{mv_\\perp}{|q|B}",
+      "v=\\frac{E}{B_1}",
+      "\\frac{m}{|q|}=\\frac{rB_2}{v}"
+    ]
+  },
+  {
+    "id": "focus-ac-transformer",
+    "book": 7,
+    "concepts": [
+      "alternating-current",
+      "transformers",
+      "induction",
+      "electric-power"
+    ],
+    "lessonIds": [
+      "fy7-generator",
+      "fy7-ac",
+      "fy7-transformer",
+      "fy7-transmission"
+    ],
+    "title": {
+      "fi": "Huippuarvo, tehollisarvo ja pätöteho",
+      "en": "Peak value, rms value and active power"
+    },
+    "lead": {
+      "fi": "Aaltomuoto ja vaihe-ero määräävät, milloin tehollisarvojen tulo antaa keskimääräisen tehon.",
+      "en": "Waveform and phase determine when the rms product equals mean power."
+    },
+    "body": {
+      "fi": "Sinimuotoisen jännitteen huippuarvo ja tehollisarvo eroavat tekijällä neliöjuuri kahdesta. Tämä muunnos ei päde sellaisenaan kaikkiin aaltomuotoihin. Tehollisarvo määritellään neliön aikakeskiarvon kautta, joten esimerkiksi tasasuuntaus tai jännitteen muotoilun muutos edellyttää alkuperäisen määritelmän tarkastelua. Näytteistetystä aineistosta keskiarvo on laskettava edustavalta aikaväliltä, mieluiten kokonaisilta jaksoilta.\n\nHetkellinen teho on jännitteen ja virran tulo. Sinimuotoisessa, vaihe-erollisessa piirissä keskimääräiseen pätötehoon tulee mukaan vaihetekijä. Resistanssikuormalla jännite ja virta ovat samassa vaiheessa, mutta induktiiviselle kuormalle tätä ei voi olettaa ilman perustetta. Pelkkä jännitteen ja virran huippujen erillinen kertominen ei anna keskimääräistä tehoa. Moottorin, vastuksen ja vaihtosuuntaajan energiatasetta tarkastellaan eri malliehtojen mukaan.\n\nIdeaalinen muuntaja säilyttää tehon ja muuttaa jännitteen sekä virran suhteita vastakkaisiin suuntiin. Todellisessa muuntajassa häviöt pienentävät antotehoa. Siirtojohdon Joulen häviö pienenee virran pienentyessä, joten suuri siirtojännite on hyödyllinen samalla siirtoteholla. Erottele generaattorin tuottama sähköteho, muuntajan häviöt ja johdon häviöt omiksi termeikseen. Kolmivaihepiirin vaihe- ja pääjännite ovat lisäksi eri suureita; yhden vaiheen kaavaa ei kerrota uudelleen väärällä jännitteellä.",
+      "en": "For sinusoidal voltage, peak and rms values differ by a factor of square root two. This conversion does not automatically apply to other waveforms. Rms is defined through the mean square, so rectification or waveform shaping may require returning to that definition. For sampled data, average over a representative interval, preferably complete periods.\n\nInstantaneous power is voltage times current. For sinusoidal voltage and current with a phase difference, mean active power includes the phase factor. A resistor has in-phase current and voltage, but an inductive load does not permit that assumption without justification. Multiplying separate voltage and current peaks does not give mean power. Motors, resistors and inverters require appropriate energy models.\n\nAn ideal transformer conserves power and changes voltage and current ratios reciprocally. Real losses reduce output power. Joule losses in transmission lines decrease as current decreases, making high voltage useful for the same transmitted power. Keep generator output, transformer losses and line losses separate. In three-phase circuits, phase voltage and line voltage are also distinct quantities."
+    },
+    "steps": [
+      {
+        "fi": "Tunnista aaltomuoto ja erottele huippu- ja tehollisarvot.",
+        "en": "Identify waveform and separate peak from rms values."
+      },
+      {
+        "fi": "Tarkista vaihe-ero tai perustele sen sivuuttaminen.",
+        "en": "Check phase difference or justify neglecting it."
+      },
+      {
+        "fi": "Muodosta jokaiselle laitteelle oma tehotase.",
+        "en": "Write a separate power balance for each device."
+      }
+    ],
+    "pitfall": {
+      "fi": "Tehollisjännite kertaa tehollisvirta on näennäisteho; se ei yleisesti ole kuorman pätöteho.",
+      "en": "Rms voltage times rms current is apparent power, not generally the load’s active power."
+    },
+    "equations": [
+      "U_{\\mathrm{rms}}=\\frac{U_0}{\\sqrt2}",
+      "P=U_{\\mathrm{rms}}I_{\\mathrm{rms}}\\cos\\varphi",
+      "\\frac{U_1}{U_2}=\\frac{N_1}{N_2}",
+      "P_{\\mathrm{loss}}=I^2R"
+    ]
+  },
+  {
+    "id": "focus-optical-phase",
+    "book": 7,
+    "concepts": [
+      "interference",
+      "refraction",
+      "polarisation"
+    ],
+    "lessonIds": [
+      "fy7-interference",
+      "fy7-grating",
+      "fy7-reflection-refraction",
+      "fy7-polarisation"
+    ],
+    "title": {
+      "fi": "Interferenssikaava tarvitsee geometrian ja vaiheen",
+      "en": "An interference rule needs geometry and phase"
+    },
+    "lead": {
+      "fi": "Kulkureittien ero, optinen kulkumatka ja heijastusten vaiheenkäännöt on erotettava.",
+      "en": "Distinguish path difference, optical path and reflection phase reversals."
+    },
+    "body": {
+      "fi": "Kaksoisraossa tai hilassa vierekkäisten säteiden reittiero määräytyy geometriasta. Kulma mitataan valitusta normaalisuunnasta, ja varjostimen täpläväli vaatii lisäksi etäisyyden sekä tarvittavan trigonometrisen yhteyden. Pienen kulman approksimaatio ei ole automaattisesti riittävän tarkka kaikille kertaluvuille. Tarkista myös, onko annetulla kertaluvulla fysikaalisesti mahdollista ratkaisukulmaa.\n\nOhuessa kalvossa aallot kulkevat taitekertoimesta ja taittumiskulmasta riippuvan optisen matkan. Heijastuksessa voi tulla lisäksi puolen jakson vaiheenkääntö, ja sen esiintyminen riippuu rajapinnan taitekertoimista. Yksi tai kaksi vaiheenkääntöä johtavat eri vahvistumisehtoihin. Siksi yhtä irrallista 2nd-kaavaa ei voi soveltaa kaikkiin kalvoihin nimeämättä mediaa ja havaintotapaa. Hyvin ohut kalvo voi näyttää tummalta heijastuneiden aaltojen kumoutumisen vuoksi; interferenssi ei silloin lakkaa olemasta.\n\nRajapinnan ylityksessä taajuus säilyy, kun lähde ja rajapinta ovat levossa. Nopeus ja aallonpituus voivat muuttua. Prismassa värit erottuvat taitekertoimen aallonpituusriippuvuuden vuoksi, hilassa eri värejä ohjaavat interferenssiehdot. Polarisaatio kuvaa sähkökentän värähtelysuunnan ominaisuutta eikä samaa asiaa kuin väri tai kertaluku. Liitä jokainen havainto siihen malliin, jota se todella tukee, ja kerro tarvittavat approksimaatiot.",
+      "en": "In a double slit or grating, neighbouring-ray path difference follows the geometry. Angles are measured from a specified normal, and screen spacing additionally requires distance and the appropriate trigonometric relation. The small-angle approximation is not automatically accurate for every order. Check whether the requested order permits a physical diffraction angle.\n\nIn a thin film, waves travel an optical path set by refractive index and refracted angle. Reflection may add a half-cycle phase reversal depending on the indices at the boundary. One and two reversals give different constructive-interference conditions. A detached 2nd rule cannot therefore describe every film without identifying media and observation mode. A very thin film may look dark because reflected waves cancel; interference has not ceased.\n\nFrequency is conserved across a stationary boundary with a stationary source, while speed and wavelength can change. A prism separates colours through wavelength-dependent refraction; a grating uses interference conditions. Polarisation describes electric-field orientation, not colour or diffraction order. Connect each observation to the model it actually supports and state the approximations needed."
+    },
+    "steps": [
+      {
+        "fi": "Piirrä kulkureitit, normaalit ja havaintogeometria.",
+        "en": "Sketch paths, normals and observation geometry."
+      },
+      {
+        "fi": "Yhdistä optisen matkan ja heijastusten vaihe-erot.",
+        "en": "Combine propagation and reflection phase differences."
+      },
+      {
+        "fi": "Tarkista kertaluku, yksiköt ja käytetyt approksimaatiot.",
+        "en": "Check order, units and approximations."
+      }
+    ],
+    "pitfall": {
+      "fi": "Sama aallonpituus kahdelle säteilijälle ei yksin osoita samaa hiukkasmallia.",
+      "en": "Equal wavelengths do not by themselves establish the same particle model."
+    },
+    "equations": [
+      "d\\sin\\theta=k\\lambda",
+      "n_1\\sin\\theta_1=n_2\\sin\\theta_2",
+      "\\Delta\\phi=\\frac{2\\pi\\Delta s_{\\mathrm{opt}}}{\\lambda_0}+\\Delta\\phi_{\\mathrm{reflection}}"
+    ]
+  },
+  {
+    "id": "focus-magnetic-materials",
+    "book": 7,
+    "concepts": [
+      "magnetic-fields",
+      "induction",
+      "electric-power"
+    ],
+    "lessonIds": [
+      "fy7-magnetic-force",
+      "fy7-eddy-currents"
+    ],
+    "title": {
+      "fi": "Ferromagnetismi, induktio ja suprajohtavuus",
+      "en": "Ferromagnetism, induction and superconductivity"
+    },
+    "lead": {
+      "fi": "Magneettinen havainto ei yksin kerro, mikä materiaalin tai virtapiirin ilmiö sen aiheuttaa.",
+      "en": "A magnetic observation alone does not identify its material or circuit mechanism."
+    },
+    "body": {
+      "fi": "Ferromagneettisen aineen magneettiset alueet voivat suuntautua ulkoisen kentän vaikutuksesta. Sähkömagneetissa käämin virta synnyttää kentän, ja sopiva sydän voi vahvistaa sitä. Kierrosluvun lisääminen vahvistaa ihanteellisen käämin kenttää annetulla virralla, mutta samasta jännitelähteestä syötettäessä myös langan resistanssi ja virta voivat muuttua. Älä vertaile pelkkää kierroslukua ilman käyttöehtoa.\n\nJohtavassa, ei-ferromagneettisessakin kappaleessa voi syntyä pyörrevirtoja muuttuvasta vuosta. Niiden kenttä vastustaa muutosta ja voi aiheuttaa jarrutuksen tai lyhyen levitaatiovaikutuksen. Tasaiseksi muuttunut tasavirta ei jatka samaa induktiotransienttia. Jäähdytys voi pienentää tavallisen metallin resistanssia ja kasvattaa transienttivirtaa, mutta tämä ei itsessään todista suprajohtavuutta. Esimerkiksi kylmä alumiinirengas ei muutu automaattisesti suprajohteeksi nestetypessä.\n\nSuprajohtavuus on tehtävissä mahdollinen aineistopohjainen laajennus. Tasavirtaresistanssin katoaminen ja Meissnerin ilmiö ovat eri ominaisuuksia; jälkimmäinen kuvaa magneettikentän syrjäytymistä soveltuvassa tilassa. Kriittinen lämpötila, kenttä ja virrantiheys rajaavat käyttöä. Johdon resistanssin häviäminen ei poista muuntajan, liitosten, jäähdytyksen tai vaihtokenttien kaikkia häviöitä. Selitä siksi tarkasti, mikä havainto osoittaa mitäkin ja mitkä aineiston ehdot ovat välttämättömiä.",
+      "en": "Ferromagnetic domains can align in an external field. In an electromagnet, coil current produces a field and a suitable core can strengthen it. More turns strengthen an ideal coil’s field at a specified current, but when supplied by the same voltage source, wire resistance and current may also change. Do not compare turn count without an operating constraint.\n\nChanging flux can create eddy currents in a conductor that is not ferromagnetic. Their field opposes the change, producing drag or transient levitation. Once dc becomes steady, the same induction transient does not continue. Cooling can reduce an ordinary metal’s resistance and increase transient current without establishing superconductivity. A cold aluminium ring does not automatically become superconducting in liquid nitrogen.\n\nSuperconductivity can appear as source-based enrichment. Zero dc resistance and the Meissner effect are different properties; the latter concerns field expulsion in the appropriate state. Critical temperature, field and current density limit operation. Eliminating wire resistance does not remove all losses from transformers, joints, cooling or alternating fields. Explain exactly which observation supports which mechanism and which conditions are required."
+    },
+    "steps": [
+      {
+        "fi": "Tunnista, onko havainto kentän suuntautumista vai vuon muutoksen vaikutus.",
+        "en": "Identify whether the observation concerns magnetic alignment or changing flux."
+      },
+      {
+        "fi": "Kirjoita käämin käyttöehto: vakio virta vai vakio jännite.",
+        "en": "Specify whether coil current or source voltage is held fixed."
+      },
+      {
+        "fi": "Erottele materiaalin ominaisuus koko laitteen hyötysuhteesta.",
+        "en": "Separate a material property from whole-device efficiency."
+      }
+    ],
+    "pitfall": {
+      "fi": "Pieni resistanssi ei yksin osoita Meissnerin ilmiötä tai kaikkien laitehäviöiden katoamista.",
+      "en": "Low resistance alone establishes neither the Meissner effect nor elimination of every device loss."
+    },
+    "equations": [
+      "B\\approx\\mu\\frac{N}{\\ell}I",
+      "P_R=I^2R"
+    ]
+  },
+  {
+    "id": "focus-nuclear-bookkeeping",
+    "book": 8,
+    "concepts": [
+      "nuclear-reactions",
+      "radioactive-decay",
+      "particles"
+    ],
+    "lessonIds": [
+      "fy8-nuclei",
+      "fy8-mass-energy",
+      "fy8-alpha",
+      "fy8-beta",
+      "fy8-fusion"
+    ],
+    "title": {
+      "fi": "Ydinreaktion kirjanpito ja massakonventio",
+      "en": "Nuclear bookkeeping and the mass convention"
+    },
+    "lead": {
+      "fi": "Säilymislait ratkaisevat hiukkaset, mutta reaktioenergian lasku vaatii keskenään yhteensopivat massat.",
+      "en": "Conservation laws identify particles; reaction energy requires consistent masses."
+    },
+    "body": {
+      "fi": "Täydennä ydinreaktio säilyttämällä sähkövaraus ja nukleoniluku lukion ydinreaktiomallin mukaisesti. Alfahiukkanen on heliumydin, ei elektroni eikä neutraali heliumatomi. Beeta-miinushajoamisessa syntyy elektroni ja elektronin antineutriino. Gammasäteily muuttaa ytimen energiatilaa mutta ei sen järjestyslukua tai massalukua. Hiukkasten symbolit ja massaluvut on kirjoitettava niin, että yhtälön molemmat puolet voi tarkistaa.\n\nReaktioenergia saadaan alku- ja lopputilan massojen erotuksesta. Taulukon atomimassa sisältää elektronit, ydinmassa ei. Elektronien massat voivat kumoutua joissakin atomimassoilla kirjoitetuissa reaktioissa mutta eivät automaattisesti kaikissa. Positroniemissio ja elektronisieppaus vaativat erityisen huolellisen kirjanpidon. Käytä joko johdonmukaisia ydinmassoja kaikkine erikseen mukana olevine hiukkasineen tai perusteltua atomimassakaavaa. Tarkista myös, annetaanko tytärydin perustilassa vai virittyneenä.\n\nPositiivinen Q tarkoittaa vapautuvaa energiaa, negatiivinen energiaa vaativaa reaktiota. Vapautuva energia voi jakautua hiukkasten liike-energiaksi ja säteilyksi. Alfahajoamisen tytärydin saa rekyylienergiaa liikemäärän säilymisen vuoksi, joten alfahiukkasen energia ei yleensä ole koko Q. Fissiovoimalan massaero on tuotetun energian vastine, ei käytetyn polttoaineen kokonaismassa. Erottele ydinenergian ja kemiallisen energian mittakaavat sekä kerro, millä yksiköillä massat ja energiat lopulta ilmoitetaan.",
+      "en": "Complete a nuclear reaction by conserving electric charge and nucleon number within the school nuclear model. An alpha particle is a helium nucleus, not an electron or a neutral helium atom. Beta-minus decay produces an electron and an electron antineutrino. Gamma emission changes nuclear energy without changing atomic or mass number. Write particle symbols and indices so both sides can be checked.\n\nReaction energy comes from the difference between initial and final masses. Atomic masses include electrons; nuclear masses do not. Electron masses cancel in some atomic-mass expressions but not automatically in every reaction. Positron emission and electron capture require careful bookkeeping. Use consistent nuclear masses including every explicit particle, or a justified atomic-mass formula. Check whether the daughter is in its ground or an excited state.\n\nPositive Q means released energy; negative Q requires input. Released energy can become particle kinetic energy and radiation. An alpha-decay daughter recoils through momentum conservation, so the alpha energy is generally not the whole Q. A reactor’s mass defect corresponds to generated energy, not the total fuel mass consumed."
+    },
+    "steps": [
+      {
+        "fi": "Tarkista reaktioyhtälön A- ja Z-luvut sekä leptoneiden lajit.",
+        "en": "Check mass and charge numbers and the lepton species."
+      },
+      {
+        "fi": "Nimeä massakonventio ja huomioi viritystila.",
+        "en": "State the mass convention and excitation state."
+      },
+      {
+        "fi": "Laske Q ja jaa energia tarvittaessa liikemäärän avulla.",
+        "en": "Calculate Q and partition energy using momentum when needed."
+      }
+    ],
+    "pitfall": {
+      "fi": "Atomimassoja ja ydinmassoja ei saa yhdistää samaan massaeroon ilman elektronien kirjanpitoa.",
+      "en": "Do not mix atomic and nuclear masses without accounting for electrons."
+    },
+    "equations": [
+      "Q=(\\sum m_{\\mathrm{initial}}-\\sum m_{\\mathrm{final}})c^2",
+      "{}^{1}_{0}\\mathrm n\\to{}^{1}_{1}\\mathrm p+{}^{0}_{-1}\\mathrm e+\\bar\\nu_e",
+      "\\vec p_{\\mathrm{initial}}=\\vec p_{\\mathrm{final}}"
+    ]
+  },
+  {
+    "id": "focus-decay-data",
+    "book": 8,
+    "concepts": [
+      "radioactive-decay",
+      "data-analysis",
+      "measurement"
+    ],
+    "lessonIds": [
+      "fy8-decay-law",
+      "fy8-decay-data"
+    ],
+    "title": {
+      "fi": "Puoliintumisaika kuvaajasta ja sovituksesta",
+      "en": "Half-life from a graph and a fit"
+    },
+    "lead": {
+      "fi": "Tausta, mittausgeometria ja tytärytimen kertyminen erotetaan varsinaisesta hajoamislaista.",
+      "en": "Separate background, geometry and daughter buildup from the decay law."
+    },
+    "body": {
+      "fi": "Yhden radioaktiivisen nuklidin aktiivisuus pienenee eksponentiaalisesti, kun hajoamisvakio on vakio ja nuklidia ei samalla tuoteta lisää. Mittarin laskentanopeus ei silti ole aina suoraan sama kuin aktiivisuus: hyötysuhde, geometria, säteilyn absorptio ja tausta vaikuttavat havaintoon. Jos tausta pysyy vakiona, mittausmalliin voidaan lisätä vakio. Taustaa sisältävän käyrän logaritmi ei yleensä ole suora.\n\nLue sovituskertoimen merkki ja aikayksikkö. Muoto A = A0 exp(−λt) käyttää positiivista hajoamisvakiota, mutta ohjelma voi tulostaa negatiivisen eksponenttikertoimen. Minuutteina ja sekunteina ilmaistut kertoimet eroavat lukuarvoltaan. Käytä todellista sovitustulosta, älä lähteen ristiriitaista välivaiheen lukua. Piirrä mittauspisteet ja sovite niin, että niiden eron voi nähdä ja sovitusvälin valinnan voi arvioida.\n\nHajoamisketjussa tytärytimen aktiivisuus voi ensin kasvaa, vaikka emoytimen aktiivisuus pienenee. Elimistöstä poistuva aine vähenee puolestaan sekä fysikaalisen hajoamisen että biologisen poistumisen vuoksi. Kahden riippumattoman eksponentiaalisen poistomekanismin vakiot lasketaan yhteen; niiden puoliintumisaikoja ei summata. Mittauslaitteen näyttämä vaihtelu voi myös johtua liikkuvasta näytteestä tai muuttuvasta absorptiosta. Perustele siis ennen laskua, minkä aineen määrää tai aktiivisuutta seurataan ja miksi valittu matemaattinen malli kuvaa sitä.",
+      "en": "A single radionuclide’s activity falls exponentially when its decay constant is fixed and no additional nuclei are produced. Detector count rate is not always identical to activity: efficiency, geometry, absorption and background influence the observation. A constant background can be included as an offset in the measurement model. Taking the logarithm of a background-containing curve generally does not produce a straight line.\n\nRead the fit coefficient’s sign and time unit. The form A = A0 exp(−λt) uses a positive decay constant, while software may print a negative exponential coefficient. Values per minute and per second differ numerically. Use the actual fitted result rather than an inconsistent intermediate source value. Show measurement points and the fit so their differences and the fitting interval are assessable.\n\nDaughter activity can initially rise while parent activity falls. Material leaving the body decreases through physical decay and biological removal. For independent exponential mechanisms, removal constants add; half-lives do not. A changing reading may also reflect sample motion or altered absorption. Justify which quantity is being tracked and why the model applies."
+    },
+    "steps": [
+      {
+        "fi": "Erota aktiivisuus, laskentanopeus ja taustalukema.",
+        "en": "Distinguish activity, count rate and background."
+      },
+      {
+        "fi": "Valitse sovitusmalli ja tarkista eksponentin yksikkö.",
+        "en": "Choose a model and check the exponent’s unit."
+      },
+      {
+        "fi": "Johda puoliintumisaika ja arvioi mallin rajat.",
+        "en": "Derive the half-life and assess model limits."
+      }
+    ],
+    "pitfall": {
+      "fi": "Fysikaalinen ja biologinen puoliintumisaika eivät summaudu teholliseksi puoliintumisajaksi.",
+      "en": "Physical and biological half-lives do not add to give an effective half-life."
+    },
+    "equations": [
+      "A=A_0e^{-\\lambda t}",
+      "T_{1/2}=\\frac{\\ln2}{\\lambda}",
+      "R=\\varepsilon A+R_{\\mathrm{background}}",
+      "\\lambda_{\\mathrm{effective}}=\\lambda_{\\mathrm{physical}}+\\lambda_{\\mathrm{biological}}"
+    ]
+  },
+  {
+    "id": "focus-dose-and-attenuation",
+    "book": 8,
+    "concepts": [
+      "radiation-dose",
+      "radioactive-decay",
+      "photons"
+    ],
+    "lessonIds": [
+      "fy8-dose",
+      "fy8-attenuation"
+    ],
+    "title": {
+      "fi": "Aktiivisuus, annos ja läpäisykyky",
+      "en": "Activity, dose and penetration"
+    },
+    "lead": {
+      "fi": "Becquerel, gray ja sievert kuvaavat eri vaiheita säteilyn ja aineen vuorovaikutuksessa.",
+      "en": "Becquerels, grays and sieverts describe different stages of radiation interaction."
+    },
+    "body": {
+      "fi": "Aktiivisuus kertoo hajoamisten määrän aikayksikössä. Absorboitunut annos kertoo aineeseen jääneen energian massayksikköä kohti. Ekvivalenttiannos huomioi säteilylajin painotuksen ja efektiivinen annos lisäksi kudosten painotuksen. Näillä suureilla on eri määritelmät, vaikka ne esiintyvät samassa hoito- tai suojaustehtävässä. Pelkkä aktiivisuus ei siksi riitä biologisen vaikutuksen laskemiseen.\n\nTarvitaan tieto säteilyn energiasta, siitä kudokseen jäävästä osuudesta, altistusajasta ja säteilytetystä massasta. Ulkoinen ja sisäinen alfa-altistus ovat eri tilanteita. Alfahiukkaset voivat olla heikosti läpäiseviä mutta voimakkaasti ionisoivia; nämä ominaisuudet eivät ole toistensa vastakohtia. Neutronisäteilyn ja fotonisäteilyn vaikutusmekanismeja ei pidä kuvata samalla hiukkasmallilla. Hajoamisessa vapautuvasta energiasta vain osa saattaa jäädä tarkasteltavaan kudokseen.\n\nEtäisyyden kasvusta johtuva intensiteetin pienentyminen ja väliaineessa tapahtuva vaimeneminen ovat eri vaikutuksia. Käänteisen neliön laki vaatii likimain pistemäisen isotrooppisen lähteen ja soveltuvan geometrian. Eksponentiaalinen vaimeneminen käyttää aineessa kuljettua paksuutta sekä energiasta ja materiaalista riippuvaa kerrointa. Hajoamislaki puolestaan kuvaa muutosta ajassa. Kirjoita jokaisen eksponentin muuttuja ja yksikkö erikseen. Tarkista lopuksi, kysytäänkö kokonaisannosta, annosnopeutta vai suhteellista muutosta, ja mihin ajanjaksoon sekä kudokseen vastaus liittyy.",
+      "en": "Activity measures decays per unit time. Absorbed dose measures energy retained per unit mass. Equivalent dose weights radiation type, while effective dose also includes tissue weighting. These quantities have different definitions even when they occur in one treatment or protection problem. Activity alone therefore cannot determine a biological effect.\n\nYou need radiation energy, the fraction absorbed, exposure duration and irradiated mass. External and internal alpha exposure are different situations. Alpha particles may penetrate poorly yet ionise strongly; these properties are not contradictory. Neutrons and photons also interact through different mechanisms. Only part of a decay’s released energy may remain in the selected tissue.\n\nGeometrical spreading with distance differs from attenuation inside material. An inverse-square model requires an approximately isotropic point source and suitable geometry. Exponential attenuation uses material thickness and an energy- and material-dependent coefficient. Radioactive decay instead describes change with time. Keep each exponential variable and unit distinct. Finally check whether the task asks for total dose, dose rate or a relative change, and identify the tissue and interval to which your answer refers."
+    },
+    "steps": [
+      {
+        "fi": "Kirjoita kysytyn suureen määritelmä ja yksikkö.",
+        "en": "Write the requested quantity’s definition and unit."
+      },
+      {
+        "fi": "Laske todella absorboitunut energia ja kohteen massa.",
+        "en": "Find the energy actually absorbed and the target mass."
+      },
+      {
+        "fi": "Erottele etäisyys, suojan paksuus ja kulunut aika.",
+        "en": "Distinguish distance, shielding thickness and elapsed time."
+      }
+    ],
+    "pitfall": {
+      "fi": "Suuri ionisaatiokyky ei tarkoita suurta läpäisykykyä tai suoraan suurinta annosta kaikissa tilanteissa.",
+      "en": "Strong ionisation does not imply strong penetration or the largest dose in every situation."
+    },
+    "equations": [
+      "A=\\lambda N",
+      "D=\\frac{E_{\\mathrm{absorbed}}}{m}",
+      "H=w_RD",
+      "I=I_0e^{-\\mu x}"
+    ]
+  },
+  {
+    "id": "focus-photon-detector",
+    "book": 8,
+    "concepts": [
+      "photons",
+      "particles",
+      "radiation-dose"
+    ],
+    "lessonIds": [
+      "fy8-photoelectric",
+      "fy8-compton",
+      "fy8-photon-interactions"
+    ],
+    "title": {
+      "fi": "Fotonin energia ja detektorin spektri",
+      "en": "Photon energy and a detector spectrum"
+    },
+    "lead": {
+      "fi": "Saapunut energia, elektronin liike-energia ja detektoriin kokonaan jäänyt energia ovat eri suureita.",
+      "en": "Incident energy, electron kinetic energy and total deposited energy are different quantities."
+    },
+    "body": {
+      "fi": "Valosähköisessä ilmiössä fotoni luovuttaa energiansa elektronin irrottamiseen ja sen liike-energiaan. Pinnan irrotustyö tai sidotun elektronin sidosenergia ei ole aina sama pieni luku kaikille aineille ja kuorille. Suurin liike-energia määräytyy fotonin taajuudesta ja irrotustyöstä. Intensiteetin kasvattaminen lisää sopivalla taajuudella irtoavien elektronien määrää, ei niiden suurinta mahdollista energiaa.\n\nCompton-sironnassa osa fotonin energiasta siirtyy elektronille ja loppu jää sironneeseen fotoniin. Jos tämä fotoni poistuu detektorista, mittaukseen jää vain osa alkuperäisestä energiasta. Spektriin muodostuu tällöin jatkumo ja sen yläraja. Kokoenergian huippu taas tarkoittaa koko fotonin energian jäämistä detektoriin, esimerkiksi myös atomisten relaksaatioiden tai useiden peräkkäisten vuorovaikutusten kautta. Huippua ei pidä selittää vain olettamalla fotoelektronin saavan aina kaiken energian.\n\nParinmuodostus vaatii vähintään elektronin ja positronin yhteenlasketun lepoenergian sekä liikemäärän säilymisen mahdollistavan ympäristön. Mahdolliset annihilaatiofotonit voivat jäädä detektoriin tai paeta. Lue spektristä energiat vaaka-akselilta, lukumäärät tai laskentanopeudet pystyakselilta. Huipun korkeus ei ole fotonin energia. Malliperustelussa yhdistä jokainen spektrin rakenne energian säilymiseen ja kerro, mikä energia poistuu havaintoalueelta. Tunnista lisäksi, esittääkö aineisto alkuperäistä lähdespektriä vai mittalaitteen muokkaamaa vastetta.",
+      "en": "In the photoelectric effect, photon energy supplies electron removal and kinetic energy. A surface work function or bound-electron binding energy is not the same small value for all materials and shells. Maximum kinetic energy depends on photon frequency and the work function. At a suitable frequency, greater intensity increases electron number, not their greatest possible kinetic energy.\n\nIn Compton scattering, part of the photon energy goes to an electron and the remainder stays with the scattered photon. If that photon leaves the detector, only part of the initial energy is deposited. The spectrum then contains a continuum and an upper edge. A full-energy peak instead means the whole photon energy remains in the detector, potentially including atomic relaxation or multiple interactions. Do not explain it by assuming the photoelectron always receives all the energy.\n\nPair production needs at least the electron and positron rest energies and a means to conserve momentum. Subsequent annihilation photons may remain or escape. Read energies from the horizontal axis and counts from the vertical axis. Peak height is not photon energy. Connect each feature to energy conservation and identify energy escaping the detection region."
+    },
+    "steps": [
+      {
+        "fi": "Erota lähdespektri ja detektorin mittaama vaste.",
+        "en": "Distinguish source spectrum and detector response."
+      },
+      {
+        "fi": "Kirjoita jokaiselle vuorovaikutukselle energiatase.",
+        "en": "Write an energy balance for each interaction."
+      },
+      {
+        "fi": "Selitä, jääkö koko fotonienergia detektoriin vai poistuuko osa siitä.",
+        "en": "Explain whether all photon energy remains or part escapes."
+      }
+    ],
+    "pitfall": {
+      "fi": "Valohuippu kuvaa kokoenergian kertymistä, ei yleispätevää väitettä sidosenergian merkityksettömyydestä.",
+      "en": "A photopeak describes full-energy deposition, not a universal claim that binding energy is negligible."
+    },
+    "equations": [
+      "E_\\gamma=hf=\\frac{hc}{\\lambda}",
+      "E_{k,\\max}=hf-W",
+      "E_\\gamma=E_\\gamma^{\\prime}+E_{k,e}",
+      "E_{\\gamma,\\mathrm{pair}}\\ge2m_ec^2\\approx1.022\\,\\mathrm{MeV}"
+    ]
+  },
+  {
+    "id": "focus-quantum-observation",
+    "book": 8,
+    "concepts": [
+      "photons",
+      "atomic-levels",
+      "particles",
+      "interference"
+    ],
+    "lessonIds": [
+      "fy8-photoelectric",
+      "fy8-duality",
+      "fy8-matter-waves",
+      "fy8-hydrogen"
+    ],
+    "title": {
+      "fi": "Havainto ja kvanttimalli yhdistetään",
+      "en": "Connect an observation to its quantum model"
+    },
+    "lead": {
+      "fi": "Aaltoluonne, hiukkasluonne ja kvantittuminen osoitetaan eri havaintojen avulla.",
+      "en": "Wave behaviour, particle behaviour and quantisation rely on different observations."
+    },
+    "body": {
+      "fi": "Interferenssi ja diffraktio kertovat aallolle ominaisesta superpositiosta. Valosähköinen ilmiö osoittaa, ettei klassinen jatkuvan energiansiirron malli riitä kaikkiin havaintoihin. Atomin viivaspektri puolestaan liittyy sallittujen energiatilojen välisiin eroihin. Hyvä vastaus ei vain luettele ilmiöiden nimiä vaan kertoo, mikä havainto tarvitsee mitäkin mallia ja miksi vaihtoehtoinen yksinkertainen malli ei riitä.\n\nEmissiossa fotonin energia on ylemmän ja alemman tilan energioiden erotus. Se ei ole sama kuin ylemmän tason energia mielivaltaisesti valitusta nollatasosta. Absorptiossa tarvitaan sopiva energian lisäys, ja ionisaatiossa elektroni siirtyy sidotusta tilasta jatkuvien tilojen alueelle. Näkyvän viivan aallonpituus ratkaistaan energian erotuksesta, ei suoraan tilojen järjestysnumeroiden suhteesta. Tarkista myös energian yksikkö ennen Planckin vakion käyttöä.\n\nElektronin de Broglien aallonpituus riippuu liikemäärästä. Hitaalle elektronille voidaan yhdistää epärelativistinen liike-energia ja liikemäärä, mutta suurilla energioilla tämä approksimaatio on tarkistettava. Fotonilla ja elektronilla voi olla sama aallonpituus ja siten sama liikemäärän suuruus ilman samaa kokonaisenergiaa tai nopeutta. Elektronin lepoenergia tekee energia–liikemääräyhteydestä erilaisen. Polarisaatio liittyy valon poikittaiseen kenttään eikä yksin selitä energiatilojen kvantittumista. Pidä siis mallien suureet ja kokeelliset perustelut erillisinä.",
+      "en": "Interference and diffraction reveal wave superposition. The photoelectric effect shows that a classical model of continuous energy transfer cannot explain every observation. Atomic line spectra relate to differences between allowed energy states. A strong answer does not merely list phenomenon names: explain which observation needs which model and why a simpler alternative fails.\n\nAn emitted photon’s energy equals the difference between upper and lower states. It is not the upper level’s energy relative to an arbitrary zero. Absorption needs an appropriate energy increase, while ionisation moves an electron from a bound state into the continuum. Find a spectral wavelength from the energy difference rather than directly from the ratio of level indices. Check energy units before using Planck’s constant.\n\nAn electron’s de Broglie wavelength depends on momentum. A nonrelativistic kinetic-energy relation works for a sufficiently slow electron but needs checking at high energies. A photon and electron can have equal wavelength and momentum magnitude without equal total energy or speed. The electron’s rest energy changes its energy–momentum relation. Polarisation describes transverse field orientation and does not alone establish quantised energy levels."
+    },
+    "steps": [
+      {
+        "fi": "Nimeä havainto ja sen tarvitsema fysikaalinen malli.",
+        "en": "Identify the observation and the physical model it requires."
+      },
+      {
+        "fi": "Laske energiatilojen erotus tai hiukkasen liikemäärä.",
+        "en": "Find the energy-level difference or particle momentum."
+      },
+      {
+        "fi": "Tarkista yksiköt ja epärelativistisen approksimaation soveltuvuus.",
+        "en": "Check units and the nonrelativistic approximation."
+      }
+    ],
+    "pitfall": {
+      "fi": "Yhtä suuri aallonpituus ei tarkoita fotonille ja elektronille yhtä suurta energiaa.",
+      "en": "Equal wavelength does not imply equal photon and electron energies."
+    },
+    "equations": [
+      "hf=E_i-E_f",
+      "\\lambda=\\frac{h}{p}",
+      "E_{k,e}=\\frac{p^2}{2m_e}\\quad(v\\ll c)",
+      "E_\\gamma=pc"
+    ]
+  },
+  {
+    "id": "focus-cosmology-normalisation",
+    "book": 8,
+    "concepts": [
+      "cosmology",
+      "relativity",
+      "nuclear-reactions",
+      "data-analysis"
+    ],
+    "lessonIds": [
+      "fy8-primordial",
+      "fy8-universe"
+    ],
+    "title": {
+      "fi": "Kosmologian kuvaaja luetaan omilla määritelmillään",
+      "en": "Read cosmological plots using their own definitions"
+    },
+    "lead": {
+      "fi": "Massaosuus, massojen suhde, tiheys ja aika eivät ole sama muuttuja.",
+      "en": "Mass fraction, mass ratio, density and time are different variables."
+    },
+    "body": {
+      "fi": "Kosmologinen kuvaaja voi esittää esimerkiksi alkuaineiden suhteellisia osuuksia tiheyden funktiona. Tarkista molempien akselien suureet, mittakaava ja normalisointi ennen johtopäätöstä. Vedyn massaan normitettu heliumkäyrä ei suoraan esitä heliumin osuutta koko massasta. Heliumin ja vedyn massojen suhde sekä sen käänteisluku vastaavat eri kysymyksiin. Mallikäyrien ja havaintoalueen leikkaus kertoo yhteensopivuudesta, ei automaattisesti kehityksestä ajan mukana.\n\nVarhaisen maailmankaikkeuden ydinsynteesissä neutronien ja protonien suhteet sekä ydinreaktiot yhdistetään säilymislakeihin. Neutronien osuus kaikista nukleoneista on eri luku kuin neutronien suhde protoneihin. Kun osa nukleoneista sitoutuu heliumytimiin, laske ytimen koostumus ennen massaosuuksien vertailua. Säteilevä fotoni voi olla tarpeen energian ja liikemäärän säilymiselle reaktioketjun vaiheessa; pelkkä massalukujen täsmääminen ei kuvaa kaikkea fysiikkaa.\n\nPunasiirtymä määritellään havaitun ja emittoidun aallonpituuden suhteesta. Kosmologinen punasiirtymä ei ole yleisesti sama kuin tavallinen nopeuden Doppler-mittaus tyhjässä avaruudessa. Lineaarinen Hubblen laki on käyttökelpoinen omassa soveltamisalueessaan; sitä ei pidä venyttää mielivaltaisesti suureen punasiirtymään. Jos vanha tehtävä käskee käyttämään yksinkertaistettua mallia, ratkaise annettu malli ja nimeä sen rajaus. Älä esitä näin saatua etäisyyttä nykyisen kosmologisen mallin yleisenä tarkkana etäisyysmäärityksenä.",
+      "en": "A cosmological plot may show relative element abundances against density. Check both quantities, scales and normalisation before drawing conclusions. A helium curve normalised to hydrogen mass does not directly give helium’s fraction of total mass. Helium-to-hydrogen ratio and its reciprocal answer different questions. A model curve crossing an observed region indicates agreement, not automatically evolution with time.\n\nIn primordial nucleosynthesis, neutron–proton ratios and nuclear reactions must satisfy conservation laws. The neutron fraction of all nucleons differs from the neutron-to-proton ratio. When nucleons form helium, count the nucleus’s composition before comparing mass fractions. A photon may be required for energy and momentum conservation in a reaction step; matching mass numbers is not the whole physics.\n\nRedshift is defined through observed and emitted wavelengths. Cosmological redshift is not generally an ordinary velocity-Doppler measurement in otherwise empty space. Linear Hubble reasoning has a limited range and should not be extended arbitrarily to large redshift. If an older task specifies a simplified model, solve that model and state its limitation rather than presenting its distance as a generally precise modern cosmological result."
+    },
+    "steps": [
+      {
+        "fi": "Lue akselien normalisointi ja määritä suhteen järjestys.",
+        "en": "Read normalisation and define the ratio’s order."
+      },
+      {
+        "fi": "Tarkista hiukkasmäärät ennen ydin- tai massaosuuden laskemista.",
+        "en": "Count particles before calculating a nuclear or mass fraction."
+      },
+      {
+        "fi": "Käytä annettua punasiirtymämallia sen rajaukset mainiten.",
+        "en": "Use the specified redshift model while stating its limits."
+      }
+    ],
+    "pitfall": {
+      "fi": "Kuvaajan vaakasuuntainen muutos ei tarkoita ajan kulumista, ellei vaaka-akseli kuvaa aikaa.",
+      "en": "Horizontal change on a plot does not mean elapsed time unless time is the horizontal variable."
+    },
+    "equations": [
+      "z=\\frac{\\lambda_{\\mathrm{obs}}-\\lambda_{\\mathrm{em}}}{\\lambda_{\\mathrm{em}}}",
+      "\\frac{M_{\\mathrm{He}}}{M_{\\mathrm H}}\\ne\\frac{M_{\\mathrm{He}}}{M_{\\mathrm{total}}}",
+      "f_n=\\frac{N_n}{N_n+N_p}"
+    ]
+  }
+]

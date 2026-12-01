@@ -1,0 +1,60 @@
+/* Independently check the FY7 visual models and both accessible translations. */
+'use strict';
+const assert=require('node:assert/strict');
+const {spawnSync}=require('node:child_process');
+const E=require('../dist/electromagnetism.js');
+const expected=['rates','em-waves','spectrum','thermal-spectrum','polarisation','colour','photometry','reflection-refraction','dispersion','total-reflection','interference','double-slit','grating','magnets','earth-field','flux','wire-field','coils','magnetic-force','charged-motion','electric-motion','selectors','cyclotron','wire-force','parallel-wires','torque','motional-emf','faraday','lenz','generator','ac','impedance','transformer','rectification','transmission','eddy-currents','antennas','resonance','mass-spectrometer','rod-charge','lenz-magnet','hydropower'];
+assert.deepEqual(E.kinds,expected);
+const svgs=[];
+for(const kind of E.kinds){
+ const f={id:'test-'+kind,kind,title:{fi:'Kuva: '+kind,en:'Diagram: '+kind},lead:{fi:'Kuva selitettynä suomeksi.',en:'Diagram explained in English.'},readings:[{fi:'Lue akselit ja suunnat.',en:'Read axes and directions.'}],caution:{fi:'Malli on rajattu.',en:'The model has stated limits.'},sources:[{document:'Test source',pages:'1'}]};
+ const course={figures:[f]},lesson={figureIds:[f.id]};
+ const bilingual=[];
+ for(const lang of ['fi','en']){
+  const svg=E.draw(f,lang),html=E.render(lesson,course,lang);svgs.push(svg);bilingual.push(svg);
+  assert.match(svg,/viewBox="0 0 780 520"/);assert.match(svg,/role="img"/);assert.match(svg,/aria-labelledby="mechanics-em-/);
+  assert.match(svg,/<title id=/);assert.match(svg,/<desc id=/);assert.match(svg,/class="mechanics-svg electromagnetism-svg"/);
+  assert.ok(!/NaN|Infinity|undefined/.test(svg),kind+' has a nonfinite coordinate');
+  assert.ok(!/<(?:image|foreignObject|script)\b/i.test(svg),'Original self-contained diagrams only');
+  assert.match(html,/data-mechanics-zoom/);assert.match(html,/data-mechanics-lang=/);assert.match(html,/mechanics-reading/);assert.match(html,/mechanics-sources/);
+  assert.ok(!/<(?:form|input|textarea)\b/i.test(html),'No learner questions in figure assets');
+ }
+ assert.notEqual(...bilingual,'Missing bilingual labels for '+kind);
+}
+const xml=spawnSync('python',['-c','import json,sys,xml.etree.ElementTree as ET\nfor s in json.load(sys.stdin):\n r=ET.fromstring(s)\n assert r.tag=="{http://www.w3.org/2000/svg}svg"\n ids=[v.attrib["id"] for v in r.iter() if "id" in v.attrib]\n assert len(ids)==len(set(ids))\nprint("SVG XML valid")'],{input:JSON.stringify(svgs),encoding:'utf8'});
+assert.equal(xml.status,0,xml.stderr);
+assert.equal(E.render({figureIds:[]},{figures:[]},'fi'),'');
+const polarisation=E.draw({kind:'polarisation',title:'Polarisation',lead:'Qualitative axes'},'en');
+assert.ok(!/Malus|cos²|60°|Iᵤ\/2/.test(polarisation),'Polarisation stays qualitative, matching the supplied sources');
+assert.match(polarisation,/Parallel transmission axes/);assert.match(polarisation,/Crossed transmission axes/);
+assert.match(E.draw({kind:'flux',title:'Flux',lead:'Normal convention'},'en'),/Φ = BA cosα/);
+assert.match(E.draw({kind:'grating',title:'Grating',lead:'Book notation'},'en'),/d sinα = kλ/);
+assert.match(E.draw({kind:'double-slit',title:'Slits',lead:'Book notation'},'en'),/x ≈ kλL\/d/);
+assert.throws(()=>E.draw({kind:'not-a-kind'}),/Unknown FY7/);
+assert.ok(E.draw({id:'escape',kind:'rates',title:'<bad>',lead:'&'},'en').includes('&lt;bad&gt;'));
+const near=(a,b,tol=1e-9)=>assert.ok(Math.abs(a-b)<tol,`${a} ≠ ${b}`);
+const rad=x=>x*Math.PI/180;
+const X=E.examples;
+near((X.rates.fluxMilliWeber(2)-X.rates.fluxMilliWeber(0))/2,X.rates.averageMilliWeberPerSecond0to2);
+near((X.rates.fluxMilliWeber(2.000001)-X.rates.fluxMilliWeber(1.999999))/.000002,X.rates.instantaneousMilliWeberPerSecondAt2,1e-8);
+near(Math.sin(rad(X.refraction.incidentDegrees))*X.refraction.n1,Math.sin(rad(X.refraction.refractedDegrees))*X.refraction.n2);
+near(Math.sin(rad(X.totalReflection.criticalDegrees)),X.totalReflection.n2/X.totalReflection.n1);
+near(X.grating.spacingM*Math.sin(rad(X.grating.firstOrderDegrees)),X.grating.wavelengthNM*1e-9);
+assert.equal(X.grating.maxOrder,2);assert.ok(3*X.grating.wavelengthNM*1e-9>X.grating.spacingM);
+near(X.wire.fieldTesla,50e-6,1e-12);assert.equal(X.wire.mu0IsApproximate,true);
+X.faraday.slopesMilliWeberPerSecond.forEach((d,i)=>near(-X.faraday.turns*d,X.faraday.emfMilliVolt[i]));
+near(X.generator.emf(0),0);near(X.generator.flux(0),1);near(X.generator.emf(.25),1);near(X.generator.flux(.25),0);
+near(X.ac.peakVolt/Math.SQRT2,X.ac.rmsVolt);near(1/X.ac.frequencyHz,X.ac.periodSeconds);
+near(Math.cos(rad(X.impedance.phaseDegrees)),X.impedance.powerFactor);
+near(X.transformer.N2/X.transformer.N1,X.transformer.U2/X.transformer.U1);
+X.transmission.voltages.forEach((u,i)=>{near(X.transmission.powerW/u,X.transmission.currents[i]);near(X.transmission.currents[i]**2*X.transmission.resistanceOhm,X.transmission.lossesW[i]);});
+near(X.transmission.lossesW[0]/X.transmission.lossesW[1],100);
+const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const vectorNear=(a,b)=>a.forEach((v,i)=>near(v,b[i]));
+vectorNear(cross(X.magneticForce.velocity,X.magneticForce.field),X.magneticForce.positiveForce);
+vectorNear(X.magneticForce.positiveForce.map(v=>-v),X.magneticForce.negativeForce);
+vectorNear(cross(X.selector.velocity,X.selector.magneticField),X.selector.positiveMagneticForce);
+vectorNear(X.selector.positiveMagneticForce.map((v,i)=>v+X.selector.positiveElectricForce[i]),[0,0,0]);
+vectorNear(cross(X.motional.velocity,X.motional.field),X.motional.positiveSeparation);
+vectorNear(cross([0,1,0],X.motional.field),X.motional.drag);
+console.log(`PASS: ${E.kinds.length} FY7 diagram models, ${svgs.length} accessible bilingual SVGs; XML, optical angles, induction signs, RMS, transmission and right-hand vectors verified.`);

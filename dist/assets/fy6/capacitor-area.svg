@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 259" role="img" aria-labelledby="title desc">
+<title id="title">Kondensaattorin energia pinta-alana / Capacitor energy as an area</title>
+<desc id="desc">Jännite U on pystyakselilla ja varaus Q vaaka-akselilla. Suora nousee origosta pisteeseen 12 µC, 6 V. Suoran alle jäävä kolmio on varjostettu. / Voltage U is vertical and charge Q horizontal. A straight line rises from the origin to 12 µC at 6 V. The triangle below the line is shaded.</desc>
+<rect x="0" y="0" width="480" height="259" rx="12" fill="#f6faf8" stroke="none" stroke-width="0"/>
+<path d="M83 205 L345 48 V205 Z" fill="#cce5d9" stroke="#add3c6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 83 205 L 422 205" fill="none" stroke="#21463e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M431.00 205.00 L422.00 200.50 L422.00 209.50Z" fill="#21463e" stroke="#21463e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M 83 205 L 83 38" fill="none" stroke="#21463e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M83.00 29.00 L78.50 38.00 L87.50 38.00Z" fill="#21463e" stroke="#21463e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 83 205 L 345 48" fill="none" stroke="#226556" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 83 48 L 345 48" fill="none" stroke="#678980" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M 345 48 L 345 205" fill="none" stroke="#678980" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<circle cx="345" cy="48" r="4" stroke="#226556" stroke-width="1" fill="#226556"/>
+<text x="62" y="53" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="17" fill="#21463e">6</text>
+<text x="64" y="209" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="17" fill="#21463e">0</text>
+<text x="345" y="230" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="17" fill="#21463e">12</text>
+<text x="44" y="26" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="18" fill="#21463e">U (V)</text>
+<text x="427" y="248" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="17" fill="#21463e">Q (µC)</text>
+<text x="274" y="172" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="25" fill="#226556">E</text>
+<text x="286" y="175" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="15" fill="#226556">c</text>
+</svg>

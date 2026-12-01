@@ -1,0 +1,128 @@
+[
+  {
+    "id": "2020-k",
+    "year": 2020,
+    "season": "k",
+    "sourceUrl": "https://yle.fi/a/20-296723",
+    "examUrl": "https://yle.fi/plus/abitreenit/2020/kevat/2020-03-26_FY_fi/index.html",
+    "gradingUrl": null,
+    "file": "fysyo_k20.pdf"
+  },
+  {
+    "id": "2020-s",
+    "year": 2020,
+    "season": "s",
+    "sourceUrl": "https://yle.fi/a/20-303787",
+    "examUrl": "https://yle.fi/plus/abitreenit/2020/syksy/2020-09-29_FY_fi/index.html",
+    "gradingUrl": null,
+    "file": "fysyo_s20.pdf"
+  },
+  {
+    "id": "2021-k",
+    "year": 2021,
+    "season": "k",
+    "sourceUrl": "https://yle.fi/a/20-308093",
+    "examUrl": "https://yle.fi/plus/abitreenit/2021/Kev%C3%A4t/2021-03-26_FY_fi/index.html",
+    "gradingUrl": null,
+    "file": "fysyo_k21.pdf"
+  },
+  {
+    "id": "2021-s",
+    "year": 2021,
+    "season": "s",
+    "sourceUrl": "https://yle.fi/a/20-311725",
+    "examUrl": "https://yle.fi/plus/abitreenit/2021/Syksy/2021-09-15_FY_fi/index.html",
+    "gradingUrl": null,
+    "file": "fysyo_s21.pdf"
+  },
+  {
+    "id": "2022-k",
+    "year": 2022,
+    "season": "k",
+    "sourceUrl": "https://yle.fi/a/20-10002108",
+    "examUrl": "https://yle.fi/plus/abitreenit/2022/Kevat/2022-03-30_FY_fi/index.html",
+    "gradingUrl": null,
+    "file": "fysyo_k22.pdf"
+  },
+  {
+    "id": "2022-s",
+    "year": 2022,
+    "season": "s",
+    "sourceUrl": "https://yle.fi/a/20-10002855",
+    "examUrl": "https://yle.fi/plus/abitreenit/2022/Syksy/2022-09-22_FY_fi/index.html",
+    "gradingUrl": null,
+    "file": "fysyo_s22.pdf"
+  },
+  {
+    "id": "2023-k",
+    "year": 2023,
+    "season": "k",
+    "sourceUrl": "https://yle.fi/a/20-10004246",
+    "examUrl": "https://yle.fi/plus/abitreenit/2023/kevat/2023-03-24_FY_fi/index.html",
+    "gradingUrl": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html",
+    "file": "fysyo_k23.pdf"
+  },
+  {
+    "id": "2023-s",
+    "year": 2023,
+    "season": "s",
+    "sourceUrl": "https://yle.fi/a/20-10005233",
+    "examUrl": "https://yle.fi/plus/abitreenit/2023/syksy/fysiikka_fi/index.html",
+    "gradingUrl": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html",
+    "file": "fysyo_s23.pdf"
+  },
+  {
+    "id": "2024-k",
+    "year": 2024,
+    "season": "k",
+    "sourceUrl": "https://yle.fi/a/20-10006213",
+    "examUrl": "https://yle.fi/plus/abitreenit/2024/kevat/fysiikka/index.html",
+    "gradingUrl": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html",
+    "file": "fysyo_k24.pdf"
+  },
+  {
+    "id": "2024-s",
+    "year": 2024,
+    "season": "s",
+    "sourceUrl": "https://yle.fi/a/20-10006828",
+    "examUrl": "https://yle.fi/plus/abitreenit/2024/syksy/fysiikka/fysiikka/index.html",
+    "gradingUrl": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html",
+    "file": "fysyo_s24.pdf"
+  },
+  {
+    "id": "2025-k",
+    "year": 2025,
+    "season": "k",
+    "sourceUrl": "https://yle.fi/a/20-10008208",
+    "examUrl": "https://yle.fi/plus/abitreenit/2025/kevat/fysiikka/index.html",
+    "gradingUrl": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html",
+    "file": "fysyo_k25.pdf"
+  },
+  {
+    "id": "2025-s",
+    "year": 2025,
+    "season": "s",
+    "sourceUrl": "https://yle.fi/a/20-10008805",
+    "examUrl": "https://yle.fi/plus/abitreenit/2025/syksy/fysiikka/index.html",
+    "gradingUrl": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html",
+    "file": "fysyo_s25.pdf"
+  },
+  {
+    "id": "2026-k",
+    "year": 2026,
+    "season": "k",
+    "sourceUrl": "https://yle.fi/a/20-10009103",
+    "examUrl": "https://yle.fi/plus/abitreenit/2026/kevat/fysiikka/index.html",
+    "gradingUrl": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_FY_fi/grading-instructions.html",
+    "file": "fysyo_k26.pdf"
+  },
+  {
+    "id": "2026-s",
+    "year": 2026,
+    "season": "s",
+    "sourceUrl": "https://yle.fi/a/74-20233335",
+    "examUrl": "https://yle.fi/plus/abitreenit/2026/syksy/fysiikka/index.html",
+    "gradingUrl": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html",
+    "file": "fysyo_s26.pdf"
+  }
+]

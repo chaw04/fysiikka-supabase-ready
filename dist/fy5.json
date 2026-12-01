@@ -1,0 +1,1836 @@
+{
+  "courseNumber": 5,
+  "sampleTopic": "fy5-waves",
+  "groups": [
+    {
+      "fi": "Tasapaino, ympyräliike ja gravitaatio",
+      "en": "Equilibrium, circular motion and gravity"
+    },
+    {
+      "fi": "Harmoninen värähtely",
+      "en": "Harmonic oscillation"
+    },
+    {
+      "fi": "Aallot ja ääni",
+      "en": "Waves and sound"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fy5-torque",
+      "group": 0,
+      "title": {
+        "fi": "Voiman momentti ja tasapaino",
+        "en": "Torque and equilibrium"
+      },
+      "summary": {
+        "fi": "Ovenkahvan paikka vaikuttaa siihen, kuinka suuri voima oven avaamiseen tarvitaan.",
+        "en": "The position of a door handle changes the force needed to open the door."
+      },
+      "minutes": 6,
+      "readingReference": {
+        "document": "FY -05 (2).pdf",
+        "pages": "1–2"
+      },
+      "explanationSources": [
+        {
+          "document": "FY -05 (2).pdf",
+          "pages": "1–2"
+        },
+        {
+          "document": "FY5 OPPIKIRJATEKSTI 2021 (1).pdf",
+          "pages": "11–19"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fi": "Mistä etäisyys mitataan?",
+            "en": "Which distance matters?"
+          },
+          "body": {
+            "fi": "Piirrä saranan kohdalle piste ja jatka voiman vaikutussuoraa. Lyhin etäisyys pisteestä suoraan on voiman varsi. Sama työntö pyörittää ovea tehokkaimmin, kun työnnät kaukaa saranasta kohtisuoraan ovea vasten.",
+            "en": "Mark the hinge and extend the line along which you push. The shortest distance from the hinge to that line is the moment arm. The same push turns the door most effectively far from the hinge and perpendicular to the door."
+          }
+        },
+        {
+          "title": {
+            "fi": "Ennusta ennen laskua",
+            "en": "Predict before calculating"
+          },
+          "body": {
+            "fi": "Mitä tapahtuu, jos työnnät kahvaa suoraan kohti saranaa? Vaikutussuora kulkee akselin kautta. Varsi on nolla, vaikka käsi on kaukana saranasta.",
+            "en": "What if you push the handle directly towards the hinge? The line of action goes through the axis. Its moment arm is zero even though your hand is far from the hinge."
+          }
+        }
+      ],
+      "concepts": [
+        {
+          "title": {
+            "fi": "Painopiste",
+            "en": "Centre of gravity"
+          },
+          "body": {
+            "fi": "Tasaisessa painovoimakentässä painon momentin voi laskea ikään kuin koko paino vaikuttaisi painopisteessä.",
+            "en": "In a uniform gravitational field, use the centre of gravity as the point of application of the total weight."
+          }
+        },
+        {
+          "title": {
+            "fi": "Kaksi tasapainoehtoa",
+            "en": "Two balance conditions"
+          },
+          "body": {
+            "fi": "Tarkista sekä voimien summa että momenttien summa saman akselin suhteen. Voimapari voi pyörittää kappaletta, vaikka voimien summa olisi nolla.",
+            "en": "Check both the net force and the net moment about the same axis. A pair of opposite forces on different lines can turn an object even when their sum is zero."
+          }
+        }
+      ],
+      "warning": {
+        "fi": "Mittaa kohtisuora etäisyys vaikutussuoraan. Vinossa vedossa se on kahvan pituutta pienempi.",
+        "en": "Measure perpendicular to the line of action. For an oblique pull the moment arm is shorter than the handle."
+      },
+      "formulaCards": [
+        {
+          "id": "fy5-moment",
+          "title": {
+            "fi": "Voiman momentin suuruus",
+            "en": "Magnitude of torque"
+          },
+          "tex": "M_A=Fr=Fx\\sin\\alpha",
+          "document": "FY -05 (2).pdf",
+          "pages": "1",
+          "conditions": {
+            "fi": "Momentti pisteen A suhteen. Käytä kiertosuuntaa etumerkin valintaan.",
+            "en": "Take the moment about A. Use the sense of rotation to assign its sign."
+          },
+          "symbols": [
+            {
+              "symbol": "M_A",
+              "meaning": {
+                "fi": "momentti pisteen A suhteen",
+                "en": "torque about A"
+              },
+              "unit": "N·m"
+            },
+            {
+              "symbol": "F",
+              "meaning": {
+                "fi": "voiman suuruus",
+                "en": "force magnitude"
+              },
+              "unit": "N"
+            },
+            {
+              "symbol": "r",
+              "meaning": {
+                "fi": "voiman varsi",
+                "en": "perpendicular moment arm"
+              },
+              "unit": "m"
+            },
+            {
+              "symbol": "x",
+              "meaning": {
+                "fi": "etäisyys akselista voiman vaikutuspisteeseen",
+                "en": "distance from axis to application point"
+              },
+              "unit": "m"
+            },
+            {
+              "symbol": "\\alpha",
+              "meaning": {
+                "fi": "paikkavektorin ja voiman välinen kulma",
+                "en": "angle between force and position vector"
+              },
+              "unit": "°"
+            }
+          ]
+        }
+      ],
+      "example": {
+        "title": {
+          "fi": "Kevyt tasapainolauta",
+          "en": "Balancing a light beam"
+        },
+        "prompt": {
+          "fi": "Lautaa painaa 120 N:n voima 0,30 m tukipisteen vasemmalla puolella. Kuinka suuri alaspäin suuntautuva voima tarvitaan oikealle 0,60 m:n päähän?",
+          "en": "A downward force of 120 N acts 0.30 m to the left of a pivot. What downward force balances it 0.60 m to the right?"
+        },
+        "steps": [
+          {
+            "text": {
+              "fi": "Valitse akseliksi tukipiste. Tuen omalla voimalla ei ole momenttia tämän akselin suhteen.",
+              "en": "Take moments about the pivot. The support force has zero moment about this axis."
+            }
+          },
+          {
+            "text": {
+              "fi": "Vasemman puolen momentti on 36 N·m. Oikealle tarvitaan 36 N·m / 0,60 m.",
+              "en": "The left moment is 36 N·m. Divide that by the right arm of 0.60 m."
+            }
+          }
+        ],
+        "answer": {
+          "fi": "60 N alaspäin.",
+          "en": "60 N downward."
+        }
+      },
+      "questions": [
+        {
+          "id": "fy5-torque-explain",
+          "kind": "written",
+          "prompt": {
+            "fi": "Tasapainossa olevan laudan oikea voima siirretään puolta lähemmäksi tukea. Miten voiman on muututtava?",
+            "en": "The right force on a balanced beam is moved halfway towards the support. How must it change?"
+          },
+          "solution": {
+            "fi": "Voiman on kaksinkertaistuttava, jotta sen momentti säilyy.",
+            "en": "It must double to keep its moment unchanged."
+          },
+          "rubric": []
+        }
+      ],
+      "figureIds": [
+        "fy5-torque-diagram"
+      ]
+    },
+    {
+      "id": "fy5-circular",
+      "group": 0,
+      "title": {
+        "fi": "Ympyräliike ja pyörimisnopeus",
+        "en": "Circular motion and rotation rate"
+      },
+      "summary": {
+        "fi": "Tasaisessa ympyräliikkeessä vauhti säilyy, mutta nopeuden suunta muuttuu.",
+        "en": "In uniform circular motion speed stays constant while velocity turns."
+      },
+      "minutes": 6,
+      "readingReference": {
+        "document": "FY -05 (2).pdf",
+        "pages": "3–6"
+      },
+      "explanationSources": [
+        {
+          "document": "FY -05 (2).pdf",
+          "pages": "3–6"
+        },
+        {
+          "document": "FY -05 chapter 4-5 (1).pdf",
+          "pages": "8–9"
+        },
+        {
+          "document": "FY5 OPPIKIRJATEKSTI 2021 (1).pdf",
+          "pages": "21–27"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fi": "Mihin suuntaan kiekko lähtee?",
+            "en": "Which way will the puck go?"
+          },
+          "body": {
+            "fi": "Kuvittele kitkattomalla pöydällä narun varassa kiertävä kiekko. Naru vetää kiekkoa kohti keskustaa. Jos naru katkeaa, kiekko jatkaa katkeamishetken tangentin suuntaan.",
+            "en": "Picture a puck circling on a frictionless table, held by a string. Tension bends its path towards the centre. When the string breaks, it travels along the tangent it had at that instant."
+          }
+        },
+        {
+          "title": {
+            "fi": "Kierros vai radiaani?",
+            "en": "Turns or radians?"
+          },
+          "body": {
+            "fi": "Pyörimisnopeus kertoo kierrokset sekunnissa. Kulmanopeus kertoo samassa ajassa kierretyn kulman radiaaneina. Yksi kokonainen kierros vastaa kahta piitä radiaania.",
+            "en": "Rotation rate counts turns per second. Angular speed measures the angle swept per second in radians. One whole turn is two pi radians."
+          }
+        }
+      ],
+      "concepts": [
+        {
+          "title": {
+            "fi": "Normaalikiihtyvyys",
+            "en": "Normal acceleration"
+          },
+          "body": {
+            "fi": "Kiihtyvyyden tämä osa muuttaa nopeuden suuntaa ja osoittaa kohti radan kaarevuuskeskipistettä.",
+            "en": "This component of acceleration turns the velocity and points towards the centre of curvature."
+          }
+        }
+      ],
+      "warning": {
+        "fi": "Piirrä voimakuvioon ne todelliset voimat, jotka aiheuttavat kiihtyvyyden kohti keskustaa. Erillisen keskihakuvoiman lisääminen laskisi vaikutuksen kahdesti.",
+        "en": "Identify the actual forces producing the inward acceleration. Adding an extra centripetal force would count their effect twice."
+      },
+      "formulaCards": [
+        {
+          "id": "fy5-normal",
+          "title": {
+            "fi": "Normaalikiihtyvyys",
+            "en": "Normal acceleration"
+          },
+          "tex": "a_n=\\frac{v^2}{r}",
+          "document": "FY -05 (2).pdf",
+          "pages": "6",
+          "conditions": {
+            "fi": "Käytä ratanopeutta ja ympyräradan sädettä.",
+            "en": "Use the speed along the circle and its radius."
+          },
+          "symbols": [
+            {
+              "symbol": "a_n",
+              "meaning": {
+                "fi": "normaalikiihtyvyys",
+                "en": "normal acceleration"
+              },
+              "unit": "m/s²"
+            },
+            {
+              "symbol": "v",
+              "meaning": {
+                "fi": "ratanopeus",
+                "en": "speed along path"
+              },
+              "unit": "m/s"
+            },
+            {
+              "symbol": "r",
+              "meaning": {
+                "fi": "radan säde",
+                "en": "radius"
+              },
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "id": "fy5-turns",
+          "title": {
+            "fi": "Pyörimisnopeus ja kulmanopeus",
+            "en": "Rotation rate and angular speed"
+          },
+          "tex": "n=\\frac{N}{\\Delta t}=\\frac{1}{T},\\qquad \\omega=2\\pi n",
+          "document": "FY -05 chapter 4-5 (1).pdf",
+          "pages": "8–9",
+          "conditions": {
+            "fi": "Tasainen pyöriminen.",
+            "en": "Steady rotation."
+          },
+          "symbols": [
+            {
+              "symbol": "n",
+              "meaning": {
+                "fi": "pyörimisnopeus",
+                "en": "rotation rate"
+              },
+              "unit": "1/s"
+            },
+            {
+              "symbol": "N",
+              "meaning": {
+                "fi": "kierrosten lukumäärä",
+                "en": "number of turns"
+              },
+              "unit": "1"
+            },
+            {
+              "symbol": "\\Delta t",
+              "meaning": {
+                "fi": "aikaväli",
+                "en": "time interval"
+              },
+              "unit": "s"
+            },
+            {
+              "symbol": "T",
+              "meaning": {
+                "fi": "kierrosaika",
+                "en": "period"
+              },
+              "unit": "s"
+            },
+            {
+              "symbol": "\\omega",
+              "meaning": {
+                "fi": "kulmanopeus",
+                "en": "angular speed"
+              },
+              "unit": "rad/s"
+            }
+          ]
+        }
+      ],
+      "example": {
+        "title": {
+          "fi": "Pyöräilijä kaarteessa",
+          "en": "A cyclist on a bend"
+        },
+        "prompt": {
+          "fi": "Pyöräilijä ajaa 10 m:n säteistä kaarretta nopeudella 5,0 m/s. Kuinka suuri on normaalikiihtyvyys?",
+          "en": "A cyclist takes a bend of radius 10 m at 5.0 m/s. Find the normal acceleration."
+        },
+        "steps": [
+          {
+            "text": {
+              "fi": "Nopeus on radan tangentin suuntainen. Kiihtyvyys suuntautuu sisäänpäin.",
+              "en": "Velocity is tangent to the path. The acceleration points inwards."
+            }
+          },
+          {
+            "text": {
+              "fi": "Korota 5,0 m/s toiseen potenssiin ja jaa tulos 10 metrillä.",
+              "en": "Square 5.0 m/s and divide by 10 m."
+            }
+          }
+        ],
+        "answer": {
+          "fi": "2,5 m/s² kohti keskipistettä.",
+          "en": "2.5 m/s² towards the centre."
+        }
+      },
+      "questions": [
+        {
+          "id": "fy5-circular-explain",
+          "kind": "written",
+          "prompt": {
+            "fi": "Nopeus kaksinkertaistuu samassa kaarteessa. Kuinka monta kertaa suurempi kiihtyvyys tarvitaan?",
+            "en": "Speed doubles on the same bend. By what factor must acceleration increase?"
+          },
+          "solution": {
+            "fi": "Nelinkertainen, koska nopeus on yhtälössä toisessa potenssissa ja säde pysyy samana.",
+            "en": "Fourfold, because speed is squared and the radius is unchanged."
+          },
+          "rubric": []
+        }
+      ],
+      "figureIds": [
+        "fy5-circular-diagram"
+      ]
+    },
+    {
+      "id": "fy5-gravity",
+      "group": 0,
+      "title": {
+        "fi": "Gravitaatio, kiertorata ja painottomuus",
+        "en": "Gravitation, orbits and weightlessness"
+      },
+      "summary": {
+        "fi": "Satelliitti putoaa kohti Maata samalla kun se liikkuu sivusuunnassa Maan ympäri.",
+        "en": "A satellite falls towards Earth while its sideways motion carries it around the planet."
+      },
+      "minutes": 6,
+      "readingReference": {
+        "document": "FY -05 chapter 4-5 (1).pdf",
+        "pages": "1–7, 13–14"
+      },
+      "explanationSources": [
+        {
+          "document": "FY -05 chapter 4-5 (1).pdf",
+          "pages": "1–7, 13–14"
+        },
+        {
+          "document": "FY5 OPPIKIRJATEKSTI 2021 (1).pdf",
+          "pages": "29–38"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fi": "Kaksi massaa, kaksi voimaa",
+            "en": "Two masses, two forces"
+          },
+          "body": {
+            "fi": "Maa vetää satelliittia ja satelliitti Maata yhtä voimakkaasti. Voimat kohdistuvat eri kappaleisiin. Maan suuren massan vuoksi sen kiihtyvyys on paljon pienempi.",
+            "en": "Earth pulls on the satellite and the satellite pulls equally hard on Earth. The forces act on different bodies. Earth accelerates much less because its mass is much greater."
+          }
+        },
+        {
+          "title": {
+            "fi": "Mitä vaaka mittaa?",
+            "en": "What does a scale read?"
+          },
+          "body": {
+            "fi": "Astronautti ja vaaka putoavat radalla yhdessä. Vaaka ei joudu kannattelemaan astronauttia, joten lukema on nolla. Gravitaatio antaa silti ympyräradan vaatiman kiihtyvyyden.",
+            "en": "An astronaut and a scale fall together in orbit. The scale does not have to support the astronaut, so its reading is zero. Gravity still provides the acceleration needed to follow the orbit."
+          }
+        }
+      ],
+      "concepts": [
+        {
+          "title": {
+            "fi": "Etäisyys keskipisteestä",
+            "en": "Centre-to-centre distance"
+          },
+          "body": {
+            "fi": "Lisää korkeus planeetan säteeseen, kun lasket kappaleen etäisyyttä planeetan keskipisteestä.",
+            "en": "Add altitude to the planetary radius to get the distance from the planet’s centre."
+          }
+        }
+      ],
+      "warning": {
+        "fi": "Painottomaksi itsensä kokeva avaruuslentäjä on yhä gravitaation vaikutuksessa.",
+        "en": "An astronaut who feels weightless still experiences gravity."
+      },
+      "formulaCards": [
+        {
+          "id": "fy5-gravity-force",
+          "title": {
+            "fi": "Newtonin gravitaatiolaki",
+            "en": "Newton’s law of gravitation"
+          },
+          "tex": "F=\\gamma\\frac{m_1m_2}{r^2}",
+          "document": "FY -05 chapter 4-5 (1).pdf",
+          "pages": "1",
+          "conditions": {
+            "fi": "Pistemassat tai pallosymmetriset kappaleet niiden ulkopuolella.",
+            "en": "Point masses or non-overlapping spherically symmetric bodies."
+          },
+          "symbols": [
+            {
+              "symbol": "F",
+              "meaning": {
+                "fi": "gravitaatiovoiman suuruus",
+                "en": "gravitational force magnitude"
+              },
+              "unit": "N"
+            },
+            {
+              "symbol": "\\gamma",
+              "meaning": {
+                "fi": "gravitaatiovakio",
+                "en": "gravitational constant"
+              },
+              "unit": "N·m²/kg²"
+            },
+            {
+              "symbol": "m_1,m_2",
+              "meaning": {
+                "fi": "massat",
+                "en": "masses"
+              },
+              "unit": "kg"
+            },
+            {
+              "symbol": "r",
+              "meaning": {
+                "fi": "keskipisteiden etäisyys",
+                "en": "centre-to-centre distance"
+              },
+              "unit": "m"
+            }
+          ]
+        }
+      ],
+      "example": {
+        "title": {
+          "fi": "Korkeuden vaikutus",
+          "en": "Effect of altitude"
+        },
+        "prompt": {
+          "fi": "Maan säde on 6 370 km. Missä korkeudessa gravitaatiovoima on neljäsosa pinta-arvosta?",
+          "en": "Earth’s radius is 6,370 km. At what altitude is gravity on the same object one quarter of its surface value?"
+        },
+        "steps": [
+          {
+            "text": {
+              "fi": "Voima heikkenee etäisyyden neliön käänteisluvun mukaisesti. Neljäsosa saadaan kaksinkertaisella etäisyydellä.",
+              "en": "Force decreases with the inverse square of distance. Double the centre-to-centre distance to get one quarter."
+            }
+          },
+          {
+            "text": {
+              "fi": "Etäisyys keskustasta on kaksi Maan sädettä. Vähennä yksi säde saadaksesi korkeuden.",
+              "en": "The distance from the centre is two Earth radii. Subtract one radius to obtain altitude."
+            }
+          }
+        ],
+        "answer": {
+          "fi": "6 370 km pinnasta.",
+          "en": "6,370 km above the surface."
+        }
+      },
+      "questions": [
+        {
+          "id": "fy5-gravity-explain",
+          "kind": "written",
+          "prompt": {
+            "fi": "Jos satelliitin massa kaksinkertaistuu samalla radalla, mitä tapahtuu gravitaatiovoimalle ja kiihtyvyydelle?",
+            "en": "If a satellite’s mass doubles at the same position, what happens to gravitational force and acceleration?"
+          },
+          "solution": {
+            "fi": "Voima kaksinkertaistuu. Kiihtyvyys säilyy, sillä kiihdytettävä massakin kaksinkertaistuu.",
+            "en": "The force doubles. The acceleration stays the same because the mass being accelerated doubles too."
+          },
+          "rubric": []
+        }
+      ],
+      "figureIds": [
+        "fy5-gravity-diagram"
+      ]
+    },
+    {
+      "id": "fy5-spring",
+      "group": 1,
+      "title": {
+        "fi": "Palauttava voima ja harmoninen värähtely",
+        "en": "Restoring force and harmonic oscillation"
+      },
+      "summary": {
+        "fi": "Kun vaunu ohittaa tasapainoaseman, se jatkaa liikettään hitauden vuoksi.",
+        "en": "A cart passes through equilibrium because it already has speed."
+      },
+      "minutes": 6,
+      "readingReference": {
+        "document": "FY -05 chapter 4-5 (1).pdf",
+        "pages": "10–12"
+      },
+      "explanationSources": [
+        {
+          "document": "FY -05 chapter 4-5 (1).pdf",
+          "pages": "10–12"
+        },
+        {
+          "document": "From Chapter 7 (1).pdf",
+          "pages": "1–4"
+        },
+        {
+          "document": "FY5 OPPIKIRJATEKSTI 2021 (1).pdf",
+          "pages": "51–57"
+        },
+        {
+          "document": "jousi.pdf",
+          "pages": "4"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fi": "Miksi vaunu palaa?",
+            "en": "Why does the cart return?"
+          },
+          "body": {
+            "fi": "Vedä vaakajouseen kiinnitettyä vaunua oikealle ja päästä se irti. Jousi vetää vasemmalle. Tasapainoasemassa voima hetkellisesti häviää, mutta vaunulla on silloin suurin vauhti. Toisella puolella jousi hidastaa vaunua.",
+            "en": "Pull a horizontal spring cart to the right and release it. The spring pulls left. Its force momentarily vanishes at equilibrium, where the cart has its greatest speed. Beyond equilibrium the spring slows the cart."
+          }
+        },
+        {
+          "title": {
+            "fi": "Yksi kokonainen värähdys",
+            "en": "One complete oscillation"
+          },
+          "body": {
+            "fi": "Aloita ajanotto oikeasta ääriasemasta. Vasempaan ääriasemaan kuluu puoli jaksoa ja takaisin oikealle toinen puoli. Jaksonaika kertoo ajan ja taajuus jaksojen määrän sekunnissa.",
+            "en": "Start timing at the right turning point. Reaching the left turning point takes half a period and returning takes another half. Period measures time per cycle and frequency counts cycles per second."
+          }
+        }
+      ],
+      "concepts": [
+        {
+          "title": {
+            "fi": "Amplitudi",
+            "en": "Amplitude"
+          },
+          "body": {
+            "fi": "Amplitudi on etäisyys keskeltä ääriasemaan. Ääriasemien väli on kaksi amplitudia.",
+            "en": "Amplitude is the distance from the middle to a turning point. The turning points are two amplitudes apart."
+          }
+        }
+      ],
+      "warning": {
+        "fi": "Jousen venymä mitataan lepopituudesta. Pystysuuntaisen värähtelyn poikkeama mitataan kuormitetusta tasapainoasemasta.",
+        "en": "Spring extension is measured from natural length. Displacement in vertical oscillation is measured from the loaded equilibrium."
+      },
+      "formulaCards": [
+        {
+          "id": "fy5-hooke",
+          "title": {
+            "fi": "Harmoninen voima",
+            "en": "Harmonic restoring force"
+          },
+          "tex": "\\vec F=-k\\vec x",
+          "document": "FY -05 chapter 4-5 (1).pdf",
+          "pages": "10",
+          "conditions": {
+            "fi": "Lineaarinen jousi. Vaakaliikkeessä poikkeama mitataan tasapainosta.",
+            "en": "Linear spring. In horizontal motion measure displacement from equilibrium."
+          },
+          "symbols": [
+            {
+              "symbol": "\\vec F",
+              "meaning": {
+                "fi": "palauttava voima",
+                "en": "restoring force"
+              },
+              "unit": "N"
+            },
+            {
+              "symbol": "k",
+              "meaning": {
+                "fi": "jousivakio",
+                "en": "spring constant"
+              },
+              "unit": "N/m"
+            },
+            {
+              "symbol": "\\vec x",
+              "meaning": {
+                "fi": "poikkeama",
+                "en": "displacement"
+              },
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "id": "fy5-period",
+          "title": {
+            "fi": "Jousen ja heilurin jaksonaika",
+            "en": "Spring and pendulum periods"
+          },
+          "tex": "T=2\\pi\\sqrt{\\frac{m}{k}},\\qquad T=2\\pi\\sqrt{\\frac{l}{g}}",
+          "document": "From Chapter 7 (1).pdf",
+          "pages": "3",
+          "conditions": {
+            "fi": "Ensimmäinen malli: kevyt lineaarinen jousi. Toinen: kevyt lanka, pieni heilahduskulma ja pistemäinen punnus.",
+            "en": "First model: a light linear spring. Second: a light string, a point bob and small swings."
+          },
+          "symbols": [
+            {
+              "symbol": "T",
+              "meaning": {
+                "fi": "jaksonaika",
+                "en": "period"
+              },
+              "unit": "s"
+            },
+            {
+              "symbol": "m",
+              "meaning": {
+                "fi": "värähtelevä massa",
+                "en": "oscillating mass"
+              },
+              "unit": "kg"
+            },
+            {
+              "symbol": "k",
+              "meaning": {
+                "fi": "jousivakio",
+                "en": "spring constant"
+              },
+              "unit": "N/m"
+            },
+            {
+              "symbol": "l",
+              "meaning": {
+                "fi": "heilurin pituus",
+                "en": "pendulum length"
+              },
+              "unit": "m"
+            },
+            {
+              "symbol": "g",
+              "meaning": {
+                "fi": "putoamiskiihtyvyys",
+                "en": "gravitational acceleration"
+              },
+              "unit": "m/s²"
+            }
+          ]
+        },
+        {
+          "id": "fy5-frequency",
+          "title": {
+            "fi": "Taajuus",
+            "en": "Frequency"
+          },
+          "tex": "f=\\frac{1}{T}",
+          "document": "From Chapter 7 (1).pdf",
+          "pages": "2",
+          "conditions": {
+            "fi": "Liike toistuu jaksoittain.",
+            "en": "The motion repeats periodically."
+          },
+          "symbols": [
+            {
+              "symbol": "f",
+              "meaning": {
+                "fi": "taajuus",
+                "en": "frequency"
+              },
+              "unit": "Hz"
+            },
+            {
+              "symbol": "T",
+              "meaning": {
+                "fi": "jaksonaika",
+                "en": "period"
+              },
+              "unit": "s"
+            }
+          ]
+        }
+      ],
+      "example": {
+        "title": {
+          "fi": "Vaunu ääriasemassa",
+          "en": "A cart at a turning point"
+        },
+        "prompt": {
+          "fi": "Vaakajousen jousivakio on 40 N/m. Vaunu päästetään levosta 5,0 cm tasapainoaseman oikealta puolelta. Mikä voima vaikuttaa vaakasuunnassa?",
+          "en": "A horizontal spring has stiffness 40 N/m. A cart is released 5.0 cm right of equilibrium. What horizontal force acts on it?"
+        },
+        "steps": [
+          {
+            "text": {
+              "fi": "Valitse oikea positiiviseksi ja muuta poikkeama metreiksi: +0,050 m.",
+              "en": "Choose right as positive and convert displacement to +0.050 m."
+            }
+          },
+          {
+            "text": {
+              "fi": "Kerro jousivakio poikkeamalla ja ota vastakkainen merkki.",
+              "en": "Multiply stiffness by displacement and reverse the sign."
+            }
+          }
+        ],
+        "answer": {
+          "fi": "2,0 N vasemmalle.",
+          "en": "2.0 N to the left."
+        }
+      },
+      "questions": [
+        {
+          "id": "fy5-spring-explain",
+          "kind": "written",
+          "prompt": {
+            "fi": "Miten jaksonaika muuttuu, jos jousen varassa oleva massa nelinkertaistuu?",
+            "en": "How does the period change if the oscillating mass is quadrupled?"
+          },
+          "solution": {
+            "fi": "Se kaksinkertaistuu, sillä jaksonaika on verrannollinen massan neliöjuureen.",
+            "en": "It doubles because period is proportional to the square root of mass."
+          },
+          "rubric": []
+        }
+      ],
+      "figureIds": [
+        "fy5-spring-diagram",
+        "fy5-spring-phase"
+      ]
+    },
+    {
+      "id": "fy5-oscillation-energy",
+      "group": 1,
+      "title": {
+        "fi": "Värähtelyn energia, vaimeneminen ja resonanssi",
+        "en": "Oscillation energy, damping and resonance"
+      },
+      "summary": {
+        "fi": "Keinussa oikein ajoitettu työntö kasvattaa heilahdusta kierros kierrokselta.",
+        "en": "A push timed to a swing can increase its amplitude cycle after cycle."
+      },
+      "minutes": 6,
+      "readingReference": {
+        "document": "From Chapter 7 (1).pdf",
+        "pages": "5, 7–9"
+      },
+      "explanationSources": [
+        {
+          "document": "From Chapter 7 (1).pdf",
+          "pages": "5, 7–9"
+        },
+        {
+          "document": "FY5 OPPIKIRJATEKSTI 2021 (1).pdf",
+          "pages": "54–57, 68–72"
+        },
+        {
+          "document": "jousi.pdf",
+          "pages": "7"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fi": "Seuraa energiaa",
+            "en": "Follow the energy"
+          },
+          "body": {
+            "fi": "Vaakajousen ääriasemassa vaunu pysähtyy hetkeksi ja jousen potentiaalienergia on suurimmillaan. Keskellä jousi on lepopituudessaan ja liike-energia on suurimmillaan. Vaimennus pienentää mekaanista energiaa vähitellen.",
+            "en": "At a turning point the horizontal cart stops momentarily and spring energy is greatest. At the centre the spring is at its natural length and kinetic energy is greatest. Damping gradually reduces mechanical energy."
+          }
+        },
+        {
+          "title": {
+            "fi": "Milloin työntö lisää energiaa?",
+            "en": "When does a push add energy?"
+          },
+          "body": {
+            "fi": "Liikkeen suuntainen työntö tekee positiivista työtä. Kun toistuva pakote on lähellä ominaistaajuutta, energiaa voi siirtyä tehokkaasti monen jakson ajan. Häviöt rajoittavat saavutettavaa amplitudia.",
+            "en": "A push along the motion does positive work. A repeated drive close to the natural frequency can transfer energy efficiently over many cycles. Losses limit the amplitude reached."
+          }
+        }
+      ],
+      "concepts": [
+        {
+          "title": {
+            "fi": "Ominaistaajuus",
+            "en": "Natural frequency"
+          },
+          "body": {
+            "fi": "Anna systeemille lyhyt alkusysäys ja jätä se värähtelemään vapaasti. Näin havaittu taajuus kertoo vapaasta värähtelystä.",
+            "en": "Disturb the system briefly and let it oscillate freely. The observed rhythm describes its free oscillation."
+          }
+        }
+      ],
+      "warning": {
+        "fi": "Ääriasemassa nopeus on nolla vain hetkellisesti. Palauttava voima saa liikkeen kääntymään.",
+        "en": "Speed is zero only momentarily at a turning point. The restoring force reverses the motion."
+      },
+      "formulaCards": [
+        {
+          "id": "fy5-spring-energy",
+          "title": {
+            "fi": "Jousen potentiaalienergia",
+            "en": "Elastic potential energy"
+          },
+          "tex": "E_{\\mathrm p}=\\frac12 kx^2",
+          "document": "From Chapter 7 (1).pdf",
+          "pages": "7–8",
+          "conditions": {
+            "fi": "Venymä tai puristuma mitataan lineaarisen jousen lepopituudesta.",
+            "en": "Measure extension or compression from the natural length of a linear spring."
+          },
+          "symbols": [
+            {
+              "symbol": "E_{\\mathrm p}",
+              "meaning": {
+                "fi": "jousen potentiaalienergia",
+                "en": "elastic potential energy"
+              },
+              "unit": "J"
+            },
+            {
+              "symbol": "k",
+              "meaning": {
+                "fi": "jousivakio",
+                "en": "spring constant"
+              },
+              "unit": "N/m"
+            },
+            {
+              "symbol": "x",
+              "meaning": {
+                "fi": "venymä tai puristuma",
+                "en": "extension or compression"
+              },
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "id": "fy5-oscillator-total",
+          "title": {
+            "fi": "Harmonisen värähtelijän mekaaninen energia",
+            "en": "Mechanical energy of a harmonic oscillator"
+          },
+          "tex": "E_{\\mathrm{kok}}=E_{\\mathrm k}+E_{\\mathrm p},\\qquad \\frac12 kA^2=\\frac12 mv_x^2+\\frac12 kx^2",
+          "document": "From Chapter 7 (1).pdf",
+          "pages": "10",
+          "conditions": {
+            "fi": "Eristetty vaakasuuntainen jousi–massa-systeemi ja lineaarinen jousi.",
+            "en": "Isolated horizontal mass–spring system with a linear spring."
+          },
+          "symbols": [
+            {
+              "symbol": "E_{\\mathrm{kok}},E_{\\mathrm k},E_{\\mathrm p}",
+              "meaning": {
+                "fi": "kokonais-, liike- ja potentiaalienergia",
+                "en": "total, kinetic and potential energy"
+              },
+              "unit": "J"
+            },
+            {
+              "symbol": "k",
+              "meaning": {
+                "fi": "jousivakio",
+                "en": "spring constant"
+              },
+              "unit": "N/m"
+            },
+            {
+              "symbol": "A,x",
+              "meaning": {
+                "fi": "amplitudi ja poikkeama",
+                "en": "amplitude and displacement"
+              },
+              "unit": "m"
+            },
+            {
+              "symbol": "m",
+              "meaning": {
+                "fi": "massa",
+                "en": "mass"
+              },
+              "unit": "kg"
+            },
+            {
+              "symbol": "v_x",
+              "meaning": {
+                "fi": "nopeus poikkeaman suunnassa",
+                "en": "velocity component along displacement axis"
+              },
+              "unit": "m/s"
+            }
+          ]
+        }
+      ],
+      "example": {
+        "title": {
+          "fi": "Kaksinkertainen amplitudi",
+          "en": "Doubling the amplitude"
+        },
+        "prompt": {
+          "fi": "Vaakasuoran jousen jousivakio on 100 N/m. Kuinka paljon energiaa on varastoitunut 0,10 m:n ääriasemassa? Entä 0,20 m:n?",
+          "en": "A horizontal spring has stiffness 100 N/m. How much energy is stored at turning points 0.10 m and 0.20 m from equilibrium?"
+        },
+        "steps": [
+          {
+            "text": {
+              "fi": "Ääriasemassa kaikki värähtelyn mekaaninen energia on jousessa.",
+              "en": "At a turning point all the oscillation’s mechanical energy is in the spring."
+            }
+          },
+          {
+            "text": {
+              "fi": "Ensimmäisessä tapauksessa puolet sadasta kerrotaan luvun 0,10 neliöllä. Toisessa poikkeaman neliö nelinkertaistuu.",
+              "en": "For the first case multiply half of 100 by 0.10 squared. In the second case the squared displacement quadruples."
+            }
+          }
+        ],
+        "answer": {
+          "fi": "0,50 J ja 2,0 J.",
+          "en": "0.50 J and 2.0 J."
+        }
+      },
+      "questions": [
+        {
+          "id": "fy5-oscillation-energy-explain",
+          "kind": "written",
+          "prompt": {
+            "fi": "Miksi keinun heilahdus pienenee, vaikka energia säilyy?",
+            "en": "Why does a swing slow down even though energy is conserved?"
+          },
+          "solution": {
+            "fi": "Ilmanvastus ja kitka muuttavat osan mekaanisesta energiasta systeemin ja ympäristön sisäenergiaksi.",
+            "en": "Air resistance and friction convert some mechanical energy into internal energy of the system and surroundings."
+          },
+          "rubric": []
+        }
+      ],
+      "figureIds": [
+        "fy5-oscillation-energy-diagram",
+        "fy5-spring-work"
+      ]
+    },
+    {
+      "id": "fy5-waves",
+      "group": 2,
+      "title": {
+        "fi": "Aaltoliike, vaihe ja aallonpituus",
+        "en": "Wave motion, phase and wavelength"
+      },
+      "summary": {
+        "fi": "Köyden merkki värähtelee paikallisesti samalla kun pulssi etenee sen ohi.",
+        "en": "A mark on a rope oscillates locally as a pulse passes it."
+      },
+      "minutes": 6,
+      "readingReference": {
+        "document": "FY -05Kpl9 (1).pdf",
+        "pages": "1–8"
+      },
+      "explanationSources": [
+        {
+          "document": "FY -05Kpl9 (1).pdf",
+          "pages": "1–8"
+        },
+        {
+          "document": "FY5 OPPIKIRJATEKSTI 2021 (1).pdf",
+          "pages": "58–60"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fi": "Mikä etenee?",
+            "en": "What travels?"
+          },
+          "body": {
+            "fi": "Heilauta narun päätä ylöspäin kerran. Häiriö kulkee narua pitkin, mutta naruun sidottu nauha liikkuu lähinnä ylös ja alas. Tämä on poikittainen pulssi. Ilmassa ääni etenee pitkittäisesti: ilmamolekyylit värähtelevät etenemissuunnan suuntaisesti.",
+            "en": "Flick a rope upward once. The disturbance moves along it, while a ribbon tied to the rope moves mainly up and down. This is a transverse pulse. Sound in air is longitudinal: air molecules oscillate parallel to the propagation direction."
+          }
+        },
+        {
+          "title": {
+            "fi": "Paikka vai aika vaaka-akselilla?",
+            "en": "Distance or time on the horizontal axis?"
+          },
+          "body": {
+            "fi": "Valokuvasta saat aallonpituuden mittaamalla kahden peräkkäisen harjan välin. Yhden pisteen liikettä ajan funktiona esittävästä kuvaajasta saat vastaavasta välistä jaksonajan.",
+            "en": "In a snapshot, the spacing between adjacent crests gives wavelength. On a time trace of one point, the spacing between successive peaks gives period."
+          }
+        }
+      ],
+      "concepts": [
+        {
+          "title": {
+            "fi": "Sama vaihe",
+            "en": "Same phase"
+          },
+          "body": {
+            "fi": "Samassa vaiheessa olevat pisteet ovat samassa kohdassa värähdyskiertoa ja liikkuvat samaan suuntaan. Pelkkä sama korkeus ei riitä.",
+            "en": "Points in phase occupy the same stage of the cycle and move in the same direction. Equal height alone is insufficient."
+          }
+        }
+      ],
+      "warning": {
+        "fi": "Aallon etenemisnopeus ja köyden yksittäisen pisteen värähtelynopeus kuvaavat eri liikkeitä.",
+        "en": "Wave speed and the instantaneous speed of a point on the rope describe different motions."
+      },
+      "formulaCards": [
+        {
+          "id": "fy5-wave-speed",
+          "title": {
+            "fi": "Aaltoliikkeen perusyhtälö",
+            "en": "Wave speed"
+          },
+          "tex": "v=f\\lambda",
+          "document": "FY -05Kpl9 (1).pdf",
+          "pages": "8",
+          "conditions": {
+            "fi": "Yhden jakson aikana jaksollinen aaltokuvio etenee yhden aallonpituuden.",
+            "en": "A periodic wave pattern travels one wavelength per period."
+          },
+          "symbols": [
+            {
+              "symbol": "v",
+              "meaning": {
+                "fi": "etenemisnopeus",
+                "en": "wave speed"
+              },
+              "unit": "m/s"
+            },
+            {
+              "symbol": "f",
+              "meaning": {
+                "fi": "taajuus",
+                "en": "frequency"
+              },
+              "unit": "Hz"
+            },
+            {
+              "symbol": "\\lambda",
+              "meaning": {
+                "fi": "aallonpituus",
+                "en": "wavelength"
+              },
+              "unit": "m"
+            }
+          ]
+        }
+      ],
+      "example": {
+        "title": {
+          "fi": "Viisi harjaa kuvassa",
+          "en": "Five crests in a snapshot"
+        },
+        "prompt": {
+          "fi": "Ensimmäisestä harjasta viidenteen on 1,20 m. Lähde värähtelee 4,0 kertaa sekunnissa. Laske etenemisnopeus.",
+          "en": "The first and fifth crests are 1.20 m apart. The source oscillates 4.0 times per second. Find wave speed."
+        },
+        "steps": [
+          {
+            "text": {
+              "fi": "Viiden harjan välissä on neljä kokonaista väliä. Yksi aallonpituus on 0,30 m.",
+              "en": "Five crests enclose four full gaps. Each wavelength is 0.30 m."
+            }
+          },
+          {
+            "text": {
+              "fi": "Aalto kulkee neljä tällaista väliä sekunnissa.",
+              "en": "The pattern advances four such gaps per second."
+            }
+          }
+        ],
+        "answer": {
+          "fi": "1,2 m/s.",
+          "en": "1.2 m/s."
+        }
+      },
+      "questions": [
+        {
+          "id": "fy5-waves-explain",
+          "kind": "written",
+          "prompt": {
+            "fi": "Taajuus kaksinkertaistuu ja aallon nopeus säilyy. Miten harjaväli muuttuu?",
+            "en": "Frequency doubles while wave speed stays fixed. What happens to crest spacing?"
+          },
+          "solution": {
+            "fi": "Harjaväli puolittuu. Seuraava harja syntyy puolta lyhyemmän ajan kuluttua.",
+            "en": "Crest spacing halves. The next crest is emitted after half the original time."
+          },
+          "rubric": []
+        }
+      ],
+      "figureIds": [
+        "fy5-waves-diagram"
+      ]
+    },
+    {
+      "id": "fy5-boundaries",
+      "group": 2,
+      "title": {
+        "fi": "Heijastuminen, taittuminen ja rajakulma",
+        "en": "Reflection, refraction and the critical angle"
+      },
+      "summary": {
+        "fi": "Rajapinnan kohdalla seuraa ensin aallon nopeutta ja vasta sitten sen suuntaa.",
+        "en": "At a boundary, track the change in wave speed before deciding which way the wave bends."
+      },
+      "minutes": 6,
+      "readingReference": {
+        "document": "FY -05Kpl9 (1).pdf",
+        "pages": "9–17"
+      },
+      "explanationSources": [
+        {
+          "document": "FY -05Kpl9 (1).pdf",
+          "pages": "9–17"
+        },
+        {
+          "document": "FY5 OPPIKIRJATEKSTI 2021 (1).pdf",
+          "pages": "60–64"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fi": "Aaltorintaman toinen reuna ensin",
+            "en": "One edge of a wavefront arrives first"
+          },
+          "body": {
+            "fi": "Kun vino aaltorintama saapuu hitaampaan alueeseen, sen toinen pää hidastuu ensin. Rintama kääntyy ja aallon etenemissuunta lähestyy rajapinnan normaalia. Paikallaan pysyvällä rajapinnalla harjat saapuvat ja lähtevät samaan tahtiin, joten taajuus säilyy.",
+            "en": "When an oblique wavefront enters a slower region, one end slows first. The front turns and propagation bends towards the boundary normal. At a stationary boundary crests arrive and leave at the same rate, so frequency stays fixed."
+          }
+        },
+        {
+          "title": {
+            "fi": "Milloin aalto voi kokonaisheijastua?",
+            "en": "When can total internal reflection occur?"
+          },
+          "body": {
+            "fi": "Heijastunut aalto tekee normaalin kanssa saman kulman kuin tuleva aalto. Hitaammasta nopeampaan väliaineeseen tultaessa taittunut aalto kääntyy normaalista poispäin. Rajakulmalla taittunut säde kulkee pintaa pitkin. Tätä suuremmilla kulmilla etenevää taittunutta aaltoa ei synny.",
+            "en": "The reflected ray makes the same angle to the normal as the incident ray. From a slower to a faster medium, the transmitted ray bends away from the normal. At the critical angle it travels along the boundary. Beyond that angle there is no propagating transmitted wave."
+          }
+        }
+      ],
+      "concepts": [
+        {
+          "title": {
+            "fi": "Normaali",
+            "en": "Normal"
+          },
+          "body": {
+            "fi": "Normaali on pintaa vastaan kohtisuora apusuora osumapisteessä. Sekä tulo- että taitekulma mitataan tästä suorasta.",
+            "en": "The normal is perpendicular to the boundary at the point of incidence. Both incident and refracted angles are measured from it."
+          }
+        }
+      ],
+      "warning": {
+        "fi": "Suoraan rajapintaan saapuvan aallon nopeus ja aallonpituus voivat muuttua, vaikka suunta säilyy.",
+        "en": "At normal incidence speed and wavelength can change while direction stays the same."
+      },
+      "formulaCards": [
+        {
+          "id": "fy5-refraction",
+          "title": {
+            "fi": "Taittumislaki",
+            "en": "Law of refraction"
+          },
+          "tex": "\\frac{\\sin\\alpha_1}{\\sin\\alpha_2}=\\frac{v_1}{v_2}=\\frac{\\lambda_1}{\\lambda_2}=n_{12}",
+          "document": "FY -05Kpl9 (1).pdf",
+          "pages": "14",
+          "conditions": {
+            "fi": "Paikallaan oleva rajapinta, sama taajuus, kulmat normaalista. Suhdelauseke edellyttää nollasta poikkeavia kulmia.",
+            "en": "Stationary boundary, fixed frequency, angles from normal. The ratio form requires nonzero angles."
+          },
+          "symbols": [
+            {
+              "symbol": "\\alpha_1,\\alpha_2",
+              "meaning": {
+                "fi": "tulo- ja taitekulma",
+                "en": "incident and refracted angle"
+              },
+              "unit": "°"
+            },
+            {
+              "symbol": "v_1,v_2",
+              "meaning": {
+                "fi": "etenemisnopeudet",
+                "en": "wave speeds"
+              },
+              "unit": "m/s"
+            },
+            {
+              "symbol": "\\lambda_1,\\lambda_2",
+              "meaning": {
+                "fi": "aallonpituudet",
+                "en": "wavelengths"
+              },
+              "unit": "m"
+            },
+            {
+              "symbol": "n_{12}",
+              "meaning": {
+                "fi": "nopeuksien suhde diojen järjestyksessä",
+                "en": "speed ratio in slide order"
+              },
+              "unit": "1"
+            }
+          ]
+        },
+        {
+          "id": "fy5-critical",
+          "title": {
+            "fi": "Rajakulma",
+            "en": "Critical angle"
+          },
+          "tex": "\\sin\\alpha_r=\\frac{v_1}{v_2}",
+          "document": "FY -05Kpl9 (1).pdf",
+          "pages": "16",
+          "conditions": {
+            "fi": "Toisessa aineessa suurempi nopeus. Rajakulmalla taitekulma on 90°.",
+            "en": "Speed is greater in the second medium. At the critical angle the refracted angle is 90°."
+          },
+          "symbols": [
+            {
+              "symbol": "\\alpha_r",
+              "meaning": {
+                "fi": "rajakulma",
+                "en": "critical angle"
+              },
+              "unit": "°"
+            },
+            {
+              "symbol": "v_1,v_2",
+              "meaning": {
+                "fi": "nopeus tuloaineessa ja toisessa aineessa",
+                "en": "incident and second-medium speed"
+              },
+              "unit": "m/s"
+            }
+          ]
+        }
+      ],
+      "example": {
+        "title": {
+          "fi": "Hitaasta nopeaan",
+          "en": "From slower to faster"
+        },
+        "prompt": {
+          "fi": "Nopeus kasvaa rajalla arvosta 2,0 m/s arvoon 4,0 m/s. Voiko aalto kokonaisheijastua 40°:n tulokulmalla?",
+          "en": "Wave speed increases from 2.0 to 4.0 m/s across a boundary. Can total internal reflection occur at 40° incidence?"
+        },
+        "steps": [
+          {
+            "text": {
+              "fi": "Laske rajakulman sini: 2,0 / 4,0 = 0,50.",
+              "en": "Calculate the sine of the critical angle: 2.0 / 4.0 = 0.50."
+            }
+          },
+          {
+            "text": {
+              "fi": "Kulma, jonka sini on 0,50, on 30°. Vertaa tulokulmaa tähän arvoon.",
+              "en": "The angle with sine 0.50 is 30°. Compare the incident angle with that value."
+            }
+          }
+        ],
+        "answer": {
+          "fi": "Kyllä. 40° ylittää rajakulman 30°.",
+          "en": "Yes. 40° exceeds the critical angle of 30°."
+        }
+      },
+      "questions": [
+        {
+          "id": "fy5-boundaries-explain",
+          "kind": "written",
+          "prompt": {
+            "fi": "Aallonpituus lyhenee rajalla. Mitä tapahtuu nopeudelle ja taajuudelle?",
+            "en": "Wavelength decreases across a stationary boundary. What happens to speed and frequency?"
+          },
+          "solution": {
+            "fi": "Nopeus pienenee. Taajuus säilyy, koska lähteen rytmi on sama molemmilla puolilla.",
+            "en": "Speed decreases. Frequency is unchanged because the source sets the rhythm on both sides."
+          },
+          "rubric": []
+        }
+      ],
+      "figureIds": [
+        "fy5-boundaries-diagram"
+      ]
+    },
+    {
+      "id": "fy5-standing",
+      "group": 2,
+      "title": {
+        "fi": "Interferenssi, diffraktio ja seisovat aallot",
+        "en": "Interference, diffraction and standing waves"
+      },
+      "summary": {
+        "fi": "Kaksi etenevää aaltoa voi synnyttää kuvion, jonka solmut pysyvät paikoillaan.",
+        "en": "Two travelling waves can produce a pattern whose nodes stay in place."
+      },
+      "minutes": 6,
+      "readingReference": {
+        "document": "FY5 OPPIKIRJATEKSTI 2021 (1).pdf",
+        "pages": "64–72, 77–79"
+      },
+      "explanationSources": [
+        {
+          "document": "FY5 OPPIKIRJATEKSTI 2021 (1).pdf",
+          "pages": "64–72, 77–79"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fi": "Kun kaksi pulssia kohtaa",
+            "en": "When two pulses meet"
+          },
+          "body": {
+            "fi": "Samassa paikassa olevien pienten aaltojen poikkeamat summataan etumerkkeineen. Kaksi kohoumaa vahvistaa toisiaan. Yhtä suuri kohouma ja painauma kumoavat toisensa kohtaamishetkellä. Tämän jälkeen pulssit jatkavat matkaansa.",
+            "en": "For small waves, add the signed displacements where they overlap. Two upward pulses reinforce. Equal upward and downward pulses cancel at overlap. Afterwards the pulses continue on their way."
+          }
+        },
+        {
+          "title": {
+            "fi": "Miksi kielessä on liikkumattomia pisteitä?",
+            "en": "Why do some points on a string stay still?"
+          },
+          "body": {
+            "fi": "Samanlaiset vastakkaisiin suuntiin etenevät aallot voivat muodostaa seisovan aallon. Solmussa poikkeamat kumoutuvat joka hetki. Kuvussa värähtelyn amplitudi on suurin. Kiinnitetyn kielen molemmat päät ovat solmuja.",
+            "en": "Identical waves travelling in opposite directions can form a standing wave. At a node the displacements cancel at every instant. At an antinode the amplitude is greatest. Both fixed ends of a string are displacement nodes."
+          }
+        },
+        {
+          "title": {
+            "fi": "Diffraktio aukossa",
+            "en": "Diffraction at an opening"
+          },
+          "body": {
+            "fi": "Aalto leviää myös aukon geometrisen varjon alueelle. Leviäminen korostuu, kun aukon leveys on samaa suuruusluokkaa kuin aallonpituus tai sitä pienempi.",
+            "en": "A wave spreads into the geometric shadow beyond an opening. Spreading becomes more pronounced when the opening is comparable to or smaller than the wavelength."
+          }
+        }
+      ],
+      "concepts": [
+        {
+          "title": {
+            "fi": "Putken reunaehto",
+            "en": "End condition of a pipe"
+          },
+          "body": {
+            "fi": "Suljetussa päässä ilman hiukkasilla on siirtymän solmu, avoimessa päässä likimain kupu. Painevaihtelun solmut ja kuvut ovat päinvastoin.",
+            "en": "Air displacement has a node at a closed end and roughly an antinode at an open end. Pressure variations have the opposite pattern."
+          }
+        }
+      ],
+      "warning": {
+        "fi": "Yksittäinen valokuva suorasta kielestä ei paljasta solmuja. Etsi pisteet, jotka pysyvät paikoillaan koko jakson ajan.",
+        "en": "A snapshot of a straight string cannot identify nodes. Find the points that stay still throughout a cycle."
+      },
+      "formulaCards": [],
+      "example": {
+        "title": {
+          "fi": "Kitarankielen perusmuoto",
+          "en": "Fundamental mode of a string"
+        },
+        "prompt": {
+          "fi": "0,60 m pitkä kieli on kiinnitetty molemmista päistä. Perusmuodossa keskellä on yksi kupu. Kuinka pitkä on etenevän aallon aallonpituus?",
+          "en": "A 0.60 m string is fixed at both ends. Its fundamental mode has one central antinode. What is the wavelength of the travelling waves?"
+        },
+        "steps": [
+          {
+            "text": {
+              "fi": "Piirrä solmu kumpaankin päähän. Niiden väliin mahtuu yksi puoliaalto.",
+              "en": "Draw a node at each end. One half-wave fits between them."
+            }
+          },
+          {
+            "text": {
+              "fi": "Kokonainen aalto vastaa kahta kielen pituutta.",
+              "en": "One whole wavelength spans twice the string length."
+            }
+          }
+        ],
+        "answer": {
+          "fi": "1,20 m.",
+          "en": "1.20 m."
+        }
+      },
+      "questions": [
+        {
+          "id": "fy5-standing-explain",
+          "kind": "written",
+          "prompt": {
+            "fi": "Seuraavassa värähtelymuodossa on kaksi kupua. Kummankin pään lisäksi missä on solmu?",
+            "en": "In the next mode there are two antinodes. Where is the node between the fixed ends?"
+          },
+          "solution": {
+            "fi": "Kielen keskellä. Vierekkäiset kuvut ovat vastakkaisissa vaiheissa ja niiden välissä on pysyvä solmu.",
+            "en": "At the centre. Adjacent antinodes oscillate in opposite phases with a permanent node between them."
+          },
+          "rubric": []
+        }
+      ],
+      "figureIds": [
+        "fy5-standing-diagram"
+      ]
+    },
+    {
+      "id": "fy5-sound",
+      "group": 2,
+      "title": {
+        "fi": "Ääni, huojunta ja Dopplerin ilmiö",
+        "en": "Sound, beats and the Doppler effect"
+      },
+      "summary": {
+        "fi": "Äänen korkeuden määrää havaitsijalle saapuvien värähdysten taajuus.",
+        "en": "Perceived pitch depends on how often the sound oscillations reach the listener."
+      },
+      "minutes": 6,
+      "readingReference": {
+        "document": "FY5 OPPIKIRJATEKSTI 2021 (1).pdf",
+        "pages": "74–92"
+      },
+      "explanationSources": [
+        {
+          "document": "FY5 OPPIKIRJATEKSTI 2021 (1).pdf",
+          "pages": "74–92"
+        },
+        {
+          "document": "FY -05Kpl9 (1).pdf",
+          "pages": "1, 3, 8"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fi": "Miksi lähestyvä sireeni kuulostaa korkeammalta?",
+            "en": "Why does an approaching siren sound higher?"
+          },
+          "body": {
+            "fi": "Lähestyvä äänilähde ehtii edetä kahden peräkkäisen tihentymän syntymisen välillä. Sen edessä tihentymät ovat lähempänä toisiaan. Paikallaan oleva kuulija vastaanottaa niitä tiheämmin, vaikka sireenin oma värähtelytaajuus pysyy samana.",
+            "en": "A moving siren advances between emitting successive compressions. In front of it the compressions are closer together. A stationary listener receives them more frequently even though the siren continues to vibrate at its original frequency."
+          }
+        },
+        {
+          "title": {
+            "fi": "Huojunta ja sointiväri",
+            "en": "Beats and timbre"
+          },
+          "body": {
+            "fi": "Kun kaksi lähekkäistä taajuutta soi yhdessä, aallot vuoroin vahvistavat ja heikentävät toisiaan. Äänen voimakkuus vaihtelee. Sointiväri taas riippuu muun muassa siitä, kuinka vahvoina eri yläsävelet kuuluvat.",
+            "en": "When two close frequencies sound together, their waves alternately reinforce and weaken each other. Loudness pulses. Timbre, in contrast, depends in part on the relative strength of the overtones."
+          }
+        },
+        {
+          "title": {
+            "fi": "Intensiteetti ja desibeli",
+            "en": "Intensity and decibels"
+          },
+          "body": {
+            "fi": "Intensiteetti kertoo, kuinka suuri ääniteho kulkee pinta-alan yksikköä kohti. Vapaassa tilassa pistelähteen teho leviää kasvavalle pallopinnalle. Desibeliasteikko on logaritminen: intensiteetin kymmenkertaistuminen nostaa tasoa 10 dB.",
+            "en": "Intensity describes sound power passing through a unit area. In free space a point source spreads its power over an expanding sphere. The decibel scale is logarithmic: a tenfold rise in intensity raises the level by 10 dB."
+          }
+        }
+      ],
+      "concepts": [
+        {
+          "title": {
+            "fi": "Äänen eteneminen",
+            "en": "Sound propagation"
+          },
+          "body": {
+            "fi": "Ilmassa ääni on painevaihteluna etenevä pitkittäinen mekaaninen aalto. Ilmahiukkaset värähtelevät paikallisesti eikä ääni etene tyhjiössä.",
+            "en": "Sound in air is a longitudinal mechanical wave of pressure variations. Air particles oscillate locally and sound cannot propagate through a vacuum."
+          }
+        }
+      ],
+      "warning": {
+        "fi": "Korkeampi ääni tarkoittaa suurempaa havaittua taajuutta. Voimakkaampi ääni voi syntyä samalla taajuudella.",
+        "en": "Higher pitch means higher received frequency. A louder sound can have the same frequency."
+      },
+      "formulaCards": [],
+      "example": {
+        "title": {
+          "fi": "Kaksi äänirautaa",
+          "en": "Two tuning forks"
+        },
+        "prompt": {
+          "fi": "Ääniraudat soivat taajuuksilla 440 Hz ja 442 Hz. Miksi voimakkuus sykkii ja kuinka usein huiput toistuvat?",
+          "en": "Tuning forks sound at 440 Hz and 442 Hz. Why does the loudness pulse, and how often do successive maxima occur?"
+        },
+        "steps": [
+          {
+            "text": {
+              "fi": "Nopeampi värähtely tekee sekunnissa kaksi kokonaista jaksoa enemmän. Aallot ajautuvat pois samasta vaiheesta ja palaavat siihen.",
+              "en": "The faster oscillation gains two complete cycles per second. The waves move out of phase and back into phase."
+            }
+          },
+          {
+            "text": {
+              "fi": "Jokainen suhteellinen lisäkierros tuo seuraavan vahvistumisen.",
+              "en": "Each extra relative cycle brings the next reinforcement."
+            }
+          }
+        ],
+        "answer": {
+          "fi": "Kaksi voimakkuushuippua sekunnissa.",
+          "en": "Two loudness maxima per second."
+        }
+      },
+      "questions": [
+        {
+          "id": "fy5-sound-explain",
+          "kind": "written",
+          "prompt": {
+            "fi": "Mitä muuttuu lähteessä ja mitä kuulijan havainnossa, kun tasaisesti soiva sireeni ohittaa paikallaan olevan kuulijan?",
+            "en": "As a steady siren passes a stationary listener, what changes at the source and what changes for the listener?"
+          },
+          "solution": {
+            "fi": "Lähteen taajuus säilyy. Lähestyttäessä kuulijan havaitsema taajuus on suurempi ja loitottaessa pienempi kuin lähteen taajuus.",
+            "en": "The source frequency stays fixed. The received frequency is above the source frequency on approach and below it on recession."
+          },
+          "rubric": []
+        }
+      ],
+      "figureIds": [
+        "fy5-sound-diagram"
+      ]
+    }
+  ],
+  "applications": [],
+  "figures": [
+    {
+      "id": "fy5-torque-diagram",
+      "title": {
+        "fi": "Voiman varret",
+        "en": "Moment arms"
+      },
+      "caption": {
+        "fi": "Vasen voima on kaksinkertainen. Oikea varsi on kaksinkertainen, joten momenttien suuruudet ovat samat.",
+        "en": "The left force is twice as large. The right arm is twice as long, so the moments have equal magnitudes."
+      },
+      "image": "assets/fy5/torque.svg",
+      "source": {
+        "document": "FY -05 (2).pdf",
+        "pages": "1–2"
+      }
+    },
+    {
+      "id": "fy5-circular-diagram",
+      "title": {
+        "fi": "Nopeus ja kiihtyvyys",
+        "en": "Velocity and acceleration"
+      },
+      "caption": {
+        "fi": "Kiekon nopeus osoittaa ylöspäin tangentin suuntaan. Normaalikiihtyvyys osoittaa vasemmalle ympyrän keskipisteeseen.",
+        "en": "Velocity points up along the tangent. Normal acceleration points left towards the centre."
+      },
+      "image": "assets/fy5/circular.svg",
+      "source": {
+        "document": "FY -05 (2).pdf",
+        "pages": "3–6"
+      }
+    },
+    {
+      "id": "fy5-gravity-diagram",
+      "title": {
+        "fi": "Voimapari",
+        "en": "A force pair"
+      },
+      "caption": {
+        "fi": "Nuolet ovat yhtä pitkät ja vastakkaissuuntaiset. Voimat kohdistuvat eri kappaleisiin. Etäisyys mitataan keskipisteiden välillä.",
+        "en": "The arrows have equal lengths and opposite directions. Each acts on a different object. Distance is measured between the centres."
+      },
+      "image": "assets/fy5/gravity.svg",
+      "source": {
+        "document": "FY -05 chapter 4-5 (1).pdf",
+        "pages": "1–7, 13–14"
+      }
+    },
+    {
+      "id": "fy5-spring-diagram",
+      "title": {
+        "fi": "Venytetty jousi",
+        "en": "A stretched spring"
+      },
+      "caption": {
+        "fi": "Vaunu on tasapainoaseman oikealla puolella. Jousi vetää sitä vasemmalle.",
+        "en": "The cart is displaced to the right of equilibrium. The spring pulls it to the left."
+      },
+      "image": "assets/fy5/spring.svg",
+      "source": {
+        "document": "FY -05 chapter 4-5 (1).pdf",
+        "pages": "10–12"
+      }
+    },
+    {
+      "id": "fy5-oscillation-energy-diagram",
+      "title": {
+        "fi": "Energia paikan funktiona",
+        "en": "Energy against position"
+      },
+      "caption": {
+        "fi": "Vihreä käyrä kuvaa jousen potentiaalienergiaa, oranssi liike-energiaa. Niiden summa pysyy katkoviivan tasolla.",
+        "en": "The green curve is spring potential energy and the orange curve is kinetic energy. Their sum stays at the dashed level."
+      },
+      "image": "assets/fy5/oscillation-energy.svg",
+      "source": {
+        "document": "From Chapter 7 (1).pdf",
+        "pages": "5, 7–9"
+      }
+    },
+    {
+      "id": "fy5-waves-diagram",
+      "title": {
+        "fi": "Aallon hetkellinen muoto",
+        "en": "A snapshot of the wave"
+      },
+      "caption": {
+        "fi": "Vaakasuunnassa mitataan paikkaa. Kahden peräkkäisen harjan väli on aallonpituus.",
+        "en": "Horizontal distance represents position. The interval between neighbouring crests is one wavelength."
+      },
+      "image": "assets/fy5/waves.svg",
+      "source": {
+        "document": "FY -05Kpl9 (1).pdf",
+        "pages": "1–8"
+      }
+    },
+    {
+      "id": "fy5-boundaries-diagram",
+      "title": {
+        "fi": "Aalto hitaampaan aineeseen",
+        "en": "Entering a slower medium"
+      },
+      "caption": {
+        "fi": "Rajapinta on vaakasuora, normaali pystysuora. Taittunut säde alhaalla on lähempänä normaalia kuin ylhäältä tuleva säde.",
+        "en": "The boundary is horizontal and its normal vertical. The transmitted ray below is closer to the normal than the incoming ray above."
+      },
+      "image": "assets/fy5/boundaries.svg",
+      "source": {
+        "document": "FY -05Kpl9 (1).pdf",
+        "pages": "9–17"
+      }
+    },
+    {
+      "id": "fy5-standing-diagram",
+      "title": {
+        "fi": "Sama kieli puolen jakson välein",
+        "en": "One string half a period apart"
+      },
+      "caption": {
+        "fi": "Käyrät esittävät samaa kieltä kahtena eri hetkenä. Päät ja keskikohta pysyvät paikallaan molempien kupujen vaihtaessa puolta.",
+        "en": "The curves show the same string at two different instants. The ends and centre stay still while both loops reverse."
+      },
+      "image": "assets/fy5/standing.svg",
+      "source": {
+        "document": "FY5 OPPIKIRJATEKSTI 2021 (1).pdf",
+        "pages": "64–72, 77–79"
+      }
+    },
+    {
+      "id": "fy5-sound-diagram",
+      "title": {
+        "fi": "Liikkuvan lähteen aaltorintamat",
+        "en": "Wavefronts from a moving source"
+      },
+      "caption": {
+        "fi": "Lähde liikkuu oikealle. Varhaisimmat rintamat ovat suurimmat ympyrät. Oikealla rintamien väli on pienempi kuin vasemmalla.",
+        "en": "The source moves to the right. The oldest fronts are the largest circles. Wavefronts are more closely spaced on the right than on the left."
+      },
+      "image": "assets/fy5/sound.svg",
+      "source": {
+        "document": "FY5 OPPIKIRJATEKSTI 2021 (1).pdf",
+        "pages": "74–92"
+      }
+    },
+    {
+      "id": "fy5-spring-phase",
+      "title": {
+        "fi": "Sama paikka, eri vaihe",
+        "en": "Same position, different phase"
+      },
+      "alt": {
+        "fi": "Poikkeama ajan funktiona. Hetkillä 0, T/2 ja T vaunu on keskellä. Nopeusnuolet osoittavat oikealle, vasemmalle ja oikealle. Hetkillä T/4 ja 3T/4 vaunu on ääriasennoissa +A ja −A ja sen nopeus on nolla.",
+        "en": "Displacement against time. At 0, T/2 and T the cart is at the centre. Its velocity arrows point right, left and right. At T/4 and 3T/4 the cart is at the turning points +A and −A with zero velocity."
+      },
+      "caption": {
+        "fi": "Vaunu liikkuu vaakasuoralla radalla. Oikea on positiivinen suunta. Lue paikka käyrän korkeudesta ja nopeuden suunta käyrän noususta tai laskusta. Ääriasemassa käyrän tangentti on vaakasuora, joten vaunu on hetken levossa. Jousi vetää sitä silloin voimakkaimmin kohti keskikohtaa.",
+        "en": "The cart moves horizontally with right as positive. Read its position from the height of the curve and its direction from whether the curve rises or falls. At a turning point the tangent is horizontal, so the cart is momentarily at rest. The spring then pulls it most strongly towards the centre."
+      },
+      "check": {
+        "fi": "Anturi havaitsee vaunun kulkevan keskikohdan läpi kolme kertaa. Millä näistä hetkillä vaunu on samassa vaiheessa? Milloin se on ensimmäiseen ohitukseen verrattuna vastakkaisessa vaiheessa?",
+        "en": "A sensor detects the cart passing the centre three times. Which passes are in the same phase? Which pass is in the opposite phase to the first?"
+      },
+      "answer": {
+        "fi": "Hetkillä 0 ja T vaunun paikka ja liikesuunta ovat samat. Se on tehnyt yhden kokonaisen värähdyksen. Hetkellä T/2 vaunu kulkee samasta kohdasta yhtä nopeasti vasemmalle. Vaihe-ero ensimmäiseen ohitukseen on puoli jaksoa eli π radiaania.",
+        "en": "At 0 and T the cart has the same position and direction. It has completed one oscillation. At T/2 it passes the same point at the same speed heading left. The phase difference from the first pass is half a cycle, or π radians."
+      },
+      "image": "assets/fy5/spring-phase.svg",
+      "imageEn": "assets/fy5/spring-phase-en.svg",
+      "source": {
+        "document": "jousi.pdf",
+        "pages": "4"
+      }
+    },
+    {
+      "id": "fy5-spring-work",
+      "title": {
+        "fi": "Jousivoiman työ kuvaajasta",
+        "en": "Reading spring work from a graph"
+      },
+      "alt": {
+        "fi": "Vaaka-akselilla on venymä x ja pystyakselilla jousivoima F. Suora F = −kx laskee origosta. Nollan ja valitun venymän väliin on varjostettu kolmio vaaka-akselin alapuolelle.",
+        "en": "Extension x is horizontal and spring force F vertical. The line F = −kx slopes down from the origin. A shaded triangle lies below the horizontal axis between zero and the selected extension."
+      },
+      "caption": {
+        "fi": "Vedä lineaarista jousta hitaasti oikealle lepopituudesta alkaen. Jousivoima osoittaa vasemmalle ja tekee negatiivisen työn W = −½kx². Kuvaajassa tämä on kolmion etumerkillinen pinta-ala. Kun kitka on häviävän pieni eikä liike-energia muutu, vetäjän työ on +½kx². Tämän verran jousen potentiaalienergia kasvaa.",
+        "en": "Stretch a linear spring slowly to the right from its natural length. The spring force points left and does negative work, W = −½kx². On the graph this is the signed area of the triangle. With negligible friction and no change in kinetic energy, the person pulling does +½kx² of work. The spring gains that much potential energy."
+      },
+      "check": {
+        "fi": "Venytät jousta ensin 0:sta 5,0 cm:iin ja sitten 0:sta 10,0 cm:iin. Kuinka moninkertaisen työn teet jälkimmäisellä kerralla? Perustele kuvaajan avulla.",
+        "en": "You stretch the spring first from 0 to 5.0 cm, then from 0 to 10.0 cm. By what factor does your work increase on the second stretch? Explain using the graph."
+      },
+      "answer": {
+        "fi": "Kolmion kanta kaksinkertaistuu, koska venymä kaksinkertaistuu. Myös korkeus kaksinkertaistuu, sillä jousivoiman suuruus kasvaa suoraan verrannollisesti venymään. Pinta-ala nelinkertaistuu. Vetäjän positiivinen työ ja jouseen varastoitunut energia nelinkertaistuvat. Jousivoiman tekemän työn itseisarvo nelinkertaistuu, ja työ pysyy negatiivisena.",
+        "en": "The base doubles because extension doubles. The height also doubles because spring force magnitude is proportional to extension. The triangle’s area quadruples. Your positive work and the energy stored in the spring both quadruple. The work done by the spring stays negative and becomes four times as large in magnitude."
+      },
+      "image": "assets/fy5/spring-work.svg",
+      "imageEn": "assets/fy5/spring-work-en.svg",
+      "source": {
+        "document": "jousi.pdf",
+        "pages": "7"
+      }
+    }
+  ],
+  "sourceFiles": [
+    "FY -05 (2).pdf",
+    "FY -05 chapter 4-5 (1).pdf",
+    "From Chapter 7 (1).pdf",
+    "FY -05Kpl9 (1).pdf",
+    "jousi.pdf",
+    "FY5 OPPIKIRJATEKSTI 2021 (1).pdf"
+  ]
+}

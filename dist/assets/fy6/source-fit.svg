@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 259" role="img" aria-labelledby="title desc">
+<title id="title">Napajännite kuormituksen kasvaessa / Terminal voltage under load</title>
+<desc id="desc">Piirretyt esimerkkihavainnot seuraavat laskevaa suoraa. Suora kulkee kohtien (0 mA, 1500 mV) ja (600 mA, 1200 mV) kautta. / Illustrative observations lie close to a descending straight line through (0 mA, 1500 mV) and (600 mA, 1200 mV).</desc>
+<rect x="0" y="0" width="480" height="259" rx="12" fill="#f6faf8" stroke="none" stroke-width="0"/>
+<text x="69" y="212" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="15" fill="#21463e">0</text>
+<path d="M 80 157 L 422 157" fill="none" stroke="#c7d9d2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="69" y="162" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="15" fill="#21463e">500</text>
+<path d="M 80 107 L 422 107" fill="none" stroke="#c7d9d2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="69" y="112" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="15" fill="#21463e">1000</text>
+<path d="M 80 57 L 422 57" fill="none" stroke="#c7d9d2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="69" y="62" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="15" fill="#21463e">1500</text>
+<path d="M 80 207 L 428 207" fill="none" stroke="#21463e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M437.00 207.00 L428.00 202.50 L428.00 211.50Z" fill="#21463e" stroke="#21463e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M 80 207 L 80 44" fill="none" stroke="#21463e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M80.00 35.00 L75.50 44.00 L84.50 44.00Z" fill="#21463e" stroke="#21463e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="43" y="24" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="17" fill="#21463e">U (mV)</text>
+<text x="440" y="248" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="17" fill="#21463e">I (mA)</text>
+<path d="M 80 207 L 80 212" fill="none" stroke="#21463e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="80" y="231" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="15" fill="#21463e">0</text>
+<path d="M 186 207 L 186 212" fill="none" stroke="#21463e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="186" y="231" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="15" fill="#21463e">200</text>
+<path d="M 292 207 L 292 212" fill="none" stroke="#21463e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="292" y="231" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="15" fill="#21463e">400</text>
+<path d="M 398 207 L 398 212" fill="none" stroke="#21463e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="398" y="231" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="15" fill="#21463e">600</text>
+<path d="M 80 57 L 398 87" fill="none" stroke="#226556" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="80" cy="57" r="4.2" stroke="#a04921" stroke-width="2" fill="#fff"/>
+<circle cx="133" cy="63" r="4.2" stroke="#a04921" stroke-width="2" fill="#fff"/>
+<circle cx="186" cy="66" r="4.2" stroke="#a04921" stroke-width="2" fill="#fff"/>
+<circle cx="239" cy="72.5" r="4.2" stroke="#a04921" stroke-width="2" fill="#fff"/>
+<circle cx="292" cy="77" r="4.2" stroke="#a04921" stroke-width="2" fill="#fff"/>
+<circle cx="345" cy="81.5" r="4.2" stroke="#a04921" stroke-width="2" fill="#fff"/>
+<circle cx="398" cy="87.5" r="4.2" stroke="#a04921" stroke-width="2" fill="#fff"/>
+<path d="M 80 87 L 398 87" fill="none" stroke="#678980" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M 80 57 L 80 87" fill="none" stroke="#678980" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" role="img" aria-labelledby="title desc">
+<title id="title">Kahden varauksen kenttä yhdessä pisteessä / Combining two fields at one point</title>
+<desc id="desc">Kaksi positiivista pistevarausta +2Q ja +Q ovat yhtä kaukana pisteestä P. Vasemman varauksen kenttänuoli osoittaa oikealle ja on kaksinkertainen oikean varauksen vasemmalle osoittavaan kenttänuoleen verrattuna. Nuolet on erotettu korkeussuunnassa. / The positive point charges +2Q and +Q are equally far from P. The left charge’s field arrow points right and is twice as long as the right charge’s leftward arrow. The arrows are offset vertically.</desc>
+<rect x="0" y="0" width="480" height="250" rx="12" fill="#f6faf8" stroke="none" stroke-width="0"/>
+<path d="M 91 127 L 392 127" fill="none" stroke="#678980" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<circle cx="91" cy="127" r="23" stroke="#a04921" stroke-width="2" fill="#fae6d9"/>
+<circle cx="392" cy="127" r="23" stroke="#a04921" stroke-width="2" fill="#fae6d9"/>
+<text x="91" y="135" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="24" fill="#a04921">+</text>
+<text x="392" y="135" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="24" fill="#a04921">+</text>
+<text x="91" y="88" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="20" fill="#21463e">+2Q</text>
+<text x="392" y="88" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="20" fill="#21463e">+Q</text>
+<circle cx="241.5" cy="127" r="4" stroke="#21463e" stroke-width="1" fill="#21463e"/>
+<text x="241.5" y="160" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="20" fill="#21463e">P</text>
+<path d="M 241.5 114 L 320.5 114" fill="none" stroke="#226556" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M329.50 114.00 L320.50 109.50 L320.50 118.50Z" fill="#226556" stroke="#226556" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 241.5 140 L 206.5 140" fill="none" stroke="#a04921" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M197.50 140.00 L206.50 144.50 L206.50 135.50Z" fill="#a04921" stroke="#a04921" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="285" y="98" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="17" fill="#226556">E₁</text>
+<text x="220" y="167" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="17" fill="#a04921">E₂</text>
+<path d="M 91 161 L 91 207" fill="none" stroke="#678980" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M 241.5 179 L 241.5 207" fill="none" stroke="#678980" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M 392 161 L 392 207" fill="none" stroke="#678980" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M 92 202 L 391 202" fill="none" stroke="#21463e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="166" y="228" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="17" fill="#21463e">r</text>
+<text x="316" y="228" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" font-size="17" fill="#21463e">r</text>
+</svg>

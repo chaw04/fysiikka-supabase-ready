@@ -1,0 +1,83 @@
+[
+  {
+    "lesson": "fy6-sources",
+    "id": "fy6-sources-load-investigation",
+    "kind": "written",
+    "prompt": {
+      "fi": "Pariston kuormitusmittauksessa havaittiin seuraavat virran ja napajännitteen parit (I ampeereina, U voltteina) — (0,00; 1,602), (0,10; 1,546), (0,20; 1,504), (0,30; 1,446), (0,40; 1,402). Jännitteen mittausepävarmuus on noin 0,005 V.\n\na) Piirrä pisteet ja sovita niihin suora. Määritä lähdejännite ja sisäinen resistanssi sekä selitä, miten ne näkyvät kuvaajassa.\n\nb) Mikä olisi napajännite 4,50 Ω:n kuormalla?\n\nc) Myöhemmässä mittauksessa virralla 0,30 A saatiin 1,380 V. Vertaa havaintoa ennusteeseen. Ehdota yhtä mahdollista syytä sekä tapaa tutkia sitä.",
+      "en": "A cell gave the following load measurements, written as (current in A, terminal voltage in V) — (0.00, 1.602), (0.10, 1.546), (0.20, 1.504), (0.30, 1.446), (0.40, 1.402). Voltage uncertainty is about 0.005 V.\n\na) Plot the points and fit a straight line. Find the electromotive force and internal resistance and explain where each appears on the graph.\n\nb) Predict the terminal voltage across a 4.50 Ω load.\n\nc) A later reading at 0.30 A gives 1.380 V. Compare it with the prediction. Suggest one possible cause and how to investigate it."
+    },
+    "solution": {
+      "fi": "a) Aseta I vaaka-akselille ja U pystyakselille. Kaikkiin viiteen pisteeseen tehty lineaarinen sovitus antaa U = 1,600 V − (0,500 Ω)I. Mallissa U = E − RₛI pystyakselin leikkaus on lähdejännite E = 1,60 V. Negatiivisen kulmakertoimen itseisarvo on sisäinen resistanssi Rₛ = 0,50 Ω.\n\nb) Kuorman ja pariston virta on sama. Kuorman yhtälö U = (4,50 Ω)I ja pariston yhtälö antavat I = 1,60 V / (4,50 Ω + 0,50 Ω) = 0,320 A. Kuorman yli on siis 1,44 V.\n\nc) Suora ennustaa 1,450 V. Havainto on 0,070 V pienempi. Ero on selvästi alkuperäisten pisteiden hajontaa ja jännitteen mittausepävarmuutta suurempi. Esimerkiksi muuttunut varaustila voisi muuttaa lähdejännitettä tai sisäistä resistanssia. Toista koko kuormitussarja samoilla mittareilla ja lämpötilassa. Vertaamalla pystyakselin leikkausta ja kulmakerrointa saat selville, kumpi muuttui. Yhdestä havainnosta syy ei vielä selviä.",
+      "en": "a) Put I on the horizontal axis and U on the vertical axis. A linear fit to all five points gives U = 1.600 V − (0.500 Ω)I. In the model U = E − RₛI, the vertical intercept is the electromotive force E = 1.60 V. The magnitude of the negative slope gives the internal resistance Rₛ = 0.50 Ω.\n\nb) The cell and the load carry the same current. Combine U = (4.50 Ω)I for the load with the cell equation to obtain I = 1.60 V / (4.50 Ω + 0.50 Ω) = 0.320 A. The predicted load voltage is 1.44 V.\n\nc) The fitted line predicts 1.450 V. The reading is 0.070 V lower, a difference much larger than the initial scatter or the stated voltage uncertainty. For example, a changed state of charge could alter the electromotive force or internal resistance. Repeat the full load series with the same meters and at the same temperature. Comparing the new intercept and slope would distinguish these changes. One observation cannot establish the cause."
+    },
+    "rubric": [
+      {
+        "fi": "Nimeän akselit ja yksiköt, sovitan suoran kaikkiin pisteisiin ja tulkitsen leikkauksen sekä kulmakertoimen etumerkin.",
+        "en": "I label the axes and units, fit all the data and interpret the intercept and the sign of the slope."
+      },
+      {
+        "fi": "Kirjoitan kuormalle ja paristolle saman napajännitteen ja lasken kuorman jännitteeksi 1,44 V.",
+        "en": "I use the same terminal voltage for the load and the cell and obtain 1.44 V across the load."
+      },
+      {
+        "fi": "Vertaan 0,070 V:n poikkeamaa annettuun epävarmuuteen ja ehdotan perusteltua syytä sekä sitä testaavaa mittausta.",
+        "en": "I compare the 0.070 V discrepancy with the uncertainty and propose a plausible cause and a measurement to test it."
+      }
+    ]
+  },
+  {
+    "lesson": "fy6-field",
+    "id": "fy6-field-drop-investigation",
+    "kind": "written",
+    "prompt": {
+      "fi": "Pisara pysyy levossa vaakasuorien johdelevyjen välissä. Ylälevy on positiivinen ja alalevy negatiivinen. Levyväli on 0,600 mm, jännite 12,0 V ja pisaran massa 6,53 · 10⁻¹⁵ kg. Käytä g = 9,81 m/s². Oleta kenttä homogeeniseksi ja jätä noste ja ilmanvastus huomiotta.\n\na) Piirrä pisaran voimakuvio ja perustele varauksen etumerkki.\n\nb) Laske pisaran varaus.\n\nc) Jännite muutetaan arvoon 9,0 V napaisuutta vaihtamatta. Mihin suuntaan ja millä kiihtyvyydellä pisara lähtee liikkeelle?",
+      "en": "A droplet is stationary between two horizontal conducting plates. The upper plate is positive and the lower plate negative. The plate separation is 0.600 mm, the voltage is 12.0 V and the droplet’s mass is 6.53 × 10⁻¹⁵ kg. Use g = 9.81 m/s². Assume a uniform field and neglect buoyancy and air resistance.\n\na) Draw the forces on the droplet and justify the sign of its charge.\n\nb) Calculate its charge.\n\nc) The voltage is changed to 9.0 V with the same polarity. In which direction and with what acceleration does the droplet start moving?"
+    },
+    "solution": {
+      "fi": "a) Sähkökenttä suuntautuu ylälevyltä alalevylle, siis alas. Piirrä paino alas ja yhtä pitkä sähkövoiman nuoli ylös. Ylöspäin suuntautuva sähkövoima on kenttää vastaan, joten pisara on negatiivisesti varattu.\n\nb) Levyväli on 6,00 · 10⁻⁴ m. Kentän voimakkuus on E = U/d = 2,00 · 10⁴ V/m. Tasapainossa sähkövoiman suuruus on |q|E = mg. Siitä |q| = (6,53 · 10⁻¹⁵ kg)(9,81 m/s²)/(2,00 · 10⁴ V/m) = 3,20 · 10⁻¹⁸ C. Etumerkkeineen q = −3,20 · 10⁻¹⁸ C.\n\nc) Samalla levyvälimatkalla uusi kenttä ja sähkövoima ovat 9,0/12,0 eli 0,75 kertaa alkuperäinen. Paino pysyy ennallaan ja ylöspäin vaikuttava sähkövoima on nyt 0,75 mg. Kokonaisvoima on 0,25 mg alas, joten alkukiihtyvyys on noin 2,5 m/s² alas.",
+      "en": "a) The field points down from the upper plate to the lower plate. Draw the weight downward and an equally long electric-force arrow upward. The electric force opposes the field, so the droplet is negatively charged.\n\nb) The separation is 6.00 × 10⁻⁴ m. The field strength is E = U/d = 2.00 × 10⁴ V/m. The balance of force magnitudes gives |q|E = mg. Thus |q| = (6.53 × 10⁻¹⁵ kg)(9.81 m/s²)/(2.00 × 10⁴ V/m) = 3.20 × 10⁻¹⁸ C. Including the sign, q = −3.20 × 10⁻¹⁸ C.\n\nc) At unchanged separation the new field and electric force are 9.0/12.0, or 0.75, times their original values. The weight stays the same and the upward electric force is now 0.75 mg. The net force is 0.25 mg downward, giving an initial acceleration of about 2.5 m/s² downward."
+    },
+    "rubric": [
+      {
+        "fi": "Piirrän tasapainossa kaksi yhtä suurta ja vastakkaista voimaa ja päätän kentän suunnasta, että varaus on negatiivinen.",
+        "en": "I draw two equal and opposite forces in equilibrium and use the field direction to infer a negative charge."
+      },
+      {
+        "fi": "Muunnaan levyvälin metreiksi, lasken kentän ja saan voimatasapainosta varauksen −3,20 · 10⁻¹⁸ C.",
+        "en": "I convert the spacing to metres, calculate the field and use force balance to find −3.20 × 10⁻¹⁸ C."
+      },
+      {
+        "fi": "Perustelen sähkövoiman muutoksen jännitteiden suhteella ja käytän kokonaisvoimaa kiihtyvyyden suunnan ja suuruuden ratkaisemiseen.",
+        "en": "I use the voltage ratio to explain the change in electric force, then use the net force to find the direction and magnitude of acceleration."
+      }
+    ]
+  },
+  {
+    "lesson": "fy6-capacitance",
+    "id": "fy6-capacitance-plate-investigation",
+    "kind": "written",
+    "prompt": {
+      "fi": "Levykondensaattorin kapasitanssi on aluksi 300 pF ja jännite 6,0 V. Levyväli kaksinkertaistetaan hitaasti. Levyjen ala ja väliaine pysyvät samoina. Jätä reunakenttä, vuotovirta ja energiahäviöt huomiotta.\n\na) Laske alun perin yhden levyn varauksen itseisarvo ja kenttään varastoitunut energia.\n\nb) Lähde irrotetaan ennen levyjen siirtämistä. Laske uusi kapasitanssi, jännite ja energia. Mistä energian muutos tulee?\n\nc) Tarkastele uudelleen samaa alkutilaa, mutta jätä ideaalinen 6,0 V:n lähde kytketyksi. Mihin suuntaan energiaa siirtyy lähteen ja kondensaattorin välillä? Laske lopullinen varaus, kentän energia sekä levyjä erilleen vetävän voiman tekemä työ.",
+      "en": "A parallel-plate capacitor initially has capacitance 300 pF and voltage 6.0 V. Its plate separation is slowly doubled while plate area and dielectric material stay the same. Neglect fringing, leakage and energy losses.\n\na) Find the initial magnitude of charge on one plate and the energy stored in the field.\n\nb) The source is disconnected before the plates move. Find the new capacitance, voltage and energy. Where does the change in energy come from?\n\nc) Start again from the original state, this time leaving an ideal 6.0 V source connected. In which direction is energy transferred between the capacitor and the source? Find the final charge, field energy and work done by the external pulling force."
+    },
+    "solution": {
+      "fi": "a) Q = CU = (300 · 10⁻¹² F)(6,0 V) = 1,8 nC. Kentän energia E_c = ½QU = 5,4 nJ.\n\nb) Levykondensaattorin kapasitanssi on kääntäen verrannollinen levyväliin, joten C puolittuu arvoon 150 pF kummassakin kokeessa. Irrotetussa kondensaattorissa varauksen itseisarvo säilyy, sillä varaus ei pääse siirtymään ulkoiseen piiriin. U = Q/C kaksinkertaistuu arvoon 12 V ja kentän energia kasvaa arvoon ½ · 1,8 nC · 12 V = 10,8 nJ. Levyjä erilleen vetävä ulkoinen voima tekee vetovoimaa vastaan 5,4 nJ työtä.\n\nc) Lähde pitää jännitteen 6,0 voltissa. Varausta on lopulta Q = CU = 0,90 nC ja kentän energia on ½ · 0,90 nC · 6,0 V = 2,7 nJ. Levyvarauksen itseisarvo pienenee 0,90 nC. Lähteeseen palautuu energiaa 6,0 V · 0,90 nC = 5,4 nJ. Kentästä vapautuu 5,4 nJ − 2,7 nJ = 2,7 nJ. Lähteeseen päätyvästä energiasta toiset 2,7 nJ saadaan ulkoisen vetävän voiman tekemästä työstä.",
+      "en": "a) Q = CU = (300 × 10⁻¹² F)(6.0 V) = 1.8 nC. The field stores E_c = ½QU = 5.4 nJ.\n\nb) Parallel-plate capacitance is inversely proportional to spacing, so C halves to 150 pF in both trials. After disconnection the magnitude of charge stays fixed because charge cannot flow into an external circuit. U = Q/C doubles to 12 V and the stored energy increases to ½ × 1.8 nC × 12 V = 10.8 nJ. The external force does 5.4 nJ of work pulling the attracting plates apart.\n\nc) The source maintains 6.0 V. The final charge is Q = CU = 0.90 nC and field energy is ½ × 0.90 nC × 6.0 V = 2.7 nJ. The magnitude of plate charge falls by 0.90 nC. Energy returned to the source is 6.0 V × 0.90 nC = 5.4 nJ. The field releases 5.4 nJ − 2.7 nJ = 2.7 nJ. The remaining 2.7 nJ received by the source comes from work done by the external pulling force."
+    },
+    "rubric": [
+      {
+        "fi": "Lasken lähtötilan varauksen ja energian ja perustelen uuden 150 pF:n kapasitanssin levyvälillä.",
+        "en": "I calculate the initial charge and energy and use the change in spacing to justify 150 pF."
+      },
+      {
+        "fi": "Selitän, miksi irrotetun kondensaattorin varaus säilyy, ja yhdistän energian kasvun ulkoisen voiman työhön.",
+        "en": "I explain why the disconnected capacitor retains its charge and relate the increase in energy to external work."
+      },
+      {
+        "fi": "Pidän kytketyn kondensaattorin jännitteen vakiona ja osoitan energiataseella, kuinka 5,4 nJ palautuu lähteeseen.",
+        "en": "I hold the connected capacitor’s voltage fixed and account for the full 5.4 nJ returned to the source."
+      }
+    ]
+  }
+]

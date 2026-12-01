@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 180">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="#305f54" d="M0 1 9 5 0 9Z"/></marker></defs>
+<style>.ink,.accent,.guide{fill:none;stroke:#305f54;stroke-width:3;stroke-linecap:round}.accent{stroke:#a3502b}.guide{stroke:#81968f;stroke-width:1.5}text{font:16px sans-serif;fill:#213e38;text-anchor:middle}</style>
+<rect width="480" height="180" rx="12" fill="#f3f5ee"/>
+<line x1="60" y1="92" x2="420" y2="92" class="guide"/><line x1="240" y1="16" x2="240" y2="164" class="guide" stroke-dasharray="5 5"/><line x1="154" y1="23" x2="238" y2="90" class="ink" marker-end="url(#arrow)"/><line x1="240" y1="92" x2="274" y2="157" class="ink" marker-end="url(#arrow)"/><line x1="240" y1="92" x2="322" y2="25" class="ink" marker-end="url(#arrow)"/><text x="208" y="66">α₁</text><text x="254" y="147">α₂</text><text x="78" y="59">v₁</text><text x="78" y="132">v₂ &lt; v₁</text>
+</svg>
