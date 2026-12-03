@@ -29,13 +29,19 @@ for(locale of ['fi','en']){
   let html=X.page({page:'exam-analysis'});
   assert.ok(html.includes(locale==='fi'?'Mihin kirjoihin tehtävät liittyvät?':'Which books do questions draw on?'));
   assert.equal((html.match(/class="analysis-book-row"/g)||[]).length,6);
+  assert.ok(html.includes('class="analysis-book-link" href="#exam-analysis/3/all/all"'));
+  assert.ok(!html.includes('id="analysis-method"'));
   for(const id of ['concepts','skills','heatmap']){
     const tag=html.match(new RegExp('<details[^>]*data-analysis-panel="'+id+'"[^>]*>'))?.[0];
     assert.ok(tag,id+' is expandable');assert.ok(!/\sopen(?:\s|>)/.test(tag),id+' starts collapsed');
   }
-  X.restoreView({analysis:{book:3,year:'2024',season:'s'},analysisExpanded:['skills']});
+  X.restoreView({analysis:{book:0,year:'2024',season:'s'},analysisExpanded:['skills']});
+  assert.ok(X.page({page:'exam-analysis'}).includes('href="#exam-analysis/3/2024/s"'));
+  X.enterRoute({page:'exam-analysis',analysis:{book:3,year:'2024',season:'s'}});
   html=X.page({page:'exam-analysis'});
   assert.equal((html.match(/class="analysis-book-row"/g)||[]).length,0);
+  assert.ok(!html.includes('id="analysis-concepts"'));
+  assert.ok(!html.includes('id="analysis-method"'));
   assert.ok(html.includes('#exam-topic/3/gases/2024/s'));
   assert.ok(!html.includes('#exam-topic/3/induction/'));
   assert.match(html,/<details[^>]*data-analysis-panel="skills" open>/);
@@ -46,13 +52,21 @@ for(locale of ['fi','en']){
   assert.equal((html.match(/class="panel topic-question"/g)||[]).length,selected.length);
   for(const tag of html.match(/<details class="topic-answers"[^>]*>/g)||[])assert.ok(!/\sopen(?:\s|>)/.test(tag),'answers start hidden');
   assert.ok(html.includes('data-navigation-back'));
+  assert.ok(html.includes('data-navigation-back href="#exam-analysis/3/2024/s"'));
+  assert.equal((html.match(/class="topic-part-match"/g)||[]).length,1);
+  assert.ok(html.includes('data-topic-answer="2024-s-10:10.3"'));
+  assert.ok(!html.includes('data-topic-answer="2024-s-10:10.2"'));
+  assert.ok(html.includes('data-topic-answer="2024-s-10"'));
   assert.ok(!/undefined|NaN|Infinity/.test(html));
   for(const q of selected)assert.ok(html.includes('id="topic-question-'+q.id+'"'));
   // Returning preserves deliberate reveals, while a fresh topic visit starts closed.
-  X.restoreView({topicAnswers:selected.slice(0,1).map(q=>q.id),analysisExpanded:['skills']});
+  X.restoreView({topicAnswers:['2024-s-10:10.3'],analysisExpanded:['skills']});
   const saved=X.captureView();
   X.enterRoute(r,{restoring:true});
   assert.deepEqual(X.captureView().topicAnswers,saved.topicAnswers);
+  const opened=X.page(r);
+  assert.match(opened,/data-topic-answer="2024-s-10:10\.3" open>/);
+  assert.doesNotMatch(opened,/data-topic-answer="2024-s-10" open>/);
   X.enterRoute(r);assert.deepEqual(X.captureView().topicAnswers,[]);
   assert.deepEqual(X.captureView().analysisExpanded,['skills']);
 }

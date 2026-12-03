@@ -56,6 +56,9 @@
    .map(c=>({...c,percent:a.scoped.length?100*c.count/a.scoped.length:0,total:a.scoped.length}));
  }
  function topicLink(id,n=af.book,year=af.year,season=af.season){return `#exam-topic/${+n||0}/${encodeURIComponent(id)}/${year}/${season}`;}
+ function analysisLink({book,year,season}){
+  return `#exam-analysis/${book}/${year}/${season}`;
+ }
  function topicQuestions(tasks,papers,selection,id){
   const paperMap=new Map(papers.map(p=>[p.id,p]));
   return analyse(tasks,papers,selection).scoped.filter(q=>q.concepts.includes(id))
@@ -80,48 +83,74 @@
    <div class="eyebrow">FY${af.book} · ${T('AIHEIDEN ESIINTYVYYS','TOPIC COVERAGE')}</div><h2>${T(`Mitä aiheita FY${af.book}-tehtävissä kysytään?`,`Which topics appear in FY${af.book} questions?`)}</h2>
    <p>${T(`Osuus valituista ${scope} FY${af.book}-tehtävästä (tehtävät 2–11). Yksi tehtävä voi käsitellä useita aiheita, joten prosentteja ei lasketa yhteen. Avaa aihe nähdäksesi kaikki sen tehtävät.`,`Share of the ${scope} selected FY${af.book} questions (Tasks 2–11). A question can cover several topics, so percentages do not add to 100%. Open a topic to see all its questions.`)}</p>${topicRows(topics)}`:
    `<div class="eyebrow">${T('KIRJAKOHTAINEN ESIINTYVYYS','COVERAGE BY BOOK')}</div><h2>${T('Mihin kirjoihin tehtävät liittyvät?','Which books do questions draw on?')}</h2>
-   <p>${T('Osuus valituista tehtävistä 2–11. Sama tehtävä voi liittyä useaan kirjaan, joten prosentteja ei lasketa yhteen. Valitse kirja yllä nähdäksesi sen aiheiden osuudet.','Share of selected Tasks 2–11. A question can draw on several books, so percentages do not add to 100%. Choose a book above to see its topics.')}</p>
-   ${a.coverage.map(x=>`<article class="analysis-book-row"><div><a href="#exam-practice/${x.book}"><b>FY${x.book}</b> ${E(B(x.book).name)}</a><strong>${total?Math.round(100*x.count/total):0}%</strong></div>${bar(x.count,total)}<small>${x.count} / ${total} ${T('tehtävää','questions')} · ${x.papers} / ${a.chosen.length} ${T('kokeessa','papers')}</small>${evidence(x.ids)}</article>`).join('')}`;
+   <p>${T('Osuus valituista tehtävistä 2–11. Sama tehtävä voi liittyä useaan kirjaan, joten prosentteja ei lasketa yhteen. Avaa kirja nähdäksesi sen aiheiden osuudet.','Share of selected Tasks 2–11. A question can draw on several books, so percentages do not add to 100%. Open a book to see its topic percentages.')}</p>
+   ${a.coverage.map(x=>`<article class="analysis-book-row"><div><a class="analysis-book-link" href="${analysisLink({...af,book:x.book})}"><b>FY${x.book}</b> ${E(B(x.book).name)}</a><strong>${total?Math.round(100*x.count/total):0}%</strong></div>${bar(x.count,total)}<small>${x.count} / ${total} ${T('tehtävää','questions')} · ${x.papers} / ${a.chosen.length} ${T('kokeessa','papers')}</small>${evidence(x.ids)}</article>`).join('')}`;
   const skills=a.skills.map(s=>`<div class="analysis-skill"><span>${T(...skillLabels[s.id])}</span><b>${s.count} / ${scope}</b>${bar(s.count,scope)}</div>`).join('');
   const heatmap=`<p>${T('Solun arvo on kirjaan liittyvien tehtävien 2–11 määrä. Sarakkeet eivät ole erillisiä pisteosuuksia.','A cell counts Tasks 2–11 drawing on that book. Columns are not separate shares of exam marks.')}</p><div class="analysis-table-scroll"><table><caption class="sr-only">${T('Tehtävien lukumäärä kirjoittain ja kokeittain','Question counts by book and paper')}</caption><thead><tr><th scope="col">${T('Koe','Paper')}</th>${ctx.books.map(b=>`<th scope="col">FY${b.n}</th>`).join('')}</tr></thead><tbody>${[...a.chosen].reverse().map(p=>`<tr><th scope="row"><a href="#exam-practice/0" data-exam-action="paper" data-paper="${p.id}">${paperName(p)}</a></th>${ctx.books.map(b=>{const c=a.extended.filter(q=>q.paper===p.id&&q.books.includes(b.n)).length;return `<td><span class="heat-cell heat-${Math.min(4,c)}">${c}</span></td>`;}).join('')}</tr>`).join('')}</tbody></table></div>`;
-  const methods=`<ol><li>${T('Aineisto: 14 koetta vuosilta 2020–2026, kevät ja syksy. Yhteensä 154 numeroitua tehtävää.','Dataset: 14 papers from spring and autumn 2020–2026, containing 154 numbered question sets.')}</li>
-   <li>${T('Päävertailussa ovat tehtävät 2–11. Monen aihepiirin tehtävä 1 käsitellään erikseen.','The main comparison uses Tasks 2–11. Mixed-topic Task 1 sections are separate.')}</li>
-   <li>${T('Kun kirja on valittu, aiheen prosentti on sen sisältävien tehtävien määrä jaettuna valitun kirjan tehtävämäärällä. Mukana ovat kirjan aiheet ja yhteiset mittaus- ja aineistotaidot.','For a selected book, a topic percentage is the number of questions containing it divided by the selected book’s question count. Book topics and shared measurement and data skills are included.')}</li>
-   <li>${T('Kirjat ja aiheet merkitään fysiikan sisällön perusteella. Sama tehtävä voi kuulua useaan ryhmään. Luokittelu on sivuston pedagoginen tulkinta.','Books and topics are tagged by physical content. A question can belong to several groups. Tagging is the site’s pedagogical interpretation.')}</li>
-   <li>${T('Luvut kuvaavat aiempia kokeita, eivät tulevien kokeiden todennäköisyyksiä, pisteosuuksia tai arvosanoja.','Counts describe past papers, not future probabilities, point shares or grades.')}</li></ol><a class="text-link" href="#resources">${T('Lähteet ja käyttöehdot','Sources & attribution')}</a>`;
   return `<main id="main" class="page-width exam-page analysis-page" tabindex="-1">
    <div class="exam-page-intro"><div><div class="eyebrow">${T('KOEANALYYSI · 2020–2026','EXAM ANALYSIS · 2020–2026')}</div><h1>${T('Mitä kokeissa todella kysytään?','What do the exams actually ask?')}</h1><p>${T('Valitse kirja ja tutkintokerrat. Tutki aiheiden osuuksia ja avaa niihin liittyvät tehtävät.','Choose a book and papers. Explore topic percentages and open the questions behind them.')}</p></div><a class="btn primary" href="#exam-practice/0">${T('Avaa yo-harjoittelu','Open exam practice')}</a></div>
    <div class="exam-analysis-filters"><label>${T('Kirja','Book')}<select data-analysis-filter="book"><option value="0">${T('Kaikki kirjat','All books')}</option>${ctx.books.map(b=>`<option value="${b.n}" ${af.book===b.n?'selected':''}>FY${b.n} · ${E(b.name)}</option>`).join('')}</select></label>${yearSelect(af.year,'analysis')}${seasonSelect(af.season,'analysis')}</div>
    <div class="exam-stat-grid"><article><b>${a.chosen.length}</b><span>${T('koetta rajauksessa','papers selected')}</span></article><article><b>${af.book?scope:total}</b><span>${af.book?`FY${af.book} · `:''}${T('tehtävää 2–11','questions in Tasks 2–11')}</span></article><article><b>${af.book?topics.length:6}</b><span>${af.book?T('aihetta ja yhteistä taitoa','topics and shared skills'):T('kirjaa vertailussa','books compared')}</span></article></div>
    <section class="panel analysis-coverage" id="analysis-books">${coverage}</section>
    <div class="analysis-more-sections">
-    ${analysisDisclosure('concepts',T('Mitkä ideat toistuvat?','Which ideas keep returning?'),T('Avaa käsitteiden tarkempi erittely ja niihin liittyvät tehtävät.','Explore the concept breakdown and its questions.'),topicRows(topics))}
+    ${af.book?'':analysisDisclosure('concepts',T('Mitkä ideat toistuvat?','Which ideas keep returning?'),T('Avaa käsitteiden tarkempi erittely ja niihin liittyvät tehtävät.','Explore the concept breakdown and its questions.'),topicRows(topics))}
     ${analysisDisclosure('skills',T('Ratkaisutaidot','Problem-solving skills'),T('Katso, millaisia taitoja valitut tehtävät vaativat.','See which skills the selected questions require.'),`<p>${T('Sama tehtävä voi vaatia useita taitoja. Luvut koskevat valittua kirjaa ja tutkintokertoja.','A question can require several skills. Counts follow the selected book and papers.')}</p>${skills}`)}
     ${analysisDisclosure('heatmap',T('Kirjojen yhteydet eri vuosina','Book coverage across papers'),T('Vertaa kirjojen esiintymistä koe kokeelta.','Compare book coverage paper by paper.'),heatmap)}
     ${analysisDisclosure('revision',T('Kertaa ja sovella','Revise and apply'),T('Avaa valintaan liittyvät kertauskortit.','Open revision cards related to this selection.'),`<div class="analysis-revision-list">${recommendations.map(({note,count})=>`<a href="${nlink(note)}"><small>FY${note.book} · ${count} ${T('tehtävää','questions')}</small><strong>${E(note.title)}</strong><p>${E(note.lead)}</p></a>`).join('')}</div>`)}
-    ${analysisDisclosure('method',T('Miten analyysi on tehty?','How was this analysis made?'),T('Laskentatapa, rajaukset ja lähteet.','Counting method, scope and sources.'),methods)}
    </div>
    <section class="analysis-choice-link"><div><h2>${T('Monivalinnat ja täydennykset','Choice items and completions')}</h2><p>${a.mcq.length} ${T('vaihtoehtokysymystä valituissa kokeissa. Eri aihepiirien tehtävä 1 on erillään yllä olevista prosenttiosuuksista.','choice items in the selected papers. Mixed-topic Task 1 sections are separate from the percentages above.')}</p></div><a class="btn secondary" href="#exam-practice/0" data-exam-action="quick">${T('Harjoittele monivalintoja','Practise multiple choice')}</a></section>
   </main>`;
  }
- function topicQuestionCard(q){
+ function topicPartAnswer(part,choice){
+  const accepted=choice?(choice.acceptedIndices||[choice.correctIndex]).map(i=>`${String.fromCharCode(65+i)} · ${E(choice.options[i])}`).join('; '):'';
+  return `${choice?`<p class="topic-correct-choice"><strong>${T('Hyväksytty vastaus','Accepted answer')}: ${accepted}</strong></p>`:''}
+   <p>${E(part.answer)}</p>
+   ${choice&&L(choice.explanation)!==L(part.answer)?`<p>${E(choice.explanation)}</p>`:''}
+   ${choice?.ambiguity?`<p>${E(choice.ambiguity)}</p>`:''}
+   ${(part.tex||[]).map(M).join('')}`;
+ }
+ function topicAnswerDisclosure(key,show,hide,body){
+  return `<details class="topic-answers" data-topic-answer="${esc(key)}" ${topicAnswers.includes(key)?'open':''}>
+   <summary><span class="when-closed">${esc(show)}</span><span class="when-open">${esc(hide)}</span></summary>
+   <div>${body}</div>
+  </details>`;
+ }
+ function topicQuestionCard(q,topicId){
+  const parts=q.parts.map(part=>{
+   const choice=q.mcq.find(item=>item.label===part.label);
+   const matches=part.concepts?.includes(topicId)||choice?.concepts?.includes(topicId);
+   return {part,choice,matches,answer:topicPartAnswer(part,choice)};
+  });
+  const extraFormulas=q.formulas.filter(tex=>!q.parts.some(part=>(part.tex||[]).includes(tex)));
+  const fullSolution=`<p>${E(q.solution)}</p>
+   ${parts.map(({part,answer})=>`<section><h3>${esc(part.label)}</h3>${answer}</section>`).join('')}
+   ${extraFormulas.map(M).join('')}
+   <aside class="warning-box"><h3>${T('Vältä tämä virhe','Avoid this trap')}</h3><p>${E(q.pitfall)}</p></aside>`;
   return `<article class="panel topic-question" id="topic-question-${q.id}">
    <header><div class="eyebrow">${paperName(P(q.paper))} · ${T('Tehtävä','Task')} ${q.number} · ${q.points} p</div><h2>${E(q.title)}</h2></header>
    <p class="topic-question-prompt">${E(q.prompt)}</p>
    ${q.needsOriginal?`<p class="exam-stimulus-notice">${T('Avaa alkuperäiset kuvat, videot ja taulukot tehtävän lähdelinkistä.','Open the original figures, videos and tables using the source link.')}</p>`:''}${sources(q)}
-   <div class="topic-question-parts">${q.parts.map(p=>{const m=q.mcq.find(m=>m.label===p.label);return `<section><h3><span>${esc(p.label)} · ${p.points} p</span>${E(m?m.question:p.prompt)}</h3>${m?`<ol type="A" class="topic-choice-options">${m.options.map(o=>`<li>${E(o)}</li>`).join('')}</ol>`:''}</section>`;}).join('')}</div>
-   <details class="topic-answers" data-topic-answer="${q.id}" ${topicAnswers.includes(q.id)?'open':''}><summary><span class="when-closed">${T('Näytä vastaukset','Show answers')}</span><span class="when-open">${T('Piilota vastaukset','Hide answers')}</span></summary>
-    <div><p>${E(q.solution)}</p>${q.parts.map(p=>{const m=q.mcq.find(m=>m.label===p.label);return `<section><h3>${esc(p.label)}</h3>${m?`<p class="topic-correct-choice"><strong>${T('Hyväksytty vastaus','Accepted answer')}: ${(m.acceptedIndices||[m.correctIndex]).map(i=>`${String.fromCharCode(65+i)} · ${E(m.options[i])}`).join('; ')}</strong></p>`:''}<p>${E(p.answer)}</p>${m&&L(m.explanation)!==L(p.answer)?`<p>${E(m.explanation)}</p>`:''}${m?.ambiguity?`<p>${E(m.ambiguity)}</p>`:''}${(p.tex||[]).map(M).join('')}</section>`;}).join('')}${q.formulas.filter(tex=>!q.parts.some(p=>(p.tex||[]).includes(tex))).map(M).join('')}<aside class="warning-box"><h3>${T('Vältä tämä virhe','Avoid this trap')}</h3><p>${E(q.pitfall)}</p></aside></div>
-   </details><a class="text-link topic-workspace-link" href="${qlink(q.id)}">${T('Avaa harjoittelunäkymä','Open practice workspace')}</a>
+   <div class="topic-question-parts">
+    ${parts.map(({part,choice,matches,answer})=>`<section${matches?' class="topic-part-match"':''}>
+     <h3><span>${esc(part.label)} · ${part.points} p${matches?` · ${T('Liittyy aiheeseen','Matches topic')}`:''}</span>${E(choice?choice.question:part.prompt)}</h3>
+     ${choice?`<ol type="A" class="topic-choice-options">${choice.options.map(option=>`<li>${E(option)}</li>`).join('')}</ol>`:''}
+     ${matches?topicAnswerDisclosure(`${q.id}:${part.label}`,
+      T(`Näytä kohdan ${part.label} vastaus`,`Show answer for ${part.label}`),
+      T(`Piilota kohdan ${part.label} vastaus`,`Hide answer for ${part.label}`),answer):''}
+    </section>`).join('')}
+   </div>
+   ${topicAnswerDisclosure(q.id,T('Näytä kaikki vastaukset','Show all answers'),T('Piilota kaikki vastaukset','Hide all answers'),fullSolution)}
+   <a class="text-link topic-workspace-link" href="${qlink(q.id)}">${T('Avaa harjoittelunäkymä','Open practice workspace')}</a>
   </article>`;
  }
  function topicQuestionsPage(r){
   const selection={book:r.n,year:r.year||'all',season:r.season||'all'},known=focus.concepts[r.id];
   const qs=known?topicQuestions(bank.tasks,bank.papers,selection,r.id):[];
   const year=selection.year==='all'?T('Kaikki vuodet','All years'):esc(selection.year),season=selection.season==='all'?T('Kevät ja syksy','Spring & autumn'):T(selection.season==='k'?'Kevät':'Syksy',selection.season==='k'?'Spring':'Autumn');
-  return `<main id="main" class="page-width exam-page topic-questions-page" tabindex="-1"><a class="back-link" data-navigation-back data-exam-action="topic-back" data-book="${r.n}" data-year="${selection.year}" data-season="${selection.season}" href="#exam-analysis">${T('Takaisin','Back')}</a>
-   <div class="topic-collection-heading"><div class="eyebrow">${r.n?`FY${r.n}`:T('KAIKKI KIRJAT','ALL BOOKS')} · ${year} · ${season}</div><h1>${known?esc(C(r.id)):T('Aihetta ei löytynyt','Topic not found')}</h1><p>${qs.length} ${T('tehtävää samalla sivulla. Vastaukset avautuvat jokaisen tehtävän Näytä vastaukset -painikkeesta.','questions on one page. Use Show answers on each question to reveal its solutions.')}</p></div>
-   ${qs.length?`<nav class="topic-question-index" aria-label="${T('Sivun tehtävät','Questions on this page')}">${qs.map(q=>`<a href="${topicLink(r.id,r.n,selection.year,selection.season)}" data-exam-scroll="topic-question-${q.id}">${paperName(P(q.paper))} · ${q.number}</a>`).join('')}</nav><div class="topic-question-list">${qs.map(topicQuestionCard).join('')}</div>`:`<section class="panel"><p>${T('Tälle aiheelle ei löytynyt tehtäviä valituista kokeista.','No questions match this topic in the selected papers.')}</p><a class="text-link" href="#exam-analysis">${T('Avaa analyysi','Open analysis')}</a></section>`}
+  const backLabel=r.n?T(`Takaisin FY${r.n}-aiheisiin`,`Back to FY${r.n} topics`):T('Takaisin koeanalyysiin','Back to exam analysis');
+  return `<main id="main" class="page-width exam-page topic-questions-page" tabindex="-1"><a class="back-link" data-navigation-back href="${analysisLink(selection)}">${backLabel}</a>
+   <div class="topic-collection-heading"><div class="eyebrow">${r.n?`FY${r.n}`:T('KAIKKI KIRJAT','ALL BOOKS')} · ${year} · ${season}</div><h1>${known?esc(C(r.id)):T('Aihetta ei löytynyt','Topic not found')}</h1><p>${qs.length} ${T('tehtävää samalla sivulla. Aiheeseen liittyvät osatehtävät on merkitty.','questions on one page. Subquestions linked to this topic are marked.')}</p></div>
+   ${qs.length?`<nav class="topic-question-index" aria-label="${T('Sivun tehtävät','Questions on this page')}">${qs.map(q=>`<a href="${topicLink(r.id,r.n,selection.year,selection.season)}" data-exam-scroll="topic-question-${q.id}">${paperName(P(q.paper))} · ${q.number}</a>`).join('')}</nav><div class="topic-question-list">${qs.map(q=>topicQuestionCard(q,r.id)).join('')}</div>`:`<section class="panel"><p>${T('Tälle aiheelle ei löytynyt tehtäviä valituista kokeista.','No questions match this topic in the selected papers.')}</p></section>`}
   </main>`;
  }
  function noteMatches(note,q){return(!note.book||q.books.includes(note.book))&&q.concepts.includes(note.concepts[0]);}
@@ -161,10 +190,26 @@
  function goPractice(n){limit=12;const hash='#exam-practice/'+(+n||0);if(location.hash===hash)ctx.rerender();else ctx.navigate(hash);}
  function bind(){
   document.addEventListener('click',event=>{const jump=event.target.closest('[data-exam-scroll]');if(jump){event.preventDefault();const target=document.getElementById(jump.dataset.examScroll);if(target?.tagName==='DETAILS')target.open=true;target?.scrollIntoView({behavior:'smooth'});return;}const b=event.target.closest('[data-exam-action]');if(!b)return;const action=b.dataset.examAction;
-   if(action==='topic-back'){af={book:+b.dataset.book||0,year:b.dataset.year,season:b.dataset.season};}else if(action==='kind'){filters.kind=b.dataset.kind;limit=12;ctx.rerender(true);}else if(action==='more'){limit+=12;ctx.rerender(true);}else if(action==='clear'){filters={year:'all',season:'all',kind:'long',concept:'all',status:'all',search:''};limit=12;ctx.rerender(true);}else if(action==='save'){const id=b.dataset.id;records.saved=records.saved.includes(id)?records.saved.filter(x=>x!==id):[...records.saved,id];store();ctx.rerender(true);}else if(action==='review'){if(records.reviews[b.dataset.id]===b.dataset.status)delete records.reviews[b.dataset.id];else records.reviews[b.dataset.id]=b.dataset.status;store();ctx.rerender(true);ctx.toast(T('Oma arvio päivitetty.','Self-assessment updated.'));}else if(action==='reset-choice'){delete records.choices[b.dataset.id];store();ctx.rerender(true);}else if(action==='concept'){event.preventDefault();filters={year:af.year,season:af.season,kind:'long',concept:b.dataset.concept,status:'all',search:''};goPractice(b.dataset.book);}else if(action==='quick'){event.preventDefault();filters={year:af.year,season:af.season,kind:'quick',concept:'all',status:'all',search:''};goPractice(0);}else if(action==='paper'){event.preventDefault();const p=P(b.dataset.paper);filters={year:String(p.year),season:p.season,kind:'long',concept:'all',status:'all',search:''};goPractice(0);}
+   if(action==='kind'){filters.kind=b.dataset.kind;limit=12;ctx.rerender(true);}else if(action==='more'){limit+=12;ctx.rerender(true);}else if(action==='clear'){filters={year:'all',season:'all',kind:'long',concept:'all',status:'all',search:''};limit=12;ctx.rerender(true);}else if(action==='save'){const id=b.dataset.id;records.saved=records.saved.includes(id)?records.saved.filter(x=>x!==id):[...records.saved,id];store();ctx.rerender(true);}else if(action==='review'){if(records.reviews[b.dataset.id]===b.dataset.status)delete records.reviews[b.dataset.id];else records.reviews[b.dataset.id]=b.dataset.status;store();ctx.rerender(true);ctx.toast(T('Oma arvio päivitetty.','Self-assessment updated.'));}else if(action==='reset-choice'){delete records.choices[b.dataset.id];store();ctx.rerender(true);}else if(action==='concept'){event.preventDefault();filters={year:af.year,season:af.season,kind:'long',concept:b.dataset.concept,status:'all',search:''};goPractice(b.dataset.book);}else if(action==='quick'){event.preventDefault();filters={year:af.year,season:af.season,kind:'quick',concept:'all',status:'all',search:''};goPractice(0);}else if(action==='paper'){event.preventDefault();const p=P(b.dataset.paper);filters={year:String(p.year),season:p.season,kind:'long',concept:'all',status:'all',search:''};goPractice(0);}
   });
   document.addEventListener('input',event=>{const el=event.target;if(el.dataset.examDraft){records.drafts[el.dataset.examDraft]=el.value;store();}else if(el.name==='exam-choice'){const form=el.closest('[data-item]');records.choices[form.dataset.item]={...records.choices[form.dataset.item],value:el.value,checked:false};store();form.querySelector('.exam-feedback')?.remove();}});
-  document.addEventListener('change',event=>{const el=event.target;if(el.dataset.examFilter){filters[el.dataset.examFilter]=el.value;limit=12;ctx.rerender(true);}else if(el.dataset.analysisFilter){af[el.dataset.analysisFilter]=el.dataset.analysisFilter==='book'?+el.value:el.value;ctx.rerender(true);}else if(el.name==='source-reviewed'){const form=el.closest('[data-item]');records.choices[form.dataset.item]={...records.choices[form.dataset.item],sourceReviewed:el.checked};store();}});
+  document.addEventListener('change',event=>{
+   const el=event.target;
+   if(el.dataset.examFilter){
+    filters[el.dataset.examFilter]=el.value;
+    limit=12;
+    ctx.rerender(true);
+   }else if(el.dataset.analysisFilter){
+    const field=el.dataset.analysisFilter;
+    const value=field==='book'?+el.value:el.value;
+    ctx.navigate(analysisLink({...af,[field]:value}),true);
+    document.querySelector(`[data-analysis-filter="${field}"]`)?.focus({preventScroll:true});
+   }else if(el.name==='source-reviewed'){
+    const form=el.closest('[data-item]');
+    records.choices[form.dataset.item]={...records.choices[form.dataset.item],sourceReviewed:el.checked};
+    store();
+   }
+  });
   document.addEventListener('toggle',event=>{const panel=event.target.dataset?.analysisPanel;if(panel)analysisExpanded=event.target.open?unique([...analysisExpanded,panel]):analysisExpanded.filter(id=>id!==panel);const answer=event.target.dataset?.topicAnswer;if(answer)topicAnswers=event.target.open?unique([...topicAnswers,answer]):topicAnswers.filter(id=>id!==answer);const key=event.target.dataset?.examReveal;if(key){records.revealed[key]=event.target.open;store();}},true);
   document.addEventListener('submit',event=>{const form=event.target;if(!form.dataset.examForm)return;event.preventDefault();if(form.dataset.examForm==='filters'){filters.search=String(new FormData(form).get('exam-search')||'');limit=12;ctx.rerender(true);}else if(form.dataset.examForm==='choice'){const raw=new FormData(form).get('exam-choice');if(raw===null)return;const q=bank.tasks.flatMap(q=>q.mcq).find(m=>m.id===form.dataset.item),value=+raw,result=evaluateChoice(q,value);if(!result.valid)return;records.choices[q.id]={...records.choices[q.id],value,checked:true,correct:result.correct,ambiguous:result.ambiguous};store();ctx.rerender(true);document.querySelector(`[data-item="${q.id}"] .exam-feedback`)?.scrollIntoView({block:'nearest'});}});
  }
@@ -177,6 +222,10 @@
   topicAnswers=Array.isArray(view.topicAnswers)?view.topicAnswers:[];
   if(Number.isInteger(view.limit)&&view.limit>=12)limit=view.limit;
  }
- function enterRoute(r,{restoring=false}={}){if(r.page==='exam-topic'&&!restoring)topicAnswers=[];}
+ function enterRoute(r,{restoring=false}={}){
+  if(restoring)return;
+  if(r.page==='exam-analysis'&&r.analysis)af={...r.analysis};
+  if(r.page==='exam-topic')topicAnswers=[];
+ }
  return{enterRoute,topicCoverage,topicQuestions,topicTitle:C,captureView,restoreView,configure,reload,page,analyse,evaluateChoice,matchTask,selectPapers,progress,bookFocus,topicFocus,topicPractice,diagram,resources,noteMatches,KEY};
 });

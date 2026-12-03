@@ -78,6 +78,11 @@
     if (a[0] === 'cross-revision') return {page:a[0], n:0, id:a[1] || '', section:a[2] || ''};
     const page = ['library','course','study','saved','formulas','resources','exam-practice','exam-analysis','exam-focus','exam-topic'].includes(a[0]) ? a[0] : 'library';
     const n = books.some(b => b.n === +a[1]) ? +a[1] : page.startsWith('exam-') ? 0 : 3;
+    if (page === 'exam-analysis' && a[1] !== undefined) {
+      const year = /^20[0-9]{2}$/.test(a[2]) ? a[2] : 'all';
+      const season = ['k','s'].includes(a[3]) ? a[3] : 'all';
+      return {page,n,analysis:{book:n,year,season}};
+    }
     const legacyTopics = {5: ['fy5-circular', 'fy5-spring', 'fy5-waves', 'fy5-standing', 'fy5-sound'],
       6: ['fy6-field', 'fy6-potential', 'fy6-current', 'fy6-kirchhoff', 'fy6-power']};
     const id = page === 'course' && legacyTopics[n] && /^topic-[0-4]$/.test(a[2])
@@ -520,7 +525,7 @@
       item.tasks=item.papers.map(id=>taskById.get(id));
       (lesson.examLessons ||= []).push(item);
     }
-    FysiikkaExams.configure({data:examData,focus:examFocus,books,courses,getLang:()=>state.lang,rerender:render,toast,navigate:destination=>navigation.go(destination)});
+    FysiikkaExams.configure({data:examData,focus:examFocus,books,courses,getLang:()=>state.lang,rerender:render,toast,navigate:(destination,replace)=>navigation.go(destination,replace)});
     if(!state.legacyImported){
       let legacy=null;try{legacy=JSON.parse(localStorage.getItem('fysiikka-fy3-v1')||'null');}catch{}
       if(!hadStoredState&&legacy){state.lang=legacy.lang==='fi'?'fi':'en';state.resume=legacy.resume||state.resume;}
