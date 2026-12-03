@@ -16,7 +16,7 @@ for(const name of['index.html','revision/index.html']){
   }
 }
 const main=fs.readFileSync(path.join(root,'index.html'),'utf8');
-assert.ok(main.includes('site.js?v=17')&&main.includes('electromagnetism.js?v=9')&&!main.includes('src="app.js'));
+assert.ok(main.includes('site.js?v=18')&&main.includes('electromagnetism.js?v=9')&&!main.includes('src="app.js'));
 const js=fs.readFileSync(path.join(root,'site.js'),'utf8');
 assert.ok(!js.includes('Layout preview')&&!js.includes('current revision site'));
 for(const name of ['fy4','fy7','fy8'])assert.ok(js.includes(name+'.json?v=10'));

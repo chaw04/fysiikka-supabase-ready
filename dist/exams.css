@@ -41,8 +41,6 @@
 .analysis-choice-link h2{font:600 1.125rem/1.5 OpenAI,Arial,sans-serif;letter-spacing:0}
 .analysis-choice-link p{font-size:1rem;line-height:1.7;max-width:75ch;color:var(--muted);margin-top:8px}
 .analysis-choice-link>.btn{flex-shrink:0}
-.analysis-disclosure-body>ol{padding-left:24px;font-size:1rem;line-height:1.8;margin-block:20px}
-.analysis-disclosure-body>ol>li{margin-block:12px;padding-left:4px}
 .analysis-empty{padding-block:20px}
 .topic-questions-page{max-width:1100px}
 .topic-collection-heading h1{margin-top:15px}
@@ -70,3 +68,8 @@
 @media(max-width:1000px){.analysis-topic-list{grid-template-columns:1fr}.analysis-revision-list{grid-template-columns:1fr}.analysis-choice-link{flex-wrap:wrap}}
 @media(max-width:760px){.analysis-disclosure>summary{padding:20px;gap:15px}.analysis-disclosure-body{padding:8px 20px 20px}.analysis-page .exam-stat-grid{grid-template-columns:1fr}.topic-question{padding:22px}.disclosure-action{font-size:.875rem}}
 .topic-questions-page>.back-link{position:sticky;top:88px;z-index:20;display:inline-flex;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:10px 18px;box-shadow:0 2px 8px #203b330a}
+
+.analysis-book-link{text-decoration:underline;text-underline-offset:.2em;color:var(--green)}
+.topic-question-parts>section.topic-part-match{margin-block:10px;padding:16px 18px;border:0;border-left:3px solid var(--green);border-radius:6px;background:var(--pale)}
+.topic-part-match h3>span{color:var(--green)}
+.topic-part-match .topic-answers{background:var(--white)}
