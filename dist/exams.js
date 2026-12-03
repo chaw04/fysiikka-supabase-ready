@@ -27,7 +27,7 @@
  function reload(){records={drafts:{},reviews:{},choices:{},saved:[],revealed:{}};try{const r=JSON.parse(localStorage.getItem(KEY)||'{}');for(const key of ['drafts','reviews','choices','revealed'])if(r[key]&&typeof r[key]==='object'&&!Array.isArray(r[key]))records[key]=r[key];if(Array.isArray(r.saved))records.saved=r.saved;}catch{storageOK=false;}}
  function configure(options){ctx=options;bank=options.data;focus=options.focus;reload();if(typeof document!=='undefined')bind();}
  function progress(){const known=new Set(bank.tasks.flatMap(q=>q.mcq.map(m=>m.id))),attempts=Object.entries(records.choices).filter(([id,a])=>known.has(id)&&a.checked&&!a.ambiguous);return{reviewed:bank.tasks.filter(q=>records.reviews[q.id]==='mastered').length,checked:attempts.length,correct:attempts.filter(([,a])=>a.correct).length};}
- const back=href=>`<a class="back-link" href="${href}">← ${T('Takaisin','Back')}</a>`;
+ const back=href=>`<a class="back-link" data-navigation-back href="${href}">← ${T('Takaisin','Back')}</a>`;
  function bookTabs(n){return `<nav class="exam-book-tabs" aria-label="${T('Valitse kirja','Choose a book')}"><a href="#exam-practice/0" ${!n?'aria-current="page"':''}>${T('Kaikki kirjat','All books')}</a>${ctx.books.map(b=>`<a href="#exam-practice/${b.n}" ${n===b.n?'aria-current="page"':''}>FY${b.n}<small>${E(b.name)}</small></a>`).join('')}</nav>`;}
  function yearSelect(value,kind='exam'){return `<label>${T('Vuosi','Year')}<select data-${kind}-filter="year"><option value="all">${T('Kaikki vuodet','All years')}</option>${unique(bank.papers.map(p=>p.year)).sort((a,b)=>b-a).map(y=>`<option value="${y}" ${String(y)===String(value)?'selected':''}>${y}</option>`).join('')}</select></label>`;}
  function seasonSelect(value,kind='exam'){return `<label>${T('Tutkintokerta','Season')}<select data-${kind}-filter="season">${[['all','Kevät ja syksy','Spring & autumn'],['k','Kevät','Spring'],['s','Syksy','Autumn']].map(([v,fi,en])=>`<option value="${v}" ${v===value?'selected':''}>${T(fi,en)}</option>`).join('')}</select></label>`;}
@@ -88,7 +88,7 @@
   return `<figure class="exam-science-diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 315" role="img" aria-label="${esc(names[kind])}" fill="#244b42"><title>${esc(names[kind])}</title>${b}</svg><figcaption>${esc(names[kind])}. ${T('Alkuperäinen kaaviokuva; ei mittausaineistoa.','Original schematic; not measured exam data.')}</figcaption></figure>`;
  }
  function page(r){return r.page==='exam-analysis'?analysisPage():r.page==='exam-focus'?focusPage(r.n,r.id):r.id?taskPage(r.n,r.id):practicePage(r.n);}
- function goPractice(n){limit=12;const hash='#exam-practice/'+(+n||0);if(location.hash===hash)ctx.rerender();else location.hash=hash;}
+ function goPractice(n){limit=12;const hash='#exam-practice/'+(+n||0);if(location.hash===hash)ctx.rerender();else ctx.navigate(hash);}
  function bind(){
   document.addEventListener('click',event=>{const jump=event.target.closest('[data-exam-scroll]');if(jump){event.preventDefault();document.getElementById(jump.dataset.examScroll)?.scrollIntoView({behavior:'smooth'});return;}const b=event.target.closest('[data-exam-action]');if(!b)return;const action=b.dataset.examAction;
    if(action==='kind'){filters.kind=b.dataset.kind;limit=12;ctx.rerender(true);}else if(action==='more'){limit+=12;ctx.rerender(true);}else if(action==='clear'){filters={year:'all',season:'all',kind:'long',concept:'all',status:'all',search:''};limit=12;ctx.rerender(true);}else if(action==='save'){const id=b.dataset.id;records.saved=records.saved.includes(id)?records.saved.filter(x=>x!==id):[...records.saved,id];store();ctx.rerender(true);}else if(action==='review'){if(records.reviews[b.dataset.id]===b.dataset.status)delete records.reviews[b.dataset.id];else records.reviews[b.dataset.id]=b.dataset.status;store();ctx.rerender(true);ctx.toast(T('Oma arvio päivitetty.','Self-assessment updated.'));}else if(action==='reset-choice'){delete records.choices[b.dataset.id];store();ctx.rerender(true);}else if(action==='concept'){event.preventDefault();filters={year:af.year,season:af.season,kind:'long',concept:b.dataset.concept,status:'all',search:''};goPractice(b.dataset.book);}else if(action==='quick'){event.preventDefault();filters={year:af.year,season:af.season,kind:'quick',concept:'all',status:'all',search:''};goPractice(0);}else if(action==='paper'){event.preventDefault();const p=P(b.dataset.paper);filters={year:String(p.year),season:p.season,kind:'long',concept:'all',status:'all',search:''};goPractice(0);}
@@ -98,5 +98,12 @@
   document.addEventListener('toggle',event=>{const key=event.target.dataset?.examReveal;if(key){records.revealed[key]=event.target.open;store();}},true);
   document.addEventListener('submit',event=>{const form=event.target;if(!form.dataset.examForm)return;event.preventDefault();if(form.dataset.examForm==='filters'){filters.search=String(new FormData(form).get('exam-search')||'');limit=12;ctx.rerender(true);}else if(form.dataset.examForm==='choice'){const raw=new FormData(form).get('exam-choice');if(raw===null)return;const q=bank.tasks.flatMap(q=>q.mcq).find(m=>m.id===form.dataset.item),value=+raw,result=evaluateChoice(q,value);if(!result.valid)return;records.choices[q.id]={...records.choices[q.id],value,checked:true,correct:result.correct,ambiguous:result.ambiguous};store();ctx.rerender(true);document.querySelector(`[data-item="${q.id}"] .exam-feedback`)?.scrollIntoView({block:'nearest'});}});
  }
- return{configure,reload,page,analyse,evaluateChoice,matchTask,selectPapers,progress,bookFocus,topicFocus,topicPractice,diagram,resources,noteMatches,KEY};
+ function captureView(){return {filters:{...filters},analysis:{...af},limit};}
+ function restoreView(view){
+  if(!view||typeof view!=='object')return;
+  if(view.filters)filters={...filters,...view.filters};
+  if(view.analysis)af={...af,...view.analysis};
+  if(Number.isInteger(view.limit)&&view.limit>=12)limit=view.limit;
+ }
+ return{captureView,restoreView,configure,reload,page,analyse,evaluateChoice,matchTask,selectPapers,progress,bookFocus,topicFocus,topicPractice,diagram,resources,noteMatches,KEY};
 });

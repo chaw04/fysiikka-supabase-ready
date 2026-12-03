@@ -84,15 +84,15 @@
     if(page==='formulas'||page==='resources'){location.assign(new URL('./#'+page,document.baseURI).href);return;}
     const hash=['lesson','applications'].includes(page)&&id?`${page}/${id}/${tab}`:page;
     document.body.classList.remove('menu-open');
-    if(location.hash.slice(1)===hash)readRoute();else location.hash=hash;
+    if(location.hash.slice(1)===hash)readRoute();else navigation.go('#'+hash);
   }
-  function readRoute() {
+  function readRoute({restoring=false}={}) {
     const [page,id,tab]=location.hash.slice(1).split('/');
     const valid=['home','lesson','practice','formulas','labs','exam','resources','applications'];
     route={page:valid.includes(page)?page:'home',id,tab:['theory','example','practice','formulas','visuals'].includes(tab)?tab:'theory'};
     if(route.page==='applications'&&route.id&&route.tab==='theory')route.tab='example';
     if(route.page==='lesson') {route.id=currentLesson().id;state.resume=route.id;save();}
-    pageNumber=0;render();window.scrollTo(0,0);
+    if(!restoring)pageNumber=0;render();if(!restoring)window.scrollTo(0,0);
     document.querySelector('#main h1')?.focus({preventScroll:true});
   }
   function button(text,action,cls='btn',extra='') {return `<button class="${cls}" data-action="${action}" ${extra}>${text}</button>`;}
@@ -441,7 +441,12 @@
     if(e.key==='Enter'&&e.target.dataset.answer&&e.target.tagName==='INPUT'){e.preventDefault();check(e.target.dataset.answer);}
   });
   window.addEventListener('resize',syncDrawer);
-  window.addEventListener('hashchange',()=>{if(course)readRoute();});
+  const navigation=FysiikkaNavigation.create({
+    isRoute: value => /^#(?:home|lesson|practice|formulas|labs|exam|resources|applications)(?:\/|$)/.test(value),
+    capture: () => ({filters:{...filters},pageNumber}),
+    restore: view => {filters={...filters,...view.filters};pageNumber=Number.isInteger(view.pageNumber)?view.pageNumber:0;},
+    change: readRoute
+  });
   window.addEventListener('fysiikka:auth-state-replaced',()=>{
     state={lang:'fi',completed:[],bookmarks:[],responses:{},notes:{},resume:'systems',exam:null,caseResponses:{}};
     lang='fi';
@@ -454,6 +459,6 @@
   });
   fetch('content.json?v=4').then(r=>{if(!r.ok)throw Error('content');return r.json();}).then(data=>{
     course=data;try{restore(JSON.parse(localStorage.getItem(STORAGE)||'null'));}catch{/* Start clean if a stored value is unreadable. */}
-    readRoute();setInterval(updateTimer,1000);
+    navigation.start();setInterval(updateTimer,1000);
   }).catch(()=>{app.innerHTML=`<div class="loading"><span>${U('Materiaalia ei voitu avata. Päivitä sivu ja yritä uudelleen.','The course could not load. Refresh this page and try again.')}</span></div>`;});
 })();

@@ -139,7 +139,7 @@
   function courseSidebar(b) {
     const data=courses[b.n],stats=progressFor(b.n);
     const groups=data?data.groups.map((g,i)=>({title:l(g),topics:data.lessons.filter(s=>s.group===i)})):[{title:t('SUUNNITELTU SISÄLTÖ','PLANNED SYLLABUS'),topics:b.topics.map((q,i)=>({id:'topic-'+i,title:{fi:q[0],en:q[1]}}))}];
-    return `<aside class="course-sidebar ${menuOpen?'open':''}" id="topic-menu" aria-label="${t('Kirjan aiheet','Book topics')}" ${innerWidth<=760&&!menuOpen?'inert':''}><button class="icon-button mobile-topics-button sidebar-close" data-action="menu" aria-label="${t('Sulje aiheet','Close topics')}">${I('close')}</button><a class="back-link" href="#library">${I('back')}${t('Takaisin kirjastoon','Back to library')}</a><div class="sidebar-book"><div class="eyebrow">FYSIIKKA ${b.n}</div><h2>${e(l(b.name))}</h2><div class="progress"><span style="width:${stats.percent}%"></span></div><div class="row"><span>${data?t(`${stats.done} / ${stats.total} kerrattu`,`${stats.done} / ${stats.total} revised`):t('Sisältö tulossa','Content coming next')}</span><span>${Math.round(stats.percent)}%</span></div></div>
+    return `<aside class="course-sidebar ${menuOpen?'open':''}" id="topic-menu" aria-label="${t('Kirjan aiheet','Book topics')}" ${innerWidth<=760&&!menuOpen?'inert':''}><button class="icon-button mobile-topics-button sidebar-close" data-action="menu" aria-label="${t('Sulje aiheet','Close topics')}">${I('close')}</button><a class="back-link" data-navigation-back href="${route.id?'#course/'+b.n:'#library'}">${I('back')}${t('Takaisin','Back')}</a><div class="sidebar-book"><div class="eyebrow">FYSIIKKA ${b.n}</div><h2>${e(l(b.name))}</h2><div class="progress"><span style="width:${stats.percent}%"></span></div><div class="row"><span>${data?t(`${stats.done} / ${stats.total} kerrattu`,`${stats.done} / ${stats.total} revised`):t('Sisältö tulossa','Content coming next')}</span><span>${Math.round(stats.percent)}%</span></div></div>
     <a class="exam-sidebar-link" href="#exam-practice/${b.n}">${I('practice')}${t('YO-harjoittelu','Exam practice')} · FY${b.n}</a><a class="text-link" href="#exam-analysis">${I('chart')}${t('Erillinen koeanalyysi','Separate exam analysis')}</a>
     ${groups.map((g,i)=>`<div class="sidebar-group"><div class="group-label"><span>${String(i+1).padStart(2,'0')}</span>${e(g.title)}</div>${g.topics.map(s=>{const selected=s.id===route.id,num=data?data.lessons.indexOf(s)+1:g.topics.indexOf(s)+1;return `<a class="topic-link ${selected?'selected':''}" href="#course/${b.n}/${s.id}/theory" ${selected?'aria-current="page"':''}><span class="topic-number">${state.completed.includes(s.id)?I('check'):String(num).padStart(2,'0')}</span><span>${e(l(s.title))}</span>${selected?I('down'):I('chevron')}</a>${selected&&data?`<nav class="topic-subnav" aria-label="${e(l(s.title))}">${sections(b.n).map(([id,label,icon])=>`<a class="${route.section===id?'current':''}" data-section-link="${id}" href="${link(s.id,id)}">${I(icon)}${label}</a>`).join('')}</nav>`:''}`;}).join('')}</div>`).join('')}
     <div class="sidebar-footer">${data?`<a href="#formulas/${b.n}">${I('formula')}${t('Kaikki','All')} FY${b.n}-${t('kaavat','formulas')}</a>`:''}<a href="#saved">${I('bookmark')}${t('Tallennetut aiheet','Saved topics')} ${state.saved.length}</a><a href="#study">${I('chart')}${t('Oma edistyminen','Your progress')}</a></div></aside>`;
@@ -407,12 +407,12 @@
       el.scrollIntoView({block:'start'});
     }
   }
-  function routeChanged() {
+  function routeChanged({restoring=false}={}) {
     const r=getRoute(), key=`${r.page}/${r.n}/${r.id}`;menuOpen=false;
-    if(lastView===key&&r.page==='course'&&topicById(r.id)){route=r;sectionNavigate(r.section);closeMenu();return;}
-    render();window.scrollTo(0,0);$('#main')?.focus({preventScroll:true});
-    if(r.page==='course'&&r.id&&r.section!=='theory')sectionNavigate(r.section);
-    if(r.examItem) focusExamItem(r);
+    if(lastView===key&&r.page==='course'&&topicById(r.id)){route=r;if(!restoring)sectionNavigate(r.section);closeMenu();return;}
+    render();if(!restoring)window.scrollTo(0,0);$('#main')?.focus({preventScroll:true});
+    if(!restoring&&r.page==='course'&&r.id&&r.section!=='theory')sectionNavigate(r.section);
+    if(!restoring&&r.examItem) focusExamItem(r);
   }
   function closeMenu() {
     menuOpen=false;const menu=$('#topic-menu');menu?.classList.remove('open');if(menu&&innerWidth<=760)menu.inert=true;
@@ -493,9 +493,18 @@
   });
   $('#search-dialog').addEventListener('click',event=>{if(event.target===$('#search-dialog'))$('#search-dialog').close();});
   document.addEventListener('change',event=>{
-    if(event.target.id==='brief-topic') location.hash='cross-revision/'+event.target.value;
+    if(event.target.id==='brief-topic') navigation.go('#cross-revision/'+event.target.value);
   });
-  window.addEventListener('hashchange',routeChanged);
+  const navigation = FysiikkaNavigation.create({
+    capture: () => ({formulaGroup, focusMode, exams:FysiikkaExams.captureView()}),
+    restore: view => {
+      route=getRoute();
+      formulaGroup=Number.isInteger(view.formulaGroup)?view.formulaGroup:-1;
+      focusMode=!!view.focusMode;
+      FysiikkaExams.restoreView(view.exams);
+    },
+    change: routeChanged
+  });
   window.addEventListener('resize',()=>{const menu=$('#topic-menu');if(menu)menu.inert=innerWidth<=760&&!menuOpen;});
   window.addEventListener('storage',event=>{if(event.key===KEY&&event.newValue){try{const incoming=JSON.parse(event.newValue);if(incoming&&Array.isArray(incoming.sessions)){state={...state,...incoming};render(true);}}catch{/* Ignore an invalid record from another tab. */}}});
   window.addEventListener('fysiikka:auth-state-replaced',()=>{readStoredState();state.completed=state.completed.filter(id=>topicById(id));state.saved=state.saved.filter(id=>topicById(id));FysiikkaExams.reload?.();if(course)render(true);});
@@ -511,15 +520,14 @@
       item.tasks=item.papers.map(id=>taskById.get(id));
       (lesson.examLessons ||= []).push(item);
     }
-    FysiikkaExams.configure({data:examData,focus:examFocus,books,courses,getLang:()=>state.lang,rerender:render,toast});
+    FysiikkaExams.configure({data:examData,focus:examFocus,books,courses,getLang:()=>state.lang,rerender:render,toast,navigate:destination=>navigation.go(destination)});
     if(!state.legacyImported){
       let legacy=null;try{legacy=JSON.parse(localStorage.getItem('fysiikka-fy3-v1')||'null');}catch{}
       if(!hadStoredState&&legacy){state.lang=legacy.lang==='fi'?'fi':'en';state.resume=legacy.resume||state.resume;}
       state=FysiikkaStudy.importLegacy(state,legacy,course.lessons);save(!hadStoredState&&!legacy);
     }
     state.completed=state.completed.filter(id=>topicById(id));state.saved=state.saved.filter(id=>topicById(id));
-    if(FysiikkaStudy.countdownEnded(state.timer))finishTimer(true);else render();
-    if(route.page==='course'&&route.id&&route.section!=='theory')sectionNavigate(route.section);
-    if(route.examItem) focusExamItem(route);
+    if(FysiikkaStudy.countdownEnded(state.timer))finishTimer(true);
+    navigation.start();
   }).catch(()=>{$('#app').innerHTML=`<main class="loading"><h1>${t('Materiaali ei latautunut.','The library didn’t load.')}</h1><p>${t('Päivitä sivu ja yritä uudelleen.','Refresh this page and try again.')}</p><a class="btn primary" href="./">${t('Yritä uudelleen','Try again')}</a></main>`;});
 })();

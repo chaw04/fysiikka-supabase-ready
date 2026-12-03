@@ -19,3 +19,13 @@ h1[tabindex="-1"]:focus{outline:none}
 @media(max-width:1200px){.formula-grid{grid-template-columns:1fr}.applications-teaser{align-items:flex-start;flex-direction:column;gap:18px}.application-card h2{font-size:26px}.application-intro{align-items:flex-start;flex-direction:column;gap:15px}}
 @media(max-width:760px){.notation-guide{grid-template-columns:1fr;padding:21px}.notation-guide h2{font-size:24px}.formula-card{padding:21px 19px}.equation{padding:19px 14px;font-size:17px}.symbol-table{font-size:13px}.symbol-table td{padding:9px 5px}.symbol-table td:last-child{width:70px;font-size:11px}.formula-label h3{font-size:16px}.formula-conditions p{font-size:14px}.applications-grid{grid-template-columns:1fr}.application-card{padding:23px;min-height:215px}.application-card h2{font-size:28px}.application-meta{font-size:11px}.skill-tags span{font-size:12px}.application-card>p{font-size:13px}.applications-teaser{padding:22px}.applications-teaser h2{font-size:25px}.applications-teaser p{font-size:14px}.related-cases{padding:20px}.related-cases button{flex-direction:column;gap:6px}.case-figure{padding:16px 10px}.case-figure figcaption{padding:0 8px}.self-assessment{padding:20px}.self-assessment>label{gap:13px}.prediction-panel>label{display:block}.prediction-panel .select-wrap{display:block;margin-top:8px}.prediction-panel select{width:100%}.task-parts li{font-size:16px}.application-answer{min-height:260px}.source-panel{margin-top:20px}.reading-aside .related-cases{margin-top:20px}}
 @media print{.applications-teaser,.related-cases,.formula-topics,.source-panel{display:none}.katex-display,.equation{overflow:visible}.case-figure{break-inside:avoid}.symbol-table{font-size:10pt}.symbol-table td{padding:5px}.formula-card,.self-assessment{break-inside:avoid}.application-answer{height:240px}}
+
+/* Desktop text scale in the earlier application and interactive-model workspace. */
+@media (min-width:761px){
+  .reading-column p,.example-intro p,.worked-step p,.answer-box,.source-panel p,
+  .self-assessment>p,.self-assessment>label,.prediction-panel>label,.application-intro p,
+  .question-card p,.question-card textarea,.answer-outline{font-size:1rem;line-height:1.8}
+  .side-lesson,.side-group summary,.tabs button,.source-panel a,.related-cases button,
+  .practice-toolbar label,.filter-row button{font-size:.875rem}
+  .case-figure figcaption,.skill-tags span,.application-meta,.application-card>p{font-size:.75rem}
+}

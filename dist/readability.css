@@ -1,0 +1,73 @@
+/* Desktop reading scale, shared by the library, lessons and exam workspace.
+   Keep scientific SVG text and the book-cover artwork at their original scale. */
+@media (min-width: 761px) {
+  :root { --muted: #596c5e; --text-body: 1rem; --text-label: .875rem; --text-meta: .75rem; }
+  body { font-size: var(--text-body); line-height: 1.7; }
+
+  .prose p, .prose .intro-paragraph, .key-idea p, .concept-card p,
+  .concept-card details, .example-prompt, .step-copy p, .answer-box,
+  .question-card h3, .choice-option, .question-card textarea, .notes-field,
+  .feedback, .model-details, .model-details ul, .warning-box p,
+  .exam-task-brief > p, .exam-model > div, .exam-written-part > p,
+  .exam-choice-options label, .exam-focus-reading .prose p {
+    font-size: var(--text-body); line-height: 1.8;
+  }
+  .prose p { color: #3e5545; max-width: 72ch; margin-bottom: 1.1em; }
+  .prose h3 { margin-top: 1.4em; margin-bottom: .6em; }
+  .learning-section { margin-bottom: 2.75rem; }
+  .formula-card h3, .concept-card h4, .key-idea h4,
+  .example-head h3, .visual-card h3, .warning-box h4 { font-size: 1rem; }
+  .formula-block, .step-copy .formula-block { font-size: 1.125rem; line-height: 1.65; }
+
+  .nav-link, .search-button, .btn, .btn.small, .text-link,
+  .resume-card .text-link, .chart-heading .text-link, .back-link,
+  .topic-link, .topic-subnav a, .sidebar-footer a, .sidebar-bottom a,
+  .section-nav a, .library-filter button, .brief-contents a,
+  .brief-back, .brief-pager a, .brief-group summary,
+  .exam-kinds button, .exam-filters label, .exam-analysis-filters label,
+  .exam-filters input, .exam-filters select, .exam-analysis-filters select,
+  .exam-card-foot > a, .exam-model summary, .exam-theory-link,
+  .exam-analysis-jump a, .topic-pager a { font-size: var(--text-label); }
+  .topic-link { padding-block: .65rem; }
+  .section-nav { gap: 1.1rem; }
+  .section-nav a { padding-block: .875rem; }
+  .course-shell { grid-template-columns: 280px minmax(0, 1fr); }
+
+  .page-intro p, .topic-header > .muted, .dashboard-intro p,
+  .book-description, .panel p.muted, .focus-preview p,
+  .saved-card p, .source-card p, .source-card li, .past-paper-card p,
+  .formula-card .conditions, .symbol-table, .symbol-table td:first-child,
+  .diagram-caption, .graph-insight, .mechanics-lead, .mechanics-reading li,
+  .mechanics-caution, .question-hint, .complete-topic p,
+  .exam-page-intro p, .exam-focus-lead { font-size: var(--text-body); line-height: 1.75; }
+  .book-title h3, .resume-card h3 { font-size: 1.0625rem; }
+  .book-description { min-height: 0; }
+  .book-title h3 { overflow-wrap: anywhere; }
+  .book-foot { flex-wrap: wrap; gap: .5rem; }
+  .book-content { padding: 1.25rem; }
+  .resume-card { width: 370px; }
+
+  .eyebrow, .resume-card .eyebrow, .sidebar-book .eyebrow,
+  .group-label, .section-kicker, .badge, .book-foot, .book-foot .badge,
+  .topic-topline .badge, .topic-number, .sidebar-book .row, .breadcrumbs,
+  .topic-meta, .intro-meta, .source-note, .symbol-table th,
+  .chart-footer, .sample-toggle, .bar-cell small, .grid-line span,
+  .rail-card .eyebrow, .rail-checklist li, .site-footer,
+  .exam-tags > span, .exam-tags > a, .exam-card-top, .exam-card-foot small,
+  .exam-context-note, .exam-source-summary, .mechanics-sources,
+  .brief-meta, .brief-contents h3 { font-size: var(--text-meta); }
+  .source-note { color: var(--muted); line-height: 1.7; }
+  .rail-card h3, .range-field label, .graph-legend { font-size: var(--text-label); }
+  .lang-switch button { font-size: var(--text-meta); width: 32px; }
+  .header-inner { padding-inline: 28px; gap: 22px; }
+  .main-nav { gap: 18px; margin-left: 0; }
+  .header-tools { gap: 12px; }
+}
+@media (min-width: 761px) and (max-width: 1200px) {
+  .header-inner { gap: 14px; padding-inline: 22px; }
+  .main-nav { gap: 14px; }
+  .header-tools { gap: 8px; }
+  .course-shell { grid-template-columns: 260px minmax(0, 1fr); }
+  .section-nav { gap: 1rem; }
+  .resume-card { width: 320px; }
+}

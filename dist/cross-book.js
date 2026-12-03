@@ -41,7 +41,7 @@
   function page(id) {
     const {t,I} = ctx;
     const note = activeNote(id);
-    const back = `<a class="brief-back" href="#library">${I('back')}${t('Takaisin kirjastoon','Back to library')}</a>`;
+    const back = `<a class="brief-back" data-navigation-back href="#library">${I('back')}${t('Takaisin','Back')}</a>`;
     if (!note) return `<main id="main" tabindex="-1" class="page-width brief-page">${back}<h1>${title()}</h1><p>${t('Päivitä sivu ladataksesi kertausmuistiinpanot.','Refresh the page to load the revision notes.')}</p></main>`;
     const group = groups.find(group=>group.notes.includes(note));
     const index = notes.indexOf(note), previous = notes[index-1], next = notes[index+1];
