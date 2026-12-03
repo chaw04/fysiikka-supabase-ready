@@ -29,3 +29,14 @@ h1[tabindex="-1"]:focus{outline:none}
   .practice-toolbar label,.filter-row button{font-size:.875rem}
   .case-figure figcaption,.skill-tags span,.application-meta,.application-card>p{font-size:.75rem}
 }
+
+@media(min-width:761px){
+  body{font-size:1.125rem}
+  .reading-column p,.example-intro p,.worked-step p,.answer-box,.source-panel p,
+  .self-assessment>p,.self-assessment>label,.prediction-panel>label,.application-intro p,
+  .question-card p,.question-card textarea,.answer-outline{font-size:1.125rem;line-height:1.8}
+  .side-lesson,.side-group summary,.tabs button,.source-panel a,.related-cases button,
+  .nav-btn,.small,.text-btn,.btn,.footer,.filter-row,.input,.language button{font-size:1rem}
+  .course-select small,.side-heading,.side-progress,.side-footnote,.application-meta,
+  .skill-tags span,.case-figure figcaption,.application-card>p{font-size:.875rem}
+}

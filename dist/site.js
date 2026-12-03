@@ -76,14 +76,14 @@
   function getRoute() {
     const a = location.hash.slice(1).split('/');
     if (a[0] === 'cross-revision') return {page:a[0], n:0, id:a[1] || '', section:a[2] || ''};
-    const page = ['library','course','study','saved','formulas','resources','exam-practice','exam-analysis','exam-focus'].includes(a[0]) ? a[0] : 'library';
+    const page = ['library','course','study','saved','formulas','resources','exam-practice','exam-analysis','exam-focus','exam-topic'].includes(a[0]) ? a[0] : 'library';
     const n = books.some(b => b.n === +a[1]) ? +a[1] : page.startsWith('exam-') ? 0 : 3;
     const legacyTopics = {5: ['fy5-circular', 'fy5-spring', 'fy5-waves', 'fy5-standing', 'fy5-sound'],
       6: ['fy6-field', 'fy6-potential', 'fy6-current', 'fy6-kirchhoff', 'fy6-power']};
     const id = page === 'course' && legacyTopics[n] && /^topic-[0-4]$/.test(a[2])
       ? legacyTopics[n][Number(a[2].slice(6))] : a[2] || '';
     const examItem = page === 'exam-practice' && /^\d+\.\d+$/.test(a[3]) ? a[3] : '';
-    return {page,n,id,examItem,section:sections(n).some(s => s[0] === a[3]) ? a[3] : 'theory'};
+    return {page,n,id,examItem,year:/^(all|20[0-9]{2})$/.test(a[3])?a[3]:'all',season:['k','s'].includes(a[4])?a[4]:'all',section:sections(n).some(s => s[0] === a[3]) ? a[3] : 'theory'};
   }
   function topicById(id) { return allLessons.find(s => s.id === id); }
   const forTopic = s => courses[s?.courseNumber || 3];
@@ -97,7 +97,7 @@
       <a class="nav-link ${['library','course'].includes(p)?'active':''}" href="#library" ${['library','course'].includes(p)?'aria-current="page"':''}>${t('Kirjasto','Course library')}</a>
       <a class="nav-link ${p==='study'?'active':''}" href="#study" ${p==='study'?'aria-current="page"':''}>${t('Oma opiskelu','My study')}</a>
       <a class="nav-link ${p==='formulas'?'active':''}" href="#formulas/${courses[route.n]?route.n:3}" ${p==='formulas'?'aria-current="page"':''}>${t('Kaavakokoelma','Formula sheet')}</a>
-      <a class="nav-link ${p==='exam-practice'?'active':''}" href="#exam-practice/0">${t('YO-harjoittelu','Exam practice')}</a><a class="nav-link ${p==='exam-analysis'?'active':''}" href="#exam-analysis">${t('Koeanalyysi','Exam analysis')}</a></nav><div class="header-tools">
+      <a class="nav-link ${p==='exam-practice'?'active':''}" href="#exam-practice/0">${t('YO-harjoittelu','Exam practice')}</a><a class="nav-link ${['exam-analysis','exam-topic'].includes(p)?'active':''}" href="#exam-analysis">${t('Koeanalyysi','Exam analysis')}</a></nav><div class="header-tools">
       ${state.timer?`<a href="#study" class="tiny-timer">${I('clock')}<span data-timer-digits>${timerText()}</span></a>`:''}
       <button class="search-button" data-action="search" aria-label="${t('Hae aihetta','Search topics')}">${I('search')}<span>${t('Hae','Search')}</span><kbd>/</kbd></button>
       <div class="lang-switch" role="group" aria-label="${t('Kieli','Language')}"><button data-action="lang" data-lang="fi" class="${state.lang==='fi'?'active':''}" aria-pressed="${state.lang==='fi'}">FI</button><button data-action="lang" data-lang="en" class="${state.lang==='en'?'active':''}" aria-pressed="${state.lang==='en'}">EN</button></div>
@@ -378,7 +378,7 @@
     }
     document.body.classList.toggle('focus-mode',focusMode&&route.page==='course'&&!!route.id);
     $('#app').innerHTML=header()+(route.page==='cross-revision'?FysiikkaCross.page(route.id)+footer():route.page.startsWith('exam-')?FysiikkaExams.page(route)+footer():route.page==='library'?libraryPage():route.page==='course'?coursePage():route.page==='study'?dashboardPage():route.page==='saved'?savedPage():route.page==='resources'?resourcesPage():formulasPage());
-    document.title=`${route.page==='cross-revision'?FysiikkaCross.title(route.id):route.page==='exam-analysis'?t('Koeanalyysi','Exam analysis'):route.page==='exam-practice'?t('YO-harjoittelu','Exam practice'):route.page==='exam-focus'?t('Käsitteen kertaus','Concept revision'):route.page==='course'?(l(topicById(route.id)?.title)||l(books.find(b=>b.n===route.n).name)):t('Kertauskirjasto','Revision library')} — Fysiikka`;
+    document.title=`${route.page==='cross-revision'?FysiikkaCross.title(route.id):route.page==='exam-topic'?FysiikkaExams.topicTitle(route.id):route.page==='exam-analysis'?t('Koeanalyysi','Exam analysis'):route.page==='exam-practice'?t('YO-harjoittelu','Exam practice'):route.page==='exam-focus'?t('Käsitteen kertaus','Concept revision'):route.page==='course'?(l(topicById(route.id)?.title)||l(books.find(b=>b.n===route.n).name)):t('Kertauskirjasto','Revision library')} — Fysiikka`;
     if(preserveScroll) for (const detail of $$('[data-cross-details]')) detail.open=openDetails.includes(detail.dataset.crossDetails);
     math($('#app'));syncTimerUI();observeSections();
     $$('[data-sketch]').forEach(FysiikkaSketches.attach);
@@ -408,7 +408,7 @@
     }
   }
   function routeChanged({restoring=false}={}) {
-    const r=getRoute(), key=`${r.page}/${r.n}/${r.id}`;menuOpen=false;
+    const r=getRoute();FysiikkaExams.enterRoute(r,{restoring});const key=`${r.page}/${r.n}/${r.id}`;menuOpen=false;
     if(lastView===key&&r.page==='course'&&topicById(r.id)){route=r;if(!restoring)sectionNavigate(r.section);closeMenu();return;}
     render();if(!restoring)window.scrollTo(0,0);$('#main')?.focus({preventScroll:true});
     if(!restoring&&r.page==='course'&&r.id&&r.section!=='theory')sectionNavigate(r.section);

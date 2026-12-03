@@ -78,6 +78,19 @@ function workspace(initial = '#library', options = {}) {
   w.win.history.back();await settle();assert.equal(w.view().filter,'2024');assert.equal(w.view().limit,36);assert.equal(w.win.scrollY,820);
   const count=w.changes.length;w.emit('hashchange');assert.equal(w.changes.length,count);
 
+  // Analysis -> all topic questions -> practice -> Back restores each separate view.
+  w.nav.go('#exam-analysis');await settle();
+  w.view().analysis={book:3,year:'2024',season:'s'};w.view().analysisExpanded=['skills'];w.scroll(1260);
+  w.nav.go('#exam-topic/3/gases/2024/s');await settle();w.view().topicAnswers=['2024-s-10'];w.scroll(900);
+  w.nav.go('#exam-practice/0/2024-s-10');await settle();
+  w.nav.back('#exam-practice/0');await settle();
+  assert.equal(w.win.location.hash,'#exam-topic/3/gases/2024/s');assert.equal(w.win.scrollY,900);
+  assert.deepEqual(w.view().topicAnswers,['2024-s-10']);
+  w.nav.back('#exam-analysis');await settle();
+  assert.equal(w.win.location.hash,'#exam-analysis');assert.equal(w.win.scrollY,1260);
+  assert.deepEqual(w.view().analysis,{book:3,year:'2024',season:'s'});
+  assert.deepEqual(w.view().analysisExpanded,['skills']);
+
   // A directly opened question has a safe parent fallback, without a Back loop.
   const direct=workspace('#exam-practice/6/question');direct.nav.start();await settle();
   direct.nav.back('#exam-practice/6');await settle();assert.equal(direct.win.location.hash,'#exam-practice/6');assert.equal(direct.win.history.length,1);
