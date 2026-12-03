@@ -1,7 +1,7 @@
 /* Desktop reading scale, shared by the library, lessons and exam workspace.
    Keep scientific SVG text and the book-cover artwork at their original scale. */
 @media (min-width: 761px) {
-  :root { --muted: #596c5e; --text-body: 1rem; --text-label: .875rem; --text-meta: .75rem; }
+  :root { --muted: #596c5e; --text-body: 1.125rem; --text-label: 1rem; --text-meta: .875rem; }
   body { font-size: var(--text-body); line-height: 1.7; }
 
   .prose p, .prose .intro-paragraph, .key-idea p, .concept-card p,
@@ -19,7 +19,7 @@
   .example-head h3, .visual-card h3, .warning-box h4 { font-size: 1rem; }
   .formula-block, .step-copy .formula-block { font-size: 1.125rem; line-height: 1.65; }
 
-  .nav-link, .search-button, .btn, .btn.small, .text-link,
+  .main-nav .nav-link, .nav-link, .search-button, .btn, .btn.small, .text-link,
   .resume-card .text-link, .chart-heading .text-link, .back-link,
   .topic-link, .topic-subnav a, .sidebar-footer a, .sidebar-bottom a,
   .section-nav a, .library-filter button, .brief-contents a,
@@ -59,7 +59,7 @@
   .source-note { color: var(--muted); line-height: 1.7; }
   .rail-card h3, .range-field label, .graph-legend { font-size: var(--text-label); }
   .lang-switch button { font-size: var(--text-meta); width: 32px; }
-  .header-inner { padding-inline: 28px; gap: 22px; }
+  .header-inner { padding-inline: 24px; gap: 20px; }
   .main-nav { gap: 18px; margin-left: 0; }
   .header-tools { gap: 12px; }
 }
@@ -70,4 +70,77 @@
   .course-shell { grid-template-columns: 260px minmax(0, 1fr); }
   .section-nav { gap: 1rem; }
   .resume-card { width: 320px; }
+}
+
+/* Secondary panels use the same readable scale as the main lessons. */
+@media(min-width:761px){
+  .exam-page .panel>p,.exam-page .panel li,.exam-topic-practice>p,
+  .exam-focus-grid p,.exam-inline-focus p,.exam-related-note p,.exam-self-review p,
+  .exam-feedback,.exam-written-part textarea,.exam-choice-card legend,
+  .exam-reasoning-steps li,.topic-question-parts h3,.brief-leaf p,.brief-leaf .brief-lead,
+  .mechanics-reading li,.study-visual figcaption,.visual-check,.study-table,
+  .reading-column p,.source-panel p,.answer-outline,.self-assessment>p{
+    font-size:var(--text-body);line-height:1.8
+  }
+  .exam-page .panel h3,.exam-inline-focus h4,.brief-insight h3,.rail-card h3,
+  .study-rail button,.goal-setting,.goal-setting input{font-size:var(--text-label)}
+  .exam-book-tabs a,.exam-book-tabs small,.exam-confirm-source,.exam-source-links>a:not(.btn),
+  .exam-written-part>label,.exam-topic-core>summary,.exam-theory-link,.exam-results-line,
+  .exam-results-line button,.exam-focus-grid>a>span:last-child,.exam-inline-focus a,
+  .exam-related-note b,.exam-topic-links a,.analysis-book-row>div:first-child,
+  .analysis-skill,.analysis-skill b,.analysis-heatmap table,.exam-evidence,
+  .analysis-concept-table button,.fys-account-button,.fys-account-menu a,
+  .fys-account-menu button,.fys-btn,.fys-auth-head p,.fys-auth-inner p,
+  .fys-showcase-card p,.fys-guest-banner,.fys-guest-banner button{font-size:var(--text-label)}
+  .exam-stat-grid span,.exam-method-chip,.exam-part-label,.exam-task-brief>small,
+  .exam-self-review>small,.exam-topic-links small,.exam-related-note>span,
+  .exam-science-diagram figcaption,.exam-analysis-promo small,.exam-toolbar>small,
+  .analysis-book-row strong small,.analysis-book-row>small,.analysis-concept-table article>small,
+  .rail-card .text-link,.rail-note,.timer-rail small,.timer-rail .timer-state,
+  .session-row,.stat-card small,.mini-clock small,.fys-auth-notice,.fys-auth-foot,
+  .fys-showcase-foot,.fys-showcase-sub,.fys-showcase-badge,.fys-auth-eyebrow,
+  .search-results a small,.search-foot,.toast{font-size:var(--text-meta)}
+  .exam-evidence summary{padding:8px 0}
+  .exam-book-tabs a{min-width:110px}
+  .exam-book-tabs small{font-size:var(--text-meta)}
+  .exam-filters select{max-width:230px}
+  .book-title h3,.resume-card h3{font-size:1.25rem}
+  .book-content{padding:1.375rem}
+  .section-heading .muted,.sidebar-footer a,.course-stats span,.course-overview>p{font-size:var(--text-label)}
+  .book-foot .badge{white-space:normal}
+  .header-tools{gap:10px}
+  .search-button>span,.search-button kbd{display:none}
+  .main-nav{gap:18px;flex:1;overflow:visible}
+  .header-tools{flex-shrink:0;margin-left:0}
+  .header-inner{max-width:1600px}
+  .brand{flex-shrink:0}
+}
+@media(min-width:761px) and (max-width:1200px){
+  .header-inner{gap:14px;padding-inline:20px}
+  .main-nav{gap:12px}
+  .main-nav .nav-link{font-size:.9375rem}
+  .brand small{display:none}
+}
+@media(min-width:761px){
+  .course-hero p,.course-notice,.empty-state p,.visual-card>p,
+  .rail-card .notes-field,.ff-reading ol,.ff-check>p:not(.ff-eyebrow),
+  .ff-check details p,.ff-summary p{font-size:var(--text-body);line-height:1.8}
+  .syllabus-card a,.course-progress-row h4,.search-results a,.numeric-entry span,
+  .timer-panel p,.timer-presets button,.timer-topic,.ff-lead,.ff-gallery-intro,
+  .ff-reading h4,.ff-pitfall,.ff-check details,.ff-control-group button,.ff-phase-readout,
+  .ff-table,.ff-interactive-extra>summary,.mechanics-reading h4,.mechanics-card-header>button,
+  .fys-btn-google,.fys-btn-guest,.fys-menu-item,.fys-account-trigger,.fys-auth-lang button,
+  .fys-menu-header strong,.fys-banner-link-btn{font-size:var(--text-label)}
+  small,.tiny-timer,.timer-label,.timer-note,.note-status,.rail-card>.muted,
+  .timer-ring small,.course-progress-row small,.session-row small,
+  .source-card .source-file,.mechanics-dialog>p,.ff-eyebrow,.ff-card-head .ff-eyebrow,
+  .ff-check>.ff-eyebrow,.ff-enlarge,.ff-sources,.ff-sources summary,.ff-sources p,
+  .ff-sources ul,.ff-legend span,.ff-table thead th,.ff-small,.ff-dialog-help,
+  .fys-auth-divider,.fys-auth-micro,.fys-menu-header small,.fys-menu-status,
+  .fys-telemetry-pill,.fys-telemetry-readout,.fys-wave-hint{font-size:var(--text-meta)}
+}
+@media(min-width:761px){
+  .stat-card .eyebrow,.timer-panel .eyebrow,.example-head .badge,
+  .question-card .badge,.hours-stat span,.step-number{font-size:var(--text-meta)}
+  .step-number{width:28px;height:28px}
 }

@@ -9,7 +9,7 @@
   const copy = value => JSON.parse(JSON.stringify(value));
   let current, started = false, duringClick = false, restoring = false, revision = 0, lastWrite = 0;
   const recent = new Map();
-  const isRoute = options.isRoute || (value => /^#(?:library|course|study|saved|formulas|resources|exam-practice|exam-analysis|exam-focus|cross-revision)(?:\/|$)/.test(value));
+  const isRoute = options.isRoute || (value => /^#(?:library|course|study|saved|formulas|resources|exam-practice|exam-analysis|exam-focus|exam-topic|cross-revision)(?:\/|$)/.test(value));
   const sameTopic = (a, b) => {
     const x = a.split('/'), y = b.split('/');
     const length = x[0] === '#applications' ? 2 : 3;
