@@ -389,6 +389,7 @@
     $$('[data-sketch]').forEach(FysiikkaSketches.attach);
     window.FysiikkaAuth?.mountHeader?.();
     if(preserveScroll){window.scrollTo(0,y);if(previousFocus)$(`[data-action="${previousFocus}"]`)?.focus({preventScroll:true});}
+    if(route.page==='exam-topic')FysiikkaExams.syncTopicIndex();
     lastView=currentView;
   }
   function sectionNavigate(id) {
