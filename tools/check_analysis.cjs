@@ -43,6 +43,8 @@ for(locale of ['fi','en']){
   assert.ok(!html.includes('id="analysis-concepts"'));
   assert.ok(!html.includes('id="analysis-method"'));
   assert.ok(html.includes('#exam-topic/3/gases/2024/s'));
+  assert.ok(html.includes(locale==='fi'?'FY3 · 2024 · Syksy ·':'FY3 · 2024 · Autumn ·'));
+  assert.match(html,locale==='fi'?/Näytä \d+ tehtävä/:/View \d+ question/);
   assert.ok(!html.includes('#exam-topic/3/induction/'));
   assert.match(html,/<details[^>]*data-analysis-panel="skills" open>/);
   const r={page:'exam-topic',n:3,id:'gases',year:'2024',season:'s'};
@@ -69,5 +71,13 @@ for(locale of ['fi','en']){
   assert.doesNotMatch(opened,/data-topic-answer="2024-s-10" open>/);
   X.enterRoute(r);assert.deepEqual(X.captureView().topicAnswers,[]);
   assert.deepEqual(X.captureView().analysisExpanded,['skills']);
+
+  const allSessions={...r,year:'all',season:'all'};
+  const allQuestions=X.topicQuestions(data.tasks,data.papers,{book:3,year:'all',season:'all'},r.id);
+  html=X.page(allSessions);
+  const index=html.match(/<nav class="topic-question-index"[\s\S]*?<\/nav>/)[0];
+  assert.deepEqual([...index.matchAll(/data-exam-scroll="topic-question-([^"]+)"/g)].map(match=>match[1]),allQuestions.map(q=>q.id));
+  assert.equal((index.match(/class="topic-index-session"/g)||[]).length,new Set(allQuestions.map(q=>q.paper)).size);
+  assert.equal((index.match(/aria-current="location"/g)||[]).length,1);
 }
 console.log('PASS: independent topic percentages and exact question sets across book/year/season filters; default book coverage, collapsed analysis, hidden solutions, locale rendering and return state.');
